@@ -4,6 +4,9 @@
 
 # ZEHRA
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 **Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası**
 
 Bir üniversitenin bütün bölümleri, aynı yedi kademeyle, tek bir açık haritada.<br/>
