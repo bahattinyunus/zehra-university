@@ -209,6 +209,10 @@ def generate_english_readme() -> None:
 
 ## 📦 Open Academic Data & Visual Corpus (`datasets/` & `assets/`)
 
+<p align="center">
+  <img src="assets/readme/zehra-research-atlas.jpg" alt="ZEHRA Open Academic Data and Research Atlas" width="100%" />
+</p>
+
 ZEHRA bundles **`{corpus_records:,}` locally harvested open-license academic records (`{corpus_mb} MB`)** and **`{visual_images:,}` verified local visuals (`{visual_mb} MB`)**, fully searchable in the web portal under **`/corpus`** and surfaced contextually on every department page.
 
 ### Structured Curriculum & Research Datasets
@@ -267,7 +271,7 @@ ZEHRA bundles **`{corpus_records:,}` locally harvested open-license academic rec
 
     content = f"""<div align="center">
 
-<a href="https://bahattinyunus.github.io/zehra-university/"><img src="assets/readme/hero-en.svg" alt="ZEHRA — Open Knowledge & Research Atlas" width="100%" /></a>
+<a href="https://bahattinyunus.github.io/zehra-university/"><img src="assets/readme/zehra-hero-banner.jpg" alt="ZEHRA — Open Knowledge & Research Atlas" width="100%" /></a>
 
 # ZEHRA
 
@@ -395,6 +399,10 @@ The interface and the lessons are in Turkish.
 
 ## 🎓 Organised Around University Departments
 
+<p align="center">
+  <img src="assets/readme/zehra-faculties-constellation.jpg" alt="ZEHRA Celestial Campus Constellation" width="100%" />
+</p>
+
 The repository now mirrors a university. Top-level folders are real academic units (faculties and vocational schools) and every folder inside them is a **department** or **programme**. Topics that have no degree programme yet are filed directly under their **field name**. Duplicate departments were merged and abbreviated folder names became proper department names.
 
 > [!TIP]
@@ -460,6 +468,10 @@ Regenerate all indexes and both READMEs with `python scripts/manage_repo.py --bu
 ---
 
 ## 📜 Manifesto & Architecture Overview
+
+<p align="center">
+  <img src="assets/readme/zehra-sovereign-mind.jpg" alt="ZEHRA Sovereign Polymath Study Sanctuary" width="100%" />
+</p>
 
 **ZEHRA** is not a passive folder of lecture notes. It is an open-source **Open Knowledge & Research Atlas (ZEHRA)** and **Solopreneur Knowledge Architecture** designed for independent researchers, engineers, and modern polymaths.
 
@@ -545,6 +557,10 @@ Every one of the **{total_monographs} research monographs** (`arastirma_*.md`) c
 ---
 
 ## 🛤️ 6 Interdisciplinary Polymath Learning Tracks
+
+<p align="center">
+  <img src="assets/readme/zehra-horizon-roadmap.jpg" alt="ZEHRA Seven-Arch Celestial Learning Horizon" width="100%" />
+</p>
 
 Synthesize high-leverage cross-domain mastery without being confined to a single faculty:
 

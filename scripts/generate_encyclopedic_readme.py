@@ -126,6 +126,10 @@ def generate_encyclopedic_readme():
 
 ## 📦 AÇIK AKADEMİK VERİ & GÖRSEL KORPUSU (`datasets/` & `assets/`)
 
+<p align="center">
+  <img src="assets/readme/zehra-research-atlas.jpg" alt="ZEHRA Açık Akademik Veri ve Araştırma Atlası" width="100%" />
+</p>
+
 ZEHRA, yerel olarak indirilen **`{corpus_records:,}` açık lisanslı akademik kayıt (`{corpus_mb} MB`)** ve **`{visual_images:,}` doğrulanmış görsel (`{visual_mb} MB`)** ile zenginleştirilmiştir. Veri setleri `datasets/`, görseller `assets/` altında erişilebilir.
 
 ### Yapılandırılmış Müfredat & Araştırma Veri Setleri
@@ -167,7 +171,7 @@ ZEHRA, yerel olarak indirilen **`{corpus_records:,}` açık lisanslı akademik k
 
     header = f"""<div align="center">
 
-<a href="https://bahattinyunus.github.io/zehra-university/"><img src="assets/readme/hero.svg" alt="ZEHRA — Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası" width="100%" /></a>
+<a href="https://bahattinyunus.github.io/zehra-university/"><img src="assets/readme/zehra-hero-banner.jpg" alt="ZEHRA — Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası" width="100%" /></a>
 
 # ZEHRA
 
@@ -335,6 +339,10 @@ Yerel geliştirme: `cd apps/web && bun install && bun run dev`. Ayrıntılar: [`
 
 ## 🎓 ÜNİVERSİTE BÖLÜMLERİ ODAKLI YAPI
 
+<p align="center">
+  <img src="assets/readme/zehra-faculties-constellation.jpg" alt="ZEHRA Fakülte ve Bilim Alanları Takımyıldızı" width="100%" />
+</p>
+
 Depo artık **üniversite bölümleri** etrafında düzenlenir. Üst klasörler gerçek akademik birimlerdir (fakülteler ve meslek yüksekokulları); içlerindeki her klasör bir **bölüm** ya da **programdır**. Üniversitelerde henüz bölümü açılmamış konular doğrudan **alan adıyla** yer alır. Yinelenen bölümler birleştirildi, yabancı ve kısaltmalı klasör adları Türkçe bölüm adlarına çevrildi.
 
 > [!TIP]
@@ -404,6 +412,10 @@ Tüm indeksleri ve iki README'yi depo kökünden `python scripts/manage_repo.py 
 ---
 
 ## 📜 EVRENSEL AKIL VE BİREYSEL EGEMENLİK MANİFESTOSU
+
+<p align="center">
+  <img src="assets/readme/zehra-sovereign-mind.jpg" alt="ZEHRA Evrensel Akıl ve Polimat Çalışma Odası" width="100%" />
+</p>
 
 **ZEHRA**; sıradan bir ders notu arşivi veya pasif bir dokümantasyon havuzu değildir. **Yüksek Kaldıraçlı Bireyin (Solopreneur Polymath) Zihinsel Karargâhı, Bilişsel İşletim Sistemi ve Epistemik Sermaye Mimarisi**dir.
 
@@ -789,6 +801,10 @@ Bu kütüphanedeki verimi en üst düzeye çıkarmak için kanıtlanmış biliş
 ---
 
 ## 🗺️ PROJE YOL HARİTASI (ROADMAP)
+
+<p align="center">
+  <img src="assets/readme/zehra-horizon-roadmap.jpg" alt="ZEHRA Yedi Kademeli Gök Köprüsü ve Yol Haritası" width="100%" />
+</p>
 
 - [x] **Faz 1:** Temel mühendislik ve bilim disiplinlerinin 7-kademeli iskeletinin oluşturulması.
 - [x] **Faz 2:** Universal Discipline Matrix ({total_depts} Akademik Alan / {total_tiers} Kademe) entegrasyonu.
