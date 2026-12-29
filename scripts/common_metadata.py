@@ -995,7 +995,7 @@ def extract_monograph_metadata(filepath: str) -> dict:
     try:
         with open(filepath, 'r', encoding='utf-8') as f:
             content = f.read()
-        file_bytes = os.path.getsize(filepath)
+        file_bytes = len(content.encode('utf-8'))
     except OSError:
         return {
             'title': fallback_title,
