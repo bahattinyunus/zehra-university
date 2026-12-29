@@ -1,8 +1,11 @@
 // Editorial copy taken from the repository README.
 
 export const QUOTES = [
+  { text: "İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.", author: "Bediüzzaman Said Nursî" },
   { text: "Eğer daha uzağı görebildiysem, bu benden önceki devlerin omuzlarında durduğum içindir.", author: "Sir Isaac Newton" },
   { text: "İlim cesaret ister; cehaletin karanlığını sadece hakikatin sarsılmaz ışığı dağıtabilir.", author: "El-Farabi" },
+  { text: "Hakikati arayan kişi, eskilerin yazılarına körü körüne bağlanmaz; her iddiayı kanıt ve deneyle sınar.", author: "İbn-i Heysem" },
+  { text: "Sayıların ve hesabın düzeni, insanın en karmaşık meseleleri adım adım çözmesini sağlar.", author: "El-Hârizmî" },
   { text: "Basitlik, en üst düzeydeki gelişmişliktir.", author: "Leonardo da Vinci" },
 ];
 

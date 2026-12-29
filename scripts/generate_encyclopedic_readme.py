@@ -921,6 +921,13 @@ Bu proje **MIT Lisansı** altında lisanslanmıştır. Bilgi insanlığın ortak
 <!-- /ARAT-DYNAMICS-BRAND -->
 
 </div>
+
+---
+
+<p align="center">
+  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
+  <sub>— Bediüzzaman Said Nursî</sub>
+</p>
 """
 
     full_content = header + body + footer

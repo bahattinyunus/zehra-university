@@ -62,3 +62,44 @@ $$P(H \mid E) = \frac{P(E \mid H)\, P(H)}{P(E \mid H)\, P(H) + P(E \mid \neg H)\
 | **Argüman Geçerliliği ve Tutarlılık** | %30 | Gizli öncüller açık edilir; mantıksal sıçrama veya safsata bulunmaz. |
 | **Karşı-Argüman ve Diyalektik Derinlik** | %25 | Rakip kuramlar en güçlü biçimleriyle ele alınır ve ikna edici yanıtlar verilir. |
 | **Literatür Hakimiyeti ve Yazım Kalitesi** | %20 | Birincil metinlere ve güncel hakemli makalelere hatasız atıf; berrak akademik üslup. |
+
+---
+
+## 🧩 Çözümlü Uygulamalı Vaka: Bayesçi Güncelleme ve Algoritmik Adalet İkilemi
+
+**Senaryo (Tıbbi Triyaj & Biçimsel Epistemoloji):** Bir hastanede kullanılan yapay zekâ tabanlı erken tanı testi nadir bir hastalığı ($H$) tespit etmektedir:
+- Hastalığın toplumda görülme sıklığı (*prior*): $P(H) = 0{,}01$ (`%1`), sağlıklı olma: $P(\neg H) = 0{,}99$.
+- Testin duyarlılığı (*sensitivity*): $P(E \mid H) = 0{,}95$.
+- Yanlış pozitif oranı (*false positive*): $P(E \mid \neg H) = 0{,}05$.
+
+**Soru:** Pozitif test sonucu ($E$) gelen bir hastanın **gerçekten hasta olma** inanç derecesi (*posterior credence*) $P(H \mid E)$ nedir?
+
+**Çözüm (Bayes Teoremi):**
+$$P(E) = P(E \mid H)P(H) + P(E \mid \neg H)P(\neg H) = (0{,}95)(0{,}01) + (0{,}05)(0{,}99) = 0{,}0095 + 0{,}0495 = 0{,}0590$$
+$$P(H \mid E) = \frac{0{,}0095}{0{,}0590} \approx \mathbf{0{,}1610\; (\%16{,}1)}$$
+
+**Felsefi ve Normatif Çıkarım:**
+- Pozitif test alan bir kişinin gerçekten hasta olma olasılığı yalnızca **`%16,1`**'dir (baz oran ihmali / *base-rate fallacy*).
+- Bu sonuç, **biyoetikte özerklik ve zarar vermeme** ilkeleri açısından hastaya otomatik ve geri dönüşsüz müdahale yapılmaması, mutlaka doğrulayıcı ikinci test ve insan hekim gözetimi (*human-in-the-loop*) gerektiğini kanıtlar.
+- Ayrıca iki farklı demografik grupta baz oranlar farklıysa, aynı risk skorunun hem **kalibrasyonu** hem **yanlış pozitif oranı eşitliğini** aynı anda sağlaması matematiksel olarak imkânsızdır (Chouldechova–Kleinberg); dolayısıyla hangi adalet ölçütünün seçileceği salt mühendislik değil, **normatif bir felsefi karardır**.
+
+---
+
+## ❓ Öz Değerlendirme Soruları
+
+1. **Hollanda Bahsi (*Dutch Book*) teoremi, inanç derecelerinin neden Kolmogorov olasılık aksiyomlarına uyması gerektiğini rasyonellik açısından nasıl savunur?**
+2. **Chouldechova–Kleinberg İmkânsızlık Teoremi ışığında, bir kredi skorlama algoritmasının 'matematiksel olarak tamamen tarafsız' olabileceği iddiasını eleştiriniz.**
+3. **Rawls'un *bilgisizlik peçesi* (*veil of ignorance*) düşünce deneyini üretken yapay zekâ telif ve veri paylaşım politikalarına nasıl uyarlarsınız?**
+4. **Otonom sistemlerde Matthias'ın tanımladığı *sorumluluk boşluğu* (*responsibility gap*) problemini deontolojik ve sonuççu etik açısından karşılaştırınız.**
+5. **Bitirme projenizde kendi tezinize yönelik bir itirazı *steel-man* tekniğiyle güçlendirmenin argümanın akademik dayanıklılığına katkısı nedir?**
+
+---
+
+## Kaynakça
+
+- Rawls, J. (1971). *A Theory of Justice*. Harvard University Press.
+- Sen, A. (2009). *The Idea of Justice*. Harvard University Press.
+- Beauchamp, T. L., & Childress, J. F. (2019). *Principles of Biomedical Ethics* (8th ed.). Oxford University Press.
+- Chouldechova, A. (2017). Fair prediction with disparate impact: A study of bias in recidivism prediction instruments. *Big Data*, 5(2), 153–163.
+- Titelbaum, M. G. (2022). *Fundamentals of Bayesian Epistemology*. Oxford University Press.
+- Floridi, L., & Cowls, J. (2019). A unified framework of five principles for AI in society. *Harvard Data Science Review*, 1(1).

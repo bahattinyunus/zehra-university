@@ -59,3 +59,45 @@ flowchart LR
 - [ ] **Kırmızı Takım / Önyargı Denetim Dosyası:** Bir dil modelinin veya sınıflandırıcının adalet metriklerini ve normatif sınırlarını analiz eden uygulamalı çalışma.
 - [ ] **Sertifikasyon Planı:** Hedef role göre (ör. *IAPP AIGP*, *ISO/IEC 42001 Lead Implementer* veya *ASBH HEC-C*) 6–12 aylık sınav ve hazırlık takvimi.
 - [ ] **Açık Akademik / Sektörel Görünürlük:** GitHub, Substack veya PhilPeople üzerinde yayımlanmış en az 2 uygulamalı etik/yönetişim analiz yazısı.
+
+---
+
+## 🧩 Çözümlü Uygulamalı Vaka: AB Yapay Zekâ Yasası (EU AI Act) Risk Sınıflandırması ve FRIA
+
+**Senaryo:** Bir finans-teknoloji kuruluşu, bireysel kredi başvurularını ve iş başvurusu ön elemelerini otomatik puanlayan bir makine öğrenmesi modeli geliştirmektedir. Kuruluşta etik ve yönetişim danışmanı olarak görev alan felsefe mezunu uzmandan **ISO/IEC 42001** ve **EU AI Act** kapsamında ilk sınıflandırma ve etik etki analizi istenmektedir.
+
+**Adım 1 – Risk Sınıflandırması:**
+- Hem **kredi skorlama** hem **işe alım/aday eleme** sistemleri EU AI Act Ek-III kapsamında **Yüksek Riskli Yapay Zekâ Sistemleri (High-Risk AI Systems)** sınıfına girer.
+- Bu sınıflandırma; yasaklama yerine sıkı **uyumluluk, şeffaflık, insan gözetimi, veri yönetişimi, doğruluk ve Temel Haklar Etki Değerlendirmesi (FRIA)** yükümlülüğü doğurur.
+
+**Adım 2 – Değer-Temelli Tasarım (IEEE 7000) & FRIA Matrisi:**
+
+| Normatif İlke | Risk / Çatışma | Somut Yönetişim ve Tasarım Önlemi |
+| :--- | :--- | :--- |
+| **Adalet / Ayrımcılık Karşıtlığı** | Posta kodu / eğitim yılı gibi vekil (*proxy*) değişkenlerin dezavantajlı grupları elemesi | Alt grup bazında *equalized odds* / *disparate impact* denetimi (`≥ 0,80` oranı kuralı). |
+| **Otonomi & İtiraz Hakkı** | Adayın neden reddedildiğini bilmemesi (*black-box* kararı) | Karşı-olgusal açıklama (*counterfactual explanation*) ve insana itiraz kanalı. |
+| **Hesap Verebilirlik** | Otomasyon yanlılığı (*automation bias*) nedeniyle insanın kararı sorgulamaması | Yüksek belirsizlikteki dosyaların zorunlu insan komitesine yönlendirilmesi. |
+| **Mahremiyet (GDPR/KVKK)** | Eğitim verisinde aşırı kişisel veri toplanması | Veri minimizasyonu, amaç sınırlaması ve DPIA/FRIA kayıtlarının bağlanması. |
+
+**Sonuç:** Model, `Model Card`, *risk kayıt defteri*, üç aylık *bias* denetimi ve açık itiraz prosedürü tamamlanmadan canlıya alınmaz. Bu vaka, felsefi kavramların doğrudan **üretim öncesi kapı (*release gate*) kriterine** nasıl dönüştüğünü gösterir.
+
+---
+
+## ❓ Öz Değerlendirme Soruları
+
+1. **ISO/IEC 42001 Yapay Zekâ Yönetim Sistemi (AIMS), klasik bir şirket etik bildirisinden (*ethics manifesto*) hangi denetlenebilir unsurlarla ayrılır?**
+2. **IEEE 7000 *Value-Based Engineering* sürecinde paydaş değerlerinin somut sistem gereksinimlerine dönüştürülmesinde felsefecilerin özgün katkısı nedir?**
+3. **Klinik biyoetik kurullarında (IRB / HEC-C) özerklik ilkesi ile yararlılık/zarar vermeme ilkeleri çatıştığında nasıl bir önceliklendirme ve belgeleme süreci izlenir?**
+4. **Üretken yapay zekâ *kırmızı takım* (*AI Red-Teaming*) testlerinin yalnızca teknik sızma testinden farkı nedir? Hangi epistemik ve ahlaki riskler sınanır?**
+5. **IAPP AIGP sertifikası ile CIPP/E sertifikasını birlikte almak veri ve YZ yönetişiminde nasıl bir tamamlayıcılık oluşturur?**
+
+---
+
+## Kaynakça
+
+- ISO/IEC. (2023). *ISO/IEC 42001: Information technology – Artificial intelligence – Management system*.
+- IEEE. (2021). *IEEE Std 7000-2021: Standard Model Process for Addressing Ethical Concerns during System Design*.
+- UNESCO. (2021). *Recommendation on the Ethics of Artificial Intelligence*.
+- European Union. (2024). *Regulation (EU) 2024/1689 (Artificial Intelligence Act)*.
+- IAPP. *Artificial Intelligence Governance Professional (AIGP) Body of Knowledge*.
+- ASBH. *Core Competencies for Healthcare Ethics Consultation* (HEC-C).

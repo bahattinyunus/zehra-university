@@ -65,3 +65,41 @@ Felsefe araştırmalarında klasik eserlere yapılan göndermeler sayfa numaras�
 - [ ] **Biçimsel Okuryazarlık:** Temel küme kuramı ($\in, \subseteq, \cap, \cup$) ve önermeler mantığı bağlaçları ($\neg, \land, \lor, \to, \leftrightarrow$) tanındı.
 - [ ] **Akademik Yazım:** Kullanım-zikretme ayrımı, *straw man* (korkuluk) ve *ad hominem* safsatalarından kaçınma ve *principle of charity* (iyi niyet ilkesi) uygulamalı olarak kavrandı.
 - [ ] **Araştırma Araçları:** *PhilPapers*, *Stanford Encyclopedia of Philosophy (SEP)* ve *Internet Encyclopedia of Philosophy (IEP)* tarama becerisi kazanıldı.
+
+---
+
+## 🧩 Çözümlü Uygulamalı Vaka: Argüman Standartlaştırma ve Geçerlilik/Sağlamlık Testi
+
+**Kaynak Metin Parçası (Günlük Felsefi İddia):**
+*"Bilgi, kişinin yalnızca güçlü biçimde inandığı ve doğru olan şey değildir; çünkü tesadüfen doğru çıkan bir tahmin bilgi sayılmaz. Eğer bir inancın bilgi olması için gerekçelendirme de şartsa ve rasyonel kanıtı olmayan bir inanç gerekçelendirilmemişse, o hâlde yalnızca doğru bir tahmine sahip olan kimse bilgiye sahip değildir."*
+
+**Adım 1 – Standart Formda Öncül–Sonuç Ayrıştırması:**
+- `(P1)` Bilgi için doğruluk, inanç ve gerekçelendirme gereklidir ($K(s,p) \to (p \land B(s,p) \land J(s,p))$).
+- `(P2)` Tesadüfen doğru çıkan bir tahminin rasyonel gerekçelendirmesi yoktur ($\neg J(s,p)$).
+- `∴ (C)` Dolayısıyla tesadüfen doğru çıkan bir tahmin bilgi değildir ($\neg K(s,p)$).
+
+**Adım 2 – Biçimsel ve Analitik Değerlendirme:**
+- **Geçerlilik (*Validity*):** *Modus Tollens* ($A \to B,\; \neg B \vdash \neg A$) yapısına uyar; öncüller doğru kabul edilirse sonucun yanlış olması mantıksal olarak imkânsızdır → **Argüman GEÇERLİDİR.**
+- **Sağlamlık (*Soundness*):** Klasik Platoncu Gerekçelendirilmiş Doğru İnanç (JTB) tanımında öncüller makul görünür; ancak **Edmund Gettier (1963)** karşı-örnekleri `(P1)`'in bilgi için *yeterli* koşul olmadığını (yalnızca *gerekli* koşullar olabileceğini) göstermiştir. Yine de buradaki yönelim *gerekli koşul* olduğundan `(P1)` güçlü kalır; buna karşın güvenilirlikçi (*reliabilism*) epistemologlar "gerekçelendirme" kavramının içsel mi dışsal mı olduğunu tartışmaya devam eder.
+- **Akademik Yazım Uygulaması:** Metinde `'bilgi'` sözcüğünden bahsediliyorsa tek tırnakla (zikretme), kavramın kendisi analiz ediliyorsa tırnaksız (kullanım) yazılır; karşıt görüşe *iyi niyet ilkesi* (*principle of charity*) uyarınca en güçlü biçimiyle yer verilir.
+
+---
+
+## ❓ Öz Değerlendirme Soruları
+
+1. **Analitik–sentetik ve *a priori*–*a posteriori* ayrımlarını çaprazlayarak 2×2 bir tablo kurunuz; Kant'ın `sentetik a priori` önerme kategorisine (ör. $7+5=12$) neden ihtiyaç duyduğunu açıklayınız.**
+2. **Geçerli (*valid*) olup sağlam (*sound*) olmayan bir argüman örneği yazınız; ardından geçersiz (*invalid*) ama tüm öncülleri ve sonucu doğru bir argüman örneği veriniz.**
+3. **Stephanus, Bekker ve Kant A/B numaralandırmaları akademik felsefe atıflarında neden çeviri sayfa numaralarına göre zorunlu kabul edilir?**
+4. **Kullanım–zikretme (*use–mention*) ayrımının ihlal edildiği bir cümle örneği bularak düzeltiniz ve mantıksal belirsizliğini gösteriniz.**
+5. **Bir makale okurken *straw man* (korkuluk) safsatasına düşmemek için *principle of charity* (iyi niyet ilkesi) nasıl uygulanır?**
+
+---
+
+## Kaynakça
+
+- Zalta, E. N., & Nodelman, U. (Eds.). *Stanford Encyclopedia of Philosophy (SEP)*. Stanford University.
+- Platon. *Devlet* ve *Menon* (Stephanus edisyon numaralarıyla).
+- Aristoteles. *Nikomakhos'a Etik* (Bekker edisyon numaralarıyla).
+- Kant, I. (1781/1787). *Saf Aklın Eleştirisi (Kritik der reinen Vernunft – A/B Edisyonu)*.
+- Gettier, E. L. (1963). Is Justified True Belief Knowledge? *Analysis*, 23(6), 121–123.
+- Hurley, P. J., & Watson, L. (2018). *A Concise Introduction to Logic* (13th ed.). Cengage Learning.
