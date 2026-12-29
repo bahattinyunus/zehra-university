@@ -3,47 +3,101 @@
 # 🚀 Sosyal Hizmetler: İleri Uzmanlık ve Proje Tasarımı
 ### *Sosyal Hizmetler · Kademe 03 Ders ve Uygulama Modülü*
 
-> *“Düzen, doğru kayıt ve adil uygulama; kurumların güvenilirliğini inşa eden sessiz güçtür.” — **Ahi Evran***
+> *“Sosyal hizmetin gücü yalnızca yardım elini uzatmakta değil; bireyin ve topluluğun kendi onurunu, hakkını ve dayanıklılığını inşa eden adil sistemler kurmaktadır.” — **Jane Addams***
 
-Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencinin **Sosyal Hizmetler** alanında belirli bir uzmanlaşma hattına odaklanarak gerçek dünya kısıtları altında uçtan uca proje tasarlamasını sağlar.
+Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencinin **Sosyal Hizmetler** alanında belirli bir uzmanlaşma hattına odaklanarak gerçek saha kısıtları, etik ikilemler, mevzuat çerçevesi ve sınırlı kaynaklar altında uçtan uca bir **sosyal müdahale veya kurumsal proje** tasarlamasını sağlar.
 
 ---
 
 ## 1. İleri Uzmanlaşma Hatları (Specialization Tracks)
 
-| Uzmanlaşma Hattı | Çekirdek Problem Uzayı | Hedeflenen Başyapıt Çıktısı |
+Kademe 03 düzeyinde öğrenci, teorik bilgiyi somut toplumsal faydaya dönüştüren dört ana uygulama hattından birini seçer:
+
+| Uzmanlaşma Hattı | Çekirdek Problem Uzayı | Ana Paydaş ve Mevzuat | Hedeflenen Başyapıt Çıktısı |
+| :--- | :--- | :--- | :--- |
+| **Çocuk, Aile ve Koruyucu Hizmetler** | İhmal/istismar riski, koruyucu aile, okul devamsızlığı ve aile güçlendirme | 5395 sayılı ÇKK, 2828 sayılı SHÇEK, Aile ve Sosyal Hizmetler İl Müdürlükleri | Vaka değerlendirme dosyası ve aile destek müdahale planı |
+| **Yaşlı, Engelli ve Evde Bakım** | Erişilebilirlik, bakım veren tükenmişliği, sosyal izolasyon ve kurumsal bakım kalitesi | 5378 sayılı Engelliler Hakkında Kanun, yerel yönetimler, gündüzlü bakım merkezleri | Bireyselleştirilmiş bakım/erişilebilirlik projesi ve maliyet modeli |
+| **Göç, Kriz ve Afet Sonrası Sosyal Hizmet** | Psikososyal destek, geçici barınma uyumu, hassas grupların korunması ve hak erişimi | 6458 sayılı YUKK, AFAD psikososyal destek yönergesi, STK ağları | Kriz müdahale koordinasyon protokolü ve kaynak haritası |
+| **Tıbbi Sosyal Hizmet ve Toplum Temelli Rehabilitasyon** | Kronik hastalık uyumu, bağımlılık sonrası toplumsal entegrasyon, taburculuk planlaması | Hastane sosyal hizmet birimleri, Yeşilay, İŞKUR, KVKK | Disiplinlerarası taburculuk/rehabilitasyon iş akışı ve etki raporu |
+
+---
+
+## 2. Kuramsal Proje Tasarımı: Mantıksal Çerçeve ve Etki Modellemesi
+
+İleri düzey bir sosyal hizmet projesi “iyi niyetli etkinlikler listesi” değildir; nedensel bağlantıları sınanabilen bir **Değişim Kuramı (Theory of Change)** ve **Mantıksal Çerçeve Matrisi (LogFrame)** üzerine kurulur.
+
+### Değişim Kuramı Zinciri
+$$\text{Girdiler (Bütçe, Personel, Mekân)} \rightarrow \text{Faaliyetler (Danışmanlık, Eğitim, Yönlendirme)} \rightarrow \text{Çıktılar (Hizmet Alan Sayısı)} \rightarrow \text{Sonuçlar (Kısa/Orta Vadeli İyileşme)} \rightarrow \text{Etki (Sürdürülebilir Toplumsal Refah)}$$
+
+### SMART Gösterge ve Ödünleşim (Trade-Off) Çerçevesi
+Her hedef ölçülebilir (**S**pecific, **M**easurable, **A**chievable, **R**elevant, **T**ime-bound) bir göstergeye bağlanır. Ayrıca kaynaklar sınırlı olduğundan dört boyut arasında dengeli ödünleşim yapılır:
+
+| Boyut | Temel Tasarım Sorusu | Doğrulama Yöntemi |
 | :--- | :--- | :--- |
-| **Resmi Süreç & Dokümantasyon** | Arşiv, evrak yönetimi, dilekçe ve süre takibi | Örnek yazışma ve arşiv seti |
-| **Finansal & İdari İşlemler** | Muhasebe, vergi, banka mutabakatı ve raporlama | Aylık kontrol ve bilanço özeti |
-| **Saha Güvenliği & Acil Durum** | Müdahale planı, risk analizi ve koordinasyon | Tesis güvenlik ve tatbikat dosyası |
-| **DGS & Lisans Tamamlama** | İlgili lisans programına dikey geçiş hazırlığı | DGS çalışma ve ders planı |
+| **Müdahale Etkisi ve Kapsayıcılık** | Hedeflenen dezavantajlı grup gerçekten ölçülebilir fayda görüyor mu? | Ön-test/son-test ölçekleri, vaka izlem formları, odak grup |
+| **Etik, Gizlilik ve İnsan Hakları** | Bilgilendirilmiş onam, damgalamadan kaçınma ve KVKK tam sağlanıyor mu? | Etik kontrol listesi, anonimleştirilmiş veri protokolü |
+| **Maliyet ve Kaynak Verimliliği** | Birim yararlanıcı başına düşen maliyet gerçekçi ve sürdürülebilir mi? | Bütçe tablosu, birim maliyet oranı ve alternatif senaryo analizi |
+| **Risk ve Kriz Yönetimi** | Direnç, kaynak kesintisi, güvenlik veya müracaatçı krizi için B planı var mı? | Risk olasılık-etki matrisi ve yönlendirme/sevk zinciri |
 
 ---
 
-## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi
+## 3. Adım Adım Proje ve Müdahale Geliştirme Süreci
 
-İleri düzey **Sosyal Hizmetler** projelerinde tek boyutlu optimizasyon yerine aşağıdaki dört kısıt dengelenir:
+```mermaid
+flowchart LR
+    A["İhtiyaç & Ekosistem Analizi"] --> B["Paydaş & Risk Haritası"]
+    B --> C["Mantıksal Çerçeve & Bütçe"]
+    C --> D["Pilot Uygulama & Etik Denetim"]
+    D --> E["Etki Değerlendirme & Raporlama"]
+    E -->|"Sürdürülebilirlik & Yaygınlaştırma"| A
+```
 
-| Boyut | Temel Soru | Doğrulama Yöntemi |
-| :--- | :--- | :--- |
-| **Performans / Etki** | Hedeflenen ölçüt ölçülebilir düzeyde karşılanıyor mu? | Kıyaslama, test verisi veya pilot uygulama |
-| **Güvenilirlik / Risk** | Kenar durumlar ve olası arıza modları yönetiliyor mu? | Stres testi, FMEA veya duyarlılık analizi |
-| **Maliyet / Kaynak** | Zaman, bütçe, enerji veya iş gücü sınırı korunuyor mu? | Bütçe/maliyet tablosu ve alternatif analizi |
-| **Etik / Sürdürülebilirlik** | Yasal, çevresel ve toplumsal etki kabul edilebilir mi? | Mevzuat, gizlilik ve yaşam döngüsü kontrolü |
-
----
-
-## 3. Uygulamalı Proje Geliştirme Aşamaları
-
-1. **Kapsam ve Kısıt Belgesi (Hafta 1–2):** Problem tanımı, ölçülebilir başarı kriterleri ve kapsam dışı maddeler netleştirilir.
-2. **Alternatif Tasarım İncelemesi (Hafta 3–5):** En az iki yaklaşım avantaj/dezavantaj matrisiyle karşılaştırılır ve gerekçeli seçim yapılır.
-3. **Prototip ve Doğrulama (Hafta 6–11):** Çalışan model, analiz, vaka dosyası veya tasarım iterasyonlarla test edilerek revize edilir.
-4. **Final Teslim ve Savunma (Hafta 12–14):** Rapor, yeniden üretilebilir dosyalar ve yönetici özeti akran/jüri değerlendirmesine sunulur.
+1. **İhtiyaç ve Kök Neden Analizi (Hafta 1–2):** Sorun ağacı (problem tree) tekniğiyle belirtiler değil, yapısal nedenler ayrıştırılır. Yerel demografik veriler, saha gözlemleri ve hak sahipleriyle yapılan görüşmeler toplanır.
+2. **Hedef ve Alternatif Strateji Seçimi (Hafta 3–5):** En az iki müdahale alternatifi (örneğin yalnızca nakdi destek vs. psikososyal destek + mesleki yönlendirme + hak savunuculuğu) etki, maliyet ve sürdürülebilirlik açısından puanlanır.
+3. **Prototip Uygulama Planı ve Veri Araçları (Hafta 6–11):** Vaka başvuru formu, aydınlatılmış onam metni, gizlilik/KVKK taahhüdü, kurumlararası sevk protokolü ve haftalık izlem çizelgesi hazırlanır.
+4. **Değerlendirme, Savunma ve Yaygınlaştırma (Hafta 12–14):** Final dosyası; yönetici özeti, mantıksal çerçeve matrisi, bütçe, risk planı ve etik değerlendirme ekiyle birlikte jüri/akran savunmasına sunulur.
 
 ---
 
-## 4. Önerilen İleri Araç Yığını
+## 4. Adım Adım Uygulamalı Proje Atölyesi: “Bakım Veren Destek Ağı” Tasarımı
 
-- **Ofis & Tablo:** `LibreOffice Writer/Calc`, `Excel/Sheets`, `PDF Araçları`
-- **Takip & Arşiv:** `Notion`, `Google Calendar`, `Yerel Yedekleme`
-- **Mevzuat & Bilgi:** `mevzuat.gov.tr`, `Resmi Gazete`, `Anki`
+**Senaryo:** Bir ilçede yatağa bağımlı yaşlılara evde bakan 60 aile üyesi arasında yüksek tükenmişlik, sosyal izolasyon ve sağlık sorunları tespit edilmiştir. 6 aylık pilot bir sosyal hizmet projesi tasarlanacaktır.
+
+1. **Adım 1 — Problem ve Hedef Tanımı:** Kök neden analizi; gündüzlü kısa süreli bakım (respite care) eksikliği, bakım tekniği bilgisi yetersizliği ve duygusal destek ağı yokluğunu ortaya koyar. *Hedef:* 6 ay sonunda katılımcıların en az %75'inde bakım yükü skorunda ölçülebilir düşüş sağlamak.
+2. **Adım 2 — Birim Maliyet ve Kaynak Planı:** Toplam pilot bütçe **180.000 TL** (eğitim materyali, haftalık grup çalışması mekân desteği, ayda iki kez ev içi geçici bakım desteği, ulaşım/iletişim) olarak planlanmıştır.
+   - Birim yararlanıcı başına toplam maliyet: $180.000 / 60 = 3.000\text{ TL}$ (6 aylık dönem).
+   - Aylık yararlanıcı başına maliyet: $3.000 / 6 = 500\text{ TL/ay}$.
+   Bu değer, kurumsal yatılı bakım maliyetinin çok altında olduğu için yüksek **maliyet-etkinlik** sunar.
+3. **Adım 3 — İzlem Göstergeleri (KPI):**
+   - *Çıktı Göstergesi:* 6 ayda 12 yapılandırılmış psikoeğitim oturumu ve 60 aileye en az 2 kez geçici bakım desteği verilmesi.
+   - *Sonuç Göstergesi:* Zarit Bakım Verme Yükü Ölçeği (ZBİ) ortalamasında başlangıca göre ≥ %20 düşüş; devamsızlık oranının %15 altında kalması.
+4. **Adım 4 — Etik ve Risk Önlemleri:** Katılım gönüllüdür; görüşme kayıtları şifreli/kodlu tutulur (isim yerine `V-01`..`V-60`). Şiddet veya acil tıbbi ihmal bulgusunun saptanması hâlinde 112 / ilgili il müdürlüğü acil sevk protokolü derhâl işletilir. *Risk:* Kırsal mahallelerdeki bakım verenlerin ulaşımdan ötürü katılamaması → *Önlem:* Hibrit ev ziyareti ve mahalle odalarında gezici grup modeli.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+- **Yanılgı 1: “Sosyal hizmet projesi sadece hayırseverlik ve yardım kolisi dağıtmaktır.”** *Eleştiri:* Hak temelli ve güçlendirme odaklı (empowerment) sosyal hizmet, geçici bağımlılık yaratmak yerine bireyin haklarına erişimini, kendi karar alma kapasitesini ve destek ağlarını kalıcı olarak güçlendirir.
+- **Yanılgı 2: “Katılımcı sayısı ne kadar yüksekse proje o kadar başarılıdır.”** *Eleştiri:* Bu, *çıktı* ile *sonuç/etki* kavramlarını karıştırmaktır. 500 kişiye tek seferlik broşür dağıtmak yüksek çıktı üretir; ancak davranış, yaşam kalitesi veya hak erişiminde kalıcı bir iyileşme (*etki*) doğurmayabilir.
+- **Yanılgı 3: “Müracaatçının her sorunu için tüm bilgiyi ailesiyle paylaşmak iyidir.”** *Eleştiri:* Gizlilik ve özerklik sosyal hizmet etiğinin temelidir. Müracaatçının açık rızası olmadan kişisel bilgi paylaşımı (yaşamı tehdit eden yasal bildirim zorunluluğu olan acil durumlar hariç) ciddi etik ve hukuki (KVKK) ihlaldir.
+- **Yanılgı 4: “Sürdürülebilirlik yalnızca yeni hibe bulmaktır.”** *Eleştiri:* Gerçek sürdürülebilirlik; proje bitiminde belediye, hastane, okul veya yerel STK iş birliğine entegre olabilen kurumsal süreç ve gönüllü/akran ağları kurabilmektir.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. **Seçeceğiniz bir uzmanlaşma hattında “çıktı”, “sonuç” ve “etki” göstergeleri arasında nasıl somut bir ayrım kurarsınız?** *(İpucu: Katılımcı sayısı, ölçek puan değişimi ve uzun vadeli yaşam kalitesi ayrımını kullanın.)*
+2. **İleri düzey bir sosyal hizmet projesinde gizlilik ilkesi ile yasal bildirim zorunluluğu ne zaman çatışır ve bu ikilem nasıl yönetilir?** *(İpucu: Çocuk istismarı, yakın yaşam tehdidi ve süpervizyon/kurumsal protokol.)*
+3. **Kendi proje fikriniz için toplam bütçe sabitken etkiyi koruyacak iki farklı maliyet-etkinlik optimizasyonu önerin.** *(İpucu: Kamu/yerel yönetim mekân paylaşımı, akran desteği veya vaka triyajı.)*
+4. **Değişim Kuramı (Theory of Change) şemanızdaki en kırılgan varsayım hangisidir ve bu varsayım çökerse B planınız nedir?** *(İpucu: Katılımcı devamlılığı veya paydaş kurum koordinasyonu riskini sorgulayın.)*
+5. **“Yardım odaklı” yaklaşım ile “hak ve güçlendirme odaklı” sosyal hizmet yaklaşımını müracaatçı özerkliği açısından karşılaştırın.** *(İpucu: Bağımlılık vs. kendi kaderini tayin hakkı — self-determination.)*
+
+---
+
+## Kaynakça
+
+- **IFSW / IASSW** — *Global Social Work Statement of Ethical Principles*: Uluslararası sosyal hizmet etik ilkeleri ve insan hakları çerçevesi.
+- **M. Payne** — *Modern Social Work Theory*: Güçlendirme, ekolojik sistem ve kriz müdahalesi kuramları.
+- **A. Zastrow** — *Introduction to Social Work and Social Welfare*: Vaka yönetimi, uygulama alanları ve profesyonel standartlar.
+- **Türkiye Cumhuriyeti Mevzuatı** — *2828 Sayılı SHÇEK Kanunu*, *5395 Sayılı Çocuk Koruma Kanunu*, *5378 Sayılı Engelliler Hakkında Kanun* ve *6698 Sayılı KVKK*.
+- **P. H. Rossi, M. W. Lipsey & G. T. Henry** — *Evaluation: A Systematic Approach*: Sosyal program tasarımı, mantıksal çerçeve ve etki değerlendirme metodolojisi.
