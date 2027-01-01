@@ -3,6 +3,16 @@
 Bu dosya, deponun ve canlı sitenin öne çıkan değişikliklerini tarih sırasıyla tutar.
 İçerik eklemelerinin tam dökümü için `git log` kullanın.
 
+## 2026-12-30 — Dalga 5 kapsamlı geliştirme: 210 ders uzun makale ve 100 bölüm bilgi testi
+
+### İçerik
+- **Dalga 5 ders genişletmesi**: en kısa 210 ders modülü (`01`: 14, `02`: 14, `03`: 48, `04`: 93, `06`: 41) her bölümün kendi disiplinine özgü tarihsel/kavramsal/yöntemsel/kurumsal çerçeve, adım adım çözümlü vaka/sayısal örnek, sık yapılan kavram yanılgıları ve ipuçlu öz değerlendirme sorularıyla uzun akademik makale biçimine çıkarıldı (en az 760, ortalama 887 kelime). **450 kelime altı ders: 0.**
+- **Önceki içerik dalgaları (özet)**: Dalga 2 (201 ders modülü, 0 editoryal öneri + 24 yeni test), Dalga 3 (200 ders uzun makale, 400 kelime altı: 0) ve Dalga 4 (208 ders uzun makale, 430 kelime altı: 0 + 25 yeni test).
+
+### Site (`apps/web`, `apps/site`)
+- **40 yeni interaktif bilgi testi (160 yeni soru)**: toplam **100 bölüm / 400 soru** ve **19/19 fakülte ve birimde** aktif test kapsamı (Hukuk, Fen, Mimarlık ve İletişim fakültelerinde %100 bölüm kapsamı; Spor, Turizm, Ziraat, Eğitim, Güzel Sanatlar, MYO, Disiplinlerarası, Sertifika ve Ortak Dersler birimlerine yeni testler).
+- `apps/web/src/data/assessments.ts` ve `apps/site/src/data/assessments.ts` bayt düzeyinde özdeş tutuldu ve Node.js doğrulama betiğiyle sınandı.
+
 ## 2026-12-25 — Kurucu çalışmalar ve açık erişimli derlemeler
 
 ### İçerik

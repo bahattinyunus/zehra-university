@@ -7,6 +7,12 @@
 
 Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencinin **Nükleer Eczacılık** alanında belirli bir uzmanlaşma hattına odaklanarak gerçek dünya kısıtları altında uçtan uca proje tasarlamasını sağlar.
 
+### Tarihsel ve Kavramsal Çerçeve
+
+Nükleer eczacılıkta ileri uygulama ve tasarım süreçleri; radyoizotopların kısa fiziksel yarı ömürlerini, hasta radyasyon dozimetrisini ve GMP (İyi Üretim Uygulamaları) sterilite koşullarını eş zamanlı yöneten yüksek hassasiyetli bir klinik mühendisliktir. Klasik ilaç üretiminden farklı olarak radyofarmasötiklerin etkinliği üretim anından enjeksiyon anına kadar sürekli üstel bozunmaya uğrar.
+
+Bu kademede sıcak hücre (hot cell) koruyucu tasarımı, radyokimyasal saflık kalite kontrolü (TLC/HPLC) ve ALARA (Mümkün Olan En Düşük Düzeyde Radyasyon) ilkeleri uçtan uca bir proje dosyasında birleştirilir.
+
 ---
 
 ## 1. İleri Uzmanlaşma Hatları (Specialization Tracks)
@@ -50,7 +56,40 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 
 ---
 
-## 4. Önerilen İleri Araç Yığını
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: F-18 FDG Doz Hazırlığında Radyoaktif Bozunma ve Ön-Yükleme Hesabı
+
+**Problem:** PET görüntülemede yaygın kullanılan $^{18}\text{F}$-FDG radyonüklidinin fiziksel yarı ömrü $T_{1/2} = 109.8\ \text{dk}$'dır. Bir hastaya saat $10:00$'da $A(t) = 370\ \text{MBq}$ ($10\ \text{mCi}$) aktivite enjekte edilecektir. Üretim ve kalite kontrol transfer süresi $t = 60\ \text{dk}$ ise saat $09:00$'da hazırlanması gereken başlangıç aktivitesi ($A_0$) ne olmalıdır?
+
+**Adım 1 — Bozunma Sabiti ($\lambda$):**
+$$\lambda = \frac{\ln 2}{T_{1/2}} = \frac{0.6931}{109.8} \approx 0.006313\ \text{dk}^{-1}$$
+
+**Adım 2 — Başlangıç Aktivitesi:**
+$$A_0 = A(t)\,e^{\lambda t} = 370 \times e^{0.006313 \times 60} = 370 \times e^{0.3788} \approx 540.4\ \text{MBq}$$
+
+**Yorum:** Bir saatlik gecikme başlangıç aktivitesini $\%46$ artırmayı zorunlu kılar. Bu durum lojistik gecikmenin hem hasta doz planlamasını hem de personel radyasyon maruziyetini doğrudan büyüttüğünü gösterir.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Biyolojik ve Fiziksel Yarı Ömrü Karıştırma:** Vücut içindeki gerçek temizlenme hızı etkin yarı ömre ($1/T_{\text{eff}} = 1/T_p + 1/T_b$) bağlıdır.
+2. **Aktiviteyi Doğrusal Azalıyor Sanma:** Radyoaktif bozunma doğrusal değil üsteldir; 2 yarı ömürde aktivite sıfırlanmaz, dörtte birine iner.
+3. **Kurşun Zırhın Her Radyasyonu Aynı Kestiği İnancı:** Yüksek enerjili beta yayıcılarda doğrudan kurşun kullanımı ikincil Bremsstrahlung X-ışını üretir.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Transfer süresi 60 dakika yerine 109.8 dakika (1 tam yarı ömür) olursa hazırlanması gereken $A_0$ kaç MBq olur?
+   *İpucu: $e^{\ln 2} = 2$ çarpanını uygulayınız.*
+2. Radyofarmasötikte 'radyokimyasal saflık' ile 'radyonüklidik saflık' arasındaki fark nedir?
+   *İpucu: İstenen kimyasal bağlanma oranı ile istenmeyen izotop karışımını ayırt ediniz.*
+3. ALARA ilkesinin üç temel operasyonel ayağı nelerdir?
+   *İpucu: Zaman, mesafe ve zırhlama kurallarını açıklayınız.*
+
+---
+
+## 7. Önerilen İleri Araç Yığını
 
 - **Biyoinformatik:** `Biopython`, `Bioconductor (R)`, `BLAST`, `Scanpy`, `Nextflow`
 - **Yapısal & Kimya:** `PyMOL`, `ChimeraX`, `RDKit`, `AutoDock Vina`, `AlphaFold DB`

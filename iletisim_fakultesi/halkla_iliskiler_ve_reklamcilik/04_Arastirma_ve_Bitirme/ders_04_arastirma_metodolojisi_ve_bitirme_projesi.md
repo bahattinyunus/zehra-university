@@ -7,6 +7,12 @@
 
 Bu modül, **Halkla İlişkiler ve Reklamcılık** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Halkla ilişkiler ve reklamcılıkta araştırma metodolojisi ve bitirme projesi, yaratıcı kampanya kurgusunu hedef kitle analizi, medya ekonomisi ve ölçülebilir etki değerlendirmesiyle birleştirir. Bir iletişim kampanyasının başarısı yalnız estetik özgünlük veya beğeni sayılarıyla değil; erişim, frekans, marka hatırlanırlığı, tutum değişimi ve edinim maliyeti gibi tekrarlanabilir performans göstergeleriyle sınanmalıdır.
+
+Bu çerçevede öğrenci, nicel medya planlama denklemleriyle (GRP, CPM, CPA) nitel odak grup/söylem analizlerini karma yöntem deseninde buluşturur. Etik reklam ilkeleri, şeffaf sponsorluk beyanı ve güvenilir ölçüm metrikleri, kampanya raporunun hem sektörel karar vericiler hem de akademik jüri nezdinde geçerlik kazanmasını sağlar.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,46 @@ Bu modül, **Halkla İlişkiler ve Reklamcılık** alanında lisans bitirme proj
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Kampanya Medya Planında GRP, CPM ve Edinim Maliyeti (CPA) Analizi
+
+Bir bitirme kampanyasında $180{,}000\ \mathrm{TL}$ dijital medya bütçesiyle hedef kitlede $1{,}500{,}000$ gösterim satın alınıyor. Analitik rapora göre hedef kitlenin $\%60$'ına ortalama $4{,}0$ sıklıkla erişilmiş, reklam tıklama oranı $\mathrm{CTR} = \%2{,}0$ ve tıklayanların $\%3{,}0$'ü dönüşüm (kayıt/satın alma) tamamlamıştır.
+
+1. Brüt Reyting Puanı (GRP) ve Bin Gösterim Maliyeti (CPM):
+
+$$\mathrm{GRP} = \text{Erişim (\%)} \times \text{Ortalama Sıklık} = 60 \times 4{,}0 = 240$$
+
+$$\mathrm{CPM} = \frac{180{,}000}{1{,}500{,}000} \times 1{,}000 = 120\ \mathrm{TL}$$
+
+2. Tıklama, dönüşüm ve edinim maliyeti (CPA):
+
+$$\text{Tıklama} = 1{,}500{,}000 \times 0{,}02 = 30{,}000,\quad \text{Dönüşüm} = 30{,}000 \times 0{,}03 = 900$$
+
+$$\mathrm{CPA} = \frac{180{,}000}{900} = 200\ \mathrm{TL/dönüşüm}$$
+
+Eğer kazanılan müşteri yaşam boyu değeri $160\ \mathrm{TL}$ ise düşük CPM'e rağmen kampanya ekonomik olarak zarar eder; optimizasyon yalnız görünürlüğe değil dönüşüm hunisi kalitesine ve hedef kitle segmentasyonuna yönelmelidir.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Yüksek Gösterim = Başarılı Kampanya:** Yanlış kitleye ulaşan milyonlarca gösterim (vanity metrics) marka değeri veya dönüşüm üretmeden bütçeyi tüketir.
+2. **Erişim ve Sıklık Birbirinden Bağımsızdır:** Sabit bütçede frekansı aşırı artırmak yeni tekil kişilere ulaşmayı kısıtlar ve reklam körlüğü (wear-out) yaratır.
+3. **Beğeni Sayısı Tutum Değişimini Kanıtlar:** Sosyal medya etkileşimi satın alma niyeti veya güven artışı için tek başına geçerli ölçüt değildir; kontrol gruplu marka algı testi gerekir.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Aynı bütçe ve tıklama oranıyla dönüşüm oranı $\%3{,}0$'ten $\%4{,}0$'e yükselirse yeni CPA kaç TL olur?
+   *İpucu: Dönüşüm $1{,}200$'e çıkar ve $\mathrm{CPA} = 180{,}000 / 1{,}200 = 150\ \mathrm{TL}$'ye düşer.*
+2. Bir kampanyada ortalama sıklık $12$ düzeyine ulaştıysa izleyici psikolojisi açısından hangi risk doğar?
+   *İpucu: Bıkkınlık ve marka karşıtı olumsuz tutum (reklam yorgunluğu) riski belirginleşir.*
+3. Bitirme araştırmasında reklam mesajının nedensel etkisini kanıtlamak için hangi deneysel desen tercih edilir?
+   *İpucu: Hedef kitleyi rastgele atayan A/B testi veya kontrol gruplu ön-test/son-test tasarımı kullanılır.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **M. McLuhan** — *Understanding Media*: Medya ekolojisi klasiği.
 - **B. Kovach & T. Rosenstiel** — *The Elements of Journalism*: Doğruluk ve gazetecilik etiği.

@@ -7,6 +7,12 @@
 
 Bu modül, **Sınıf Öğretmenliği** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Sınıf öğretmenliğinde bitirme araştırması, ilkokul düzeyindeki okuma-yazma, temel matematik kavramları ve sosyal-duygusal becerilerin gelişimini yaş grubuna uygun ve etik ilkelere duyarlı ölçüm araçlarıyla incelemeyi gerektirir. Çocuklarla yapılan araştırmalarda yalnızca akademik sonuç puanlarına bakmak yeterli değildir; gelişimsel doğası gereği okuma akıcılığı, anlama doğruluğu ve öğrenme motivasyonu birlikte izlenmelidir.
+
+Ayrıca ilkokul döneminde olgunlaşma ve aile desteği son derece hızlı ilerlediğinden, tek seferlik kesitsel ölçümler yerine tekrarlı gelişim izleme (eğim analizi) ve karşılaştırma gruplu tasarımlar daha güvenilir kanıt üretir. Araştırmacının veli onam formu, çocuk onayı (assent) ve okul yönetimi izin süreçlerini veri toplamadan önce tamamlaması vazgeçilmez yöntemsel koşuldur.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,40 @@ Bu modül, **Sınıf Öğretmenliği** alanında lisans bitirme projesi veya uyg
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: İlkokul 2. Sınıfta Okuma Akıcılığı (DKD) Gelişim Eğimi ve Eşleştirilmiş t-Testi
+
+Bir ilkokul 2. sınıf şubesinde ($n = 25$) $12$ haftalık eşli okuma (paired reading) müdahalesi öncesi ve sonrası Dakikada Doğru Okunan Kelime (DKD) ortalamaları ölçülmüştür. Sınıfın ön test ortalaması $\bar{x}_1 = 42{,}0$ DKD, son test ortalaması $\bar{x}_2 = 60{,}0$ DKD olup toplam ortalama artış $\bar{d} = 18{,}0$ DKD ve farkların standart sapması $s_d = 12{,}5$ bulunmuştur. Haftalık gelişim eğimi:
+
+$$m = \frac{18{,}0\text{ DKD}}{12\text{ hafta}} = 1{,}50\text{ DKD/hafta}$$
+
+Eşleştirilmiş $t$-testi ve etki büyüklüğü:
+
+$$t = \frac{\bar{d}}{s_d / \sqrt{n}} = \frac{18{,}0}{12{,}5 / \sqrt{25}} = \frac{18{,}0}{2{,}50} = 7{,}20, \quad d_{\text{Cohen}} = \frac{18{,}0}{12{,}5} = 1{,}44$$
+
+$df = 24$ için artış istatistiksel olarak anlamlıdır; ancak kontrol şubesi olmadan bu $1{,}50$ DKD/hafta eğiminin ne kadarının olağan gelişimden kaynaklandığı ayrı olarak yorumlanmalıdır. Ayrıca okuma doğruluk oranı ($\ge \%95$) ve anlama soruları kontrol edilmeden hız artışı tek başına başarı sayılmaz.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Okuma hızını (DKD) okuduğunu anlamanın doğrudan eşdeğeri kabul etmek:** Mekanik olarak hızlı ama yüksek hatalı okuyan öğrenci metni anlamlandırıyor olmayabilir; prozodi ve anlama düzeyi birlikte ölçülmelidir.
+2. **Çocuklara uygulanan uzun anketlerde yetişkin tipi 7'li Likert ölçeğini aynen kullanmak:** İlkokul öğrencilerinin soyut dereceleme kapasitesi sınırlıdır; görsel yüz ifadeli veya 3'lü kısa ölçekler ve birebir sesli okuma tercih edilmelidir.
+3. **1. ve 2. sınıfta yaşanan doğal okuma sıçramasını tümüyle öğretim materyaline bağlamak:** İlk okuryazarlık döneminde doğal olgunlaşma çok hızlıdır; bu yüzden paralel bir karşılaştırma sınıfı veya norm eğimi referansı şarttır.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Aynı sınıfta iki öğrenci $12$ hafta sonunda $\%80$ doğrulukla yüksek okuma hızına ulaştıysa pedagojik çıkarımınız ne olur?
+   *İpucu: Metin düzeyinin öğrencinin bağımsız okuma seviyesinin üzerinde olduğunu değerlendirip daha kolay metinlerle doğruluk odaklı çalışma başlatılmalıdır.*
+2. Sınıf içi matematik oyunu araştırmasında cinsiyet ve sosyoekonomik düzeyin etkisini gözden kaçırmamak için ne yaparsınız?
+   *İpucu: Ön test puanlarıyla birlikte alt grup dağılımlarını raporlayıp örneklemin heterojenliğini açıkça tartışın.*
+3. Küçük yaş grubuyla yapılan araştırmada 'veli onamı' yanında neden ayrıca 'çocuk onayı' (assent) aranır?
+   *İpucu: Çocuğun özerkliğini ve katılmama hakkını korumak için yaşa uygun sade bir dille gönüllü katılımının doğrulanması çağdaş araştırma etiğinin gereğidir.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **J. Biggs & C. Tang** — *Teaching for Quality Learning at University*: Yapıcı hizalama standardı.
 - **R. E. Slavin** — *Educational Psychology*: Gelişim, öğrenme ve sınıf uygulaması.

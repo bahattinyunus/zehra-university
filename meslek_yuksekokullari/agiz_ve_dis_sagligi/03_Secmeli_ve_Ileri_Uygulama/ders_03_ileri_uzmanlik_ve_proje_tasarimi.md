@@ -7,6 +7,12 @@
 
 Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencinin **Ağız ve Diş Sağlığı** alanında belirli bir uzmanlaşma hattına odaklanarak gerçek dünya kısıtları altında uçtan uca proje tasarlamasını sağlar.
 
+### Tarihsel ve Kavramsal Çerçeve
+
+Ağız ve diş sağlığında ileri uzmanlık, klinik asistanlık ve çapraz enfeksiyon kontrolünün ötesine geçerek toplum ağız sağlığı taramaları, koruyucu flor/fissür örtücü programları ve dijital klinik iş akışlarını (CAD/CAM, panoramik radyografi radyasyon güvenliği) kapsar. DSÖ ağız sağlığı hedeflerini izlemek için uluslararası standart olarak kullanılan DMFT (Çürük - Decayed, Kayıp - Missing, Dolgulu - Filled dişler) indeksi, hem bireysel tedavi ihtiyacını hem de toplum düzeyindeki koruyucu hizmet başarısını nicel olarak ortaya koyar.
+
+Bu uygulama kademesinde proje tasarımı, yalnızca klinik malzeme stoklaması değil; enfeksiyon zinciri kırılması (otoklav biyolojik indikatör doğrulaması), ergonomik dört elli çalışma ve tarama verilerinin istatistiksel izlenmesi üzerine kuruludur. İyi yapılandırılmış bir koruyucu ağız sağlığı projesi, restoratif ve protetik tedavi yükünü uzun vadede ciddi oranda azaltır.
+
 ---
 
 ## 1. İleri Uzmanlaşma Hatları (Specialization Tracks)
@@ -50,7 +56,41 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 
 ---
 
-## 4. Önerilen İleri Araç Yığını
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: İlköğretim Tarama Projesinde DMFT İndeksi ve Tedavi/Bakım İndeksi Analizi
+
+Bir toplum ağız ve diş sağlığı projesi kapsamında $N = 120$ ilköğretim öğrencisi taranmıştır. Toplam daimi diş bulguları: tedavi edilmemiş çürük diş sayısı $D = 144$, çürük nedeniyle kaybedilmiş diş sayısı $M = 36$ ve dolgulu diş sayısı $F = 180$ olarak kaydedilmiştir.
+
+1. **Ortalama DMFT indeksi:**
+$$\text{DMFT} = \frac{D + M + F}{N} = \frac{144 + 36 + 180}{120} = \frac{360}{120} = 3.00$$
+Öğrenci başına düşen bileşenler: $D/N = 1.20$, $M/N = 0.30$ ve $F/N = 1.50$'dir.
+
+2. **Bakım İndeksi (Care Index = $F / \text{DMFT}$):**
+$$\text{Care Index} = \frac{180}{360} \times 100 = \%50.0$$
+
+**Eleştirel Yorum:** $\text{DMFT} = 3.00$ değeri 12 yaş grubu için DSÖ'nün "orta düzey" çürük prevalansı bandındadır. Toplam etkilenen dişlerin yalnızca yarısının ($\%50.0$) tedavi edilmiş (dolgulu) olması ve $144$ aktif çürük dişin açıkta beklemesi, okul temelli flor uygulaması ve sevk zinciri projesinin önceliklendirilmesi gerektiğini gösterir.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Süt Dişleri İle Daimi Dişleri Aynı DMFT İndeksinde Toplamak:** Daimi dişler için büyük harfli DMFT, süt dişleri için ise küçük harfli dmft/dft kullanılır; ikisini karıştırmak epidemiyolojik karşılaştırılabilirliği bozar.
+2. **DMFT Değerinin Yüksek Olmasını Yalnızca Mevcut Kötü Ağız Hijyeni Göstergesi Sanmak:** DMFT yaşam boyu kümülatif çürük deneyimini ölçer; yüksek F bileşeni aslında geçmişte iyi tedavi erişimi olduğunu da yansıtabilir.
+3. **Otoklav Kimyasal İndikatörünün Renk Değiştirmesini Tam Sterilizasyon Kanıtı Saymak:** Kimyasal bant çoğunlukla yalnızca sıcaklık/süre maruziyetini gösterir; gerçek mikrobiyolojik öldürme doğrulaması düzenli biyolojik indikatör (spor testi) ile yapılır.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Önleyici ve tedavi edici program sonrası 144 çürük dişin 72'si dolguyla tedavi edilirse yeni DMFT ve Bakım İndeksi kaç olur?
+   *İpucu: D'den 72 düşüp F'ye 72 eklediğinizde toplam DMFT'nin sabit kaldığını, Bakım İndeksinin ise %70'e çıktığını gözlemleyin.*
+2. Klinik diş çekim odasında dört elli çalışma tekniği hem hekim yorgunluğunu hem de çapraz kontaminasyon riskini nasıl azaltır?
+   *İpucu: Doğru enstrüman transfer zonu, aspirasyon kontrolü ve steril alan disiplini üzerinden açıklayın.*
+3. İntraoral radyografide ALARA (mümkün olan en düşük düzey) ilkesini sağlamak için hangi iki temel fiziksel önlem alınır?
+   *İpucu: Kurşun önlük/tiroit koruyucu, dikdörtgen kolimatör ve dijital sensör kullanımıyla doz azaltımını özetleyin.*
+
+---
+
+## 7. Önerilen İleri Araç Yığını
 
 - **Kayıt & Eğitim:** `Anki`, `WHO ICD-11 Tarayıcı`, `HBYS Eğitim Demoları`
 - **Güvenlik & Kalite:** `SKS Kontrol Listeleri`, `Excel/Sheets (IQC grafikleri)`

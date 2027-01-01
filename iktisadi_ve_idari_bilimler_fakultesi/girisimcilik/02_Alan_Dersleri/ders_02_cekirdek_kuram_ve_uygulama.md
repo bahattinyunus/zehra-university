@@ -7,6 +7,12 @@
 
 Stratejik yönetim, pazarlama, finansal okuryazarlık, insan kaynakları, ticaret ve operasyon disiplinlerini vaka temelli sentezler. Bu modül, **Girişimcilik** bölümünün zorunlu alan omurgasını 14 haftalık yapılandırılmış ders ve teslimat planıyla sunar.
 
+### Tarihsel ve Kavramsal Çerçeve
+
+Girişimcilikte çekirdek kuram ve uygulama, parlak bir ürün fikrinin sürdürülebilir ve ölçeklenebilir bir işletme modeline dönüşüp dönüşemeyeceğini birim ekonomi (unit economics) ve stratejik karar analiziyle sınar. Erken aşama girişimlerin büyük bölümü ürün eksikliğinden değil; müşteri edinim maliyetinin (CAC) müşteri yaşam boyu değerini (LTV) aşması veya nakit tükenme hızının (burn rate) gelir büyümesinden hızlı olması nedeniyle başarısız olur.
+
+Bu düzeyde öğrenci, sabit ve değişken maliyet yapısını, aylık kayıp oranını (churn), brüt kâr marjını ve başabaş abone sayısını tek bir tutarlı denklem sisteminde birleştirir. Böylece büyüme kararları —pazarlama bütçesini artırmak mı, yoksa fiyatlama ve tutundurmayı düzeltmek mi gerektiği— iyimser tahminler yerine ölçülebilir finansal eşiklerle verilir.
+
 ---
 
 ## 1. 14 Haftalık Çekirdek Müfredat Planı
@@ -70,7 +76,42 @@ if __name__ == "__main__":
 
 ---
 
-## 5. Kanonik Ders Kitapları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: SaaS Girişiminde LTV/CAC Birim Ekonomisi ve Başabaş Analizi
+
+B2B yazılım hizmeti (SaaS) sunan bir girişimde aylık kullanıcı başı ortalama gelir $\mathrm{ARPU} = 500\ \mathrm{TL}$, brüt kâr marjı $\%80$ ($400\ \mathrm{TL/ay}$ katkı payı), aylık müşteri kayıp oranı (churn) $\%4{,}0$, müşteri edinim maliyeti $\mathrm{CAC} = 2{,}800\ \mathrm{TL}$ ve aylık sabit giderler (ekip, sunucu, ofis) $FC = 320{,}000\ \mathrm{TL}$ olarak veriliyor.
+
+1. Müşteri Yaşam Boyu Değeri (LTV):
+
+$$\mathrm{LTV} = \frac{\mathrm{ARPU} \times \text{Brüt Marj}}{\text{Churn}} = \frac{500 \times 0{,}80}{0{,}04} = \frac{400}{0{,}04} = 10{,}000\ \mathrm{TL}$$
+
+2. Birim ekonomi sağlığı ve CAC geri ödeme süresi:
+
+$$\frac{\mathrm{LTV}}{\mathrm{CAC}} = \frac{10{,}000}{2{,}800} \approx 3{,}57,\quad \text{Geri Ödeme} = \frac{2{,}800}{400} = 7{,}0\ \text{ay}$$
+
+3. Sabit giderleri karşılayacak başabaş aktif abone sayısı: $Q^* = 320{,}000 / 400 = 800$ abone (aylık $400{,}000\ \mathrm{TL}$ MRR). $\mathrm{LTV}/\mathrm{CAC} > 3$ ve geri ödeme $< 12$ ay sağlıklı görünse de churn $\%4$'ten $\%8$'e fırlarsa LTV yarıya iner ve büyüme sermaye tüketmeye başlar.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **LTV Hesabında Brüt Marjı Unutmak:** Doğrudan gelir ($\mathrm{ARPU}/\text{churn}$) kullanmak sunucu ve destek maliyetlerini gizleyerek LTV'yi yapay biçimde şişirir.
+2. **Kârlı Olmayan Büyüme Ölçekle Düzelir:** Negatif birim ekonomiyle daha fazla müşteri kazanmak toplam nakit yakımını azaltmak yerine hızlandırır.
+3. **Başabaş Noktası Nakit Yeterliliğini Garanti Eder:** Uzun CAC geri ödeme süresi ve tahsilat gecikmeleri, kâğıt üzerinde kârlı bir girişimi bile likidite krizine sokabilir.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Aylık churn $\%4$'ten $\%2$'ye düşürülürse (fiyat ve marj sabitken) LTV nasıl değişir?
+   *İpucu: Payda yarıya indiğinden $\mathrm{LTV} = 400 / 0{,}02 = 20{,}000\ \mathrm{TL}$ olur (iki katına çıkar).*
+2. Aynı girişim sabit giderini $320{,}000$'den $400{,}000\ \mathrm{TL}$'ye çıkarırsa başabaş abone sayısı kaç olur?
+   *İpucu: $400{,}000 / 400 = 1{,}000$ aktif abone (aylık $500{,}000\ \mathrm{TL}$ MRR) gerekir.*
+3. Bir girişim henüz ürün-pazar uyumunu (PMF) doğrulamadan neden agresif reklam bütçesi harcamamalıdır?
+   *İpucu: Yüksek churn ve düşük dönüşüm nedeniyle reklam harcaması kalıcı gelir yerine sızan bir kovaya akar.*
+
+---
+
+## 8. Kanonik Ders Kitapları
 
 - **P. Drucker** — *The Effective Executive*: Yönetsel etkinlik ve öncelik yönetimi klasiği.
 - **M. E. Porter** — *Competitive Strategy*: Rekabet avantajı ve sektör analizi.

@@ -7,6 +7,12 @@
 
 Bu modül, **Matematik Mühendisliği** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Matematik mühendisliğinde bitirme projesi, soyut teorik modellerin hesaplamalı verimlilik, yakınsama garantisi ve gerçek dünya verileriyle test edildiği sıkı bir araştırma sürecidir. İster kısmi diferansiyel denklemlerin sayısal çözümü, ister olasılıksal modelleme veya optimizasyon algoritmaları üzerinde çalışılsın; bir yöntemin yalnızca çalışıyor görünmesi yeterli değildir, kararlılık, tutarlılık ve hata mertebesi analizleriyle kanıtlanması gerekir.
+
+Lax eşdeğerlik teoremi gereğince doğrusal başlangıç değer problemlerinde tutarlılık ve kararlılık birlikte yakınsamayı temin eder. Bu nedenle araştırma raporu; kullanılan algoritmanın asimptotik karmaşıklığını, ağ bağımsızlığı (grid independence) sınamasını ve uç koşullardaki duyarlılığını açık biçimde belgelemeli; tekrarlanabilir kod ve sabit rastgelelik tohumu (seed) ile desteklenmelidir.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,40 @@ Bu modül, **Matematik Mühendisliği** alanında lisans bitirme projesi veya uy
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: 1B Isı Denklemi FTCS Şemasında Kararlılık Sınırı ve Hata Büyümesi Analizi
+
+Bir boyutlu ısı denklemi $\frac{\partial u}{\partial t} = \alpha \frac{\partial^2 u}{\partial x^2}$ için $\alpha = 0{,}01\text{ m}^2/\text{s}$, çubuk uzunluğu $L = 1{,}0\text{ m}$ ve uzaysal adım $\Delta x = 0{,}05\text{ m}$ ($N = 20$) seçilmiştir. Açık (FTCS) sonlu farklar şemasında von Neumann kararlılık şartı:
+
+$$r = \frac{\alpha \Delta t}{\Delta x^2} \le \frac{1}{2} \implies \Delta t_{\max} = \frac{0{,}05^2}{2 \times 0{,}01} = 0{,}125\text{ s}$$
+
+Eğer araştırmacı hız kazanmak amacıyla $\Delta t = 0{,}20\text{ s}$ seçerse $r = \frac{0{,}01 \times 0{,}20}{0{,}0025} = 0{,}80$ olur. En yüksek frekanslı Nyquist hata modunda ($\sin(k\Delta x/2) = 1$) büyütme çarpanı:
+
+$$|G| = |1 - 4r\sin^2(k\Delta x/2)| = |1 - 4(0{,}80)| = 2{,}2 > 1$$
+
+Bu kararsız durumda yuvarlama hatası yalnızca $10$ zaman adımında $2{,}2^{10} \approx 2656$ kat büyüyerek fiziksel çözümü tamamen bozar. Daha büyük $\Delta t$ gerektiğinde koşulsuz kararlı Crank-Nicolson şemasına geçilmelidir.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Uzaysal ağı sıklaştırmanın ($\Delta x$ küçültmenin) her zaman kararlılığı artırdığını düşünmek:** Açık şemalarda $\Delta t_{\max} \propto \Delta x^2$ olduğundan $\Delta x$ yarıya indiğinde kararlılık için $\Delta t$ dörtte bire düşürülmelidir.
+2. **Sayısal çözümde görsel olarak düzgün bir grafik elde etmeyi doğruluk kanıtı saymak:** Yapay sayısal difüzyon eğriyi pürüzsüzleştirebilir; bilinen analitik çözüm veya üretilmiş çözümler yöntemiyle (MMS) hata mertebesi ($O(\Delta x^p)$) doğrulanmalıdır.
+3. **İyi koşullanmış bir matrisin küçük artık (residual) ürettiğini varsaymak:** Kötü koşullanmış sistemlerde ($\kappa(A) \gg 1$) küçük artık bile büyük çözüm hatasını gizleyebilir; göreli hata sınırı $\kappa(A)$ ile birlikte raporlanmalıdır.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Uzaysal adım $\Delta x = 0{,}025\text{ m}$ değerine indirilirse FTCS için maksimum kararlı zaman adımı ne olur?
+   *İpucu: $\Delta x^2$ dört kat küçüleceğinden $\Delta t_{\max}$ değerinin $0{,}125/4 = 0{,}03125\text{ s}$ olacağını doğrulayıp işlem maliyetini karşılaştırın.*
+2. Crank-Nicolson şeması koşulsuz kararlı olmasına rağmen çok büyük $\Delta t$ değerlerinde neden salınım üretebilir?
+   *İpucu: $r$ çok büyüdüğünde büyütme çarpanı $G$ $-1$'e yaklaşır; sönümleme zayıfladığından ani başlangıç süreksizliklerinde işaret değiştiren salınımlar oluşur.*
+3. Bitirme projesinde Monte Carlo simülasyonunun standart hatasını yarıya indirmek için örneklem sayısını ne kadar artırmalısınız?
+   *İpucu: Standart hata $1/\sqrt{N}$ ile azaldığından hata payını yarıya indirmek için örneklem sayısını dört katına çıkarmak gerekir.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **W. L. Winston** — *Operations Research: Applications and Algorithms*: Yöneylem araştırması kanonu.
 - **Wallace J. Hopp & Mark L. Spearman** — *Factory Physics*: Üretim ve akış fiziğinin temel yasaları.

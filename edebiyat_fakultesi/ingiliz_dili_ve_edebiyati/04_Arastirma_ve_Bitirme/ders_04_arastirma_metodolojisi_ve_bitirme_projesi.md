@@ -7,6 +7,12 @@
 
 Bu modül, **İngiliz Dili ve Edebiyatı** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+İngiliz dili ve edebiyatı bitirme araştırmaları, metin merkezli yakın okuma (close reading) geleneğini tarihsel bağlam, anlatıbilim, sömürgecilik sonrası kuram, toplumsal cinsiyet çalışmaları ve dijital beşeri bilimler yöntemleriyle bütünleştirir. Salt konu özeti veya karakter biyografisi aktarmak yerine savunulabilir ve tartışılabilir bir tez cümlesi kurmak zorunludur.
+
+Bu kademede birincil edisyon seçimi, MLA 9 kaynakça tutarlılığı ve alıntı çözümlemesi (alıntı -> teknik tespit -> tez bağlantısı) bilimsel argümanın çekirdeğini oluşturur.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,37 @@ Bu modül, **İngiliz Dili ve Edebiyatı** alanında lisans bitirme projesi veya
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Anlatı Sesinde Serbest Dolaylı Anlatım ve Sözcüksel Çeşitlilik (TTR) Analizi
+
+**Senaryo:** Bir modernist romanın iki farklı bölümünden alınan $1\,000$ sözcüklük eşit uzunluklu iki örneklem (Bölüm A: dış gözlemci, Bölüm B: bilinç akışı) karşılaştırılmaktadır. Bölüm A'da $420$ benzersiz sözcük (*type*), Bölüm B'de $510$ benzersiz sözcük saptanmıştır.
+
+**Adım 1 — Type-Token Oranı (TTR):**
+$$\text{TTR}_A = \frac{420}{1\,000} = 0.420, \qquad \text{TTR}_B = \frac{510}{1\,000} = 0.510$$
+
+**Adım 2 — Eleştirel Yorum:** Eşit örneklem boyunda $\%21.4$'lük TTR artışı bilinç akışı kesitinde daha değişken çağrışımsal sözvarlığına işaret edebilir; ancak bu sayısal ipucu ancak sözdizimsel kırılma ve zamir kaymalarıyla birlikte yakın okuma kanıtına dönüştürülünce akademik değer kazanır.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Konu Özetini Analiz Sanma:** Olay örgüsünü yeniden anlatmak 'neden ve nasıl' sorusunu yanıtlamaz.
+2. **Farklı Uzunlukta TTR Karşılaştırması:** Metin uzadıkça TTR doğal olarak düşer; doğrudan kıyas için eşit pencere veya MTLD ölçütü gerekir.
+3. **Alıntıyı Kendi Haline Bırakma:** Çözümlenmeyen ve tez cümlesine bağlanmayan uzun blok alıntılar argümanı zayıflatır.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Bir roman incelemesinde 'güvenilmez anlatıcı' iddiasını hangi iki metinsel kanıtla desteklersiniz?
+   *İpucu: İç çelişkiler, bilgi eksikliği veya ironik ton farklarını inceleyiniz.*
+2. MLA 9 atıf düzeninde uzun alıntılar ve ikincil kaynak gösterimi için neden tutarlı sayfa numarası belirtilir?
+   *İpucu: Doğrulanabilirlik ve okur izlenebilirliği ilkelerini düşününüz.*
+3. Dijital metin madenciliği ile geleneksel yakın okuma aynı tezde nasıl birbirini dengeler?
+   *İpucu: Uzak okuma ile mikro kanıt ilişkisini açıklayınız.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **T. Eagleton** — *Literary Theory: An Introduction*: Modern edebiyat kuramlarına temel giriş.
 - **F. de Saussure** — *Course in General Linguistics*: Modern dilbilimin kurucu eseri.

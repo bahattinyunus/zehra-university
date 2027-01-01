@@ -7,6 +7,12 @@
 
 Bu modül, **Bilgi Ontolojisi** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Bilgi ontolojisi araştırmaları; Aristotelesçi kategori sistemlerinden modern biçimsel ontolojilere (OWL/RDF), bilgi graflarına ve büyük dil modelleri için yapılandırılmış bellek mimarilerine uzanır. Disiplinlerarası bir ekip veya yazılım sistemi, aynı kavramı farklı anlamlarda kullandığında veri entegrasyonu başarısız olur; ontoloji tam bu anlamsal belirsizliği çözen ortak şemadır.
+
+Bitirme projesinde alan sınırları, yetkinlik soruları (*competency questions*), sınıf-ilişki aksiyomları ve otomatik tutarlılık denetimi (Hermit/Pellet) metodolojinin ayrılmaz parçasıdır.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,37 @@ Bu modül, **Bilgi Ontolojisi** alanında lisans bitirme projesi veya uygulamal�
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Bilgi Grafı Taksonomisinde İlişki Kapsama ve Yetkinlik Sorusu Testi
+
+**Senaryo:** Bir üniversite müfredat ontolojisi $120$ kavram sınıfı, $360$ alt-sınıf bağıntısı ve $25$ tanımlı yetkinlik sorusuyla (SPARQL sorgusu) modellenmiştir. Yapılan ilk doğrulamada 25 sorudan 21'i eksiksiz ve tekil yanıt döndürürken, 4 soruda eksik ters özellik (*inverseOf*) veya geçişli ilişki (*transitive*) yüzünden eksik sonuç alınmıştır.
+
+**Adım 1 — Kapsama Oranı:**
+$$K = \frac{21}{25} \times 100 = \%84.0$$
+
+**Adım 2 — İyileştirme ve Mantıksal Tutarlılık:** İki nesne özelliğine `owl:TransitiveProperty` ve birine `owl:inverseOf` eklendikten sonra sorgu başarısı $25/25$ ($\%100$) olmuş ve mantıksal çıkarıcı sıfır çelişkili sınıf raporlamıştır. Bu test, ontolojinin yalnızca çizim değil çalışan bir bilgi modeli olduğunu gösterir.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Ontoloji = Kelime Listesi:** Sözlük sadece terimleri sıralar; ontoloji sınıflar arası mantıksal kısıt, eşdeğerlik ve çıkarım kuralları taşır.
+2. **Her Şeyi Modelleme Tuzağı:** Yetkinlik sorularıyla sınırlandırılmayan ontolojiler hızla bakımı imkânsız dev şemalara dönüşür.
+3. **Açık Dünya Varsayımını Göz Ardı Etme:** OWL'de bir bilginin yazılmamış olması onun yanlış olduğu anlamına gelmez (veritabanı kapalı dünya varsayımından farklıdır).
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Önkoşul ilişkisi (`onkosulu`) geçişli tanımlandığında A→B ve B→C varsa çıkarıcı hangi yeni bağı üretir?
+   *İpucu: Geçişlilik (`TransitiveProperty`) kuralını uygulayınız.*
+2. Açık dünya varsayımı ile ilişkisel veritabanlarının kapalı dünya varsayımı arasındaki pratik fark nedir?
+   *İpucu: Eksik veri yorumunu örneklendiriniz.*
+3. Yetkinlik soruları (*competency questions*) proje başında neden yazılmalıdır?
+   *İpucu: Kapsam kontrolü ve doğrulanabilir kabul kriterini açıklayınız.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **Marcus Aurelius** — *Kendime Düşünceler (Meditations)*: Öz-disiplin ve stoik denge klasiği.
 - **C. Newport** — *Deep Work*: Dikkat ekonomisinde derin odaklanma.

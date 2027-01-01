@@ -7,6 +7,12 @@
 
 Bu modül, **Patlayıcı Mühendisliği** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Patlayıcı mühendisliği araştırmaları, güvenli ve denetimli laboratuvar sınırları içinde enerjik malzemelerin termokimyasal kararlılığı, şok dalgası fiziği, madencilik/tünel kazı optimizasyonu ve mühimmat emniyeti üzerine odaklanır. Sivil kazıdan savunma emniyetine kadar her çalışma, yüksek risk nedeniyle katı güvenlik mevzuatı, uzaktan ölçüm ve teorik/sayısal doğrulama disiplinini zorunlu kılar.
+
+Bitirme projelerinde deneysel tasarım yerine çoğu zaman ölçekli benzetim, güvenlik mesafesi modellemesi ve standart test verilerinin (ör. TNT eşdeğerliği, DSC termal kararlılık) eleştirel analizi esas alınır.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,37 @@ Bu modül, **Patlayıcı Mühendisliği** alanında lisans bitirme projesi veya 
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Güvenli Mesafe Planlaması için Ölçekli Basınç ve TNT Eşdeğerliği Hesabı
+
+**Problem:** Endüstriyel depolama ve sivil güvenlik analizi kapsamında, TNT eşdeğer kütlesi $W = 125\ \text{kg}$ olan bir enerjik malzeme için $R = 25\ \text{m}$ uzaklıktaki Hopkinson–Cranz ölçekli mesafe değerini ($Z$) hesaplayınız. Depo yerleşim standardında insan güvenliği için kritik düşük aşırı basınç eşiği açısından $Z = 10\ \text{m}\cdot\text{kg}^{-1/3}$ değerinin altında kalıp kalmadığını kontrol ediniz.
+
+**Adım 1 — Ölçekli Mesafe Hesabı:**
+$$Z = \frac{R}{W^{1/3}} = \frac{25}{125^{1/3}} = \frac{25}{5} = 5.0\ \text{m}\cdot\text{kg}^{-1/3}$$
+
+**Adım 2 — Güvenlik Yorumu:** $Z = 5.0 < 10.0$ olduğu için $25\ \text{m}$ mesafe korumasız personel için yetersizdir. Aynı güvenlik eşiğine ulaşmak için minimum mesafe $R_{\min} = Z \cdot W^{1/3} = 10 \times 5 = 50\ \text{m}$ olarak belirlenmeli veya koruyucu set/bariyer tasarlanmalıdır.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Patlama Mesafesinin Kütleyle Doğrusal Arttığı Sanısı:** Hopkinson–Cranz ölçeklemesinde mesafe kütlenin doğrusal katıyla değil küp köküyle ($W^{1/3}$) büyür.
+2. **Yanma ve Detonasyonu Karıştırma:** Deflagrasyon ses altı hızda ilerlerken detonasyon süpersonik şok cephesiyle birleşir; güvenlik önlemleri farklıdır.
+3. **Tek Parametreli Risk Değerlendirmesi:** Aşırı basınç kadar parça tesiri, termal etki ve arazi topografyası da güvenli mesafe hesabına katılmalıdır.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Aynı güvenlik düzeyinde TNT eşdeğer kütlesi 8 katına çıkarılırsa gerekli güvenlik mesafesi kaç katına çıkar?
+   *İpucu: $8^{1/3}$ ölçekleme çarpanını hesaplayınız.*
+2. Açık hava testleri yerine termal kararlılık ve benzetim analizlerinin bitirme projelerinde öne çıkmasının iki temel nedeni nedir?
+   *İpucu: Güvenlik riski ve tekrarlanabilir ölçüm koşullarını düşününüz.*
+3. Sivil madencilik patlatma tasarımlarında çevresel titreşim neden pik parçacık hızı (PPV) ile izlenir?
+   *İpucu: Yakın yapısal hasar eşiklerini açıklayınız.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **I. Goodfellow, Y. Bengio, A. Courville** — *Deep Learning*: Modern derin öğrenme temelleri.
 - **D. MacKay** — *Information Theory, Inference, and Learning Algorithms*: Bilgi kuramı ve olasılık.

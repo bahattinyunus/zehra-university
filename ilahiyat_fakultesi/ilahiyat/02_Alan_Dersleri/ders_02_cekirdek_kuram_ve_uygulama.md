@@ -6,6 +6,12 @@
 
 > *“Nakil ile akıl arasında gerçek bir çelişki doğmaz; zahirde bir gerilim görülürse ya naklin sübûtu/delâleti ya da aklî öncül yeniden incelenmelidir.”* — **İbn Rüşd (Faslu’l-Makâl)**
 
+### Tarihsel ve Kavramsal Çerçeve
+
+İlahiyat çekirdek alan eğitimi; tefsir, hadis, fıkıh, kelam ve İslam felsefesi gibi klasik disiplinleri tarih, dilbilim ve çağdaş metodoloji bilinciyle bir bütün olarak okutur. Bir nassın veya klasik görüşün doğru anlaşılması; dilbilgisi, bağlam (*sebeb-i nüzul / vürud*), rivayet tenkidi ve sistematik hüküm çıkarma (*usûl*) kurallarının birlikte çalıştırılmasını gerektirir.
+
+Bu kademede amaç yalnızca nakil aktarmak değil; farklı mezhep ve yorum ekollerinin delillendirme yöntemlerini karşılaştırmalı, adil ve kanıta dayalı bir akademik dille incelemektir.
+
 ---
 
 ## 1. Haftalık Çekirdek Müfredat Planı (14 Hafta)
@@ -75,7 +81,39 @@ for ad, p in [("Vacib", onerme_vacib), ("Mumkin", onerme_mumkin), ("Mumteni", on
 
 ---
 
-## 4. Kanonik Ders Kitapları
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Klasik Fıkıh ve Miras (Ferâiz) Hesabında Asli Pay ve Avl Uygulaması
+
+**Problem:** Temel miras hukuku (*ferâiz*) öğretiminde sık kullanılan klasik bir *avl* (payda büyütme) örneğinde vefat eden kadının geriye kocası ($1/2$), iki öz kız kardeşi ($2/3$) ve annesi ($1/6$) kalmıştır. Payları toplayarak asli payda ve *avl* sonrası nihai dağılımı hesaplayınız.
+
+**Adım 1 — Asli Payda ve Pay Toplamı:** En küçük ortak payda $6$'dır: koca $3/6$, kız kardeşler $4/6$, anne $1/6$.
+$$\text{Pay toplamı} = 3 + 4 + 1 = 8 > 6$$
+
+**Adım 2 — Avl Sonrası Oransal Düzeltme:** Ortak payda $6$'dan $8$'e çıkarılır: koca $3/8$ ($\%37.5$), iki kız kardeş $4/8$ ($\%50.0$, kişi başı $1/4$), anne $1/8$ ($\%12.5$).
+
+**Yorum:** Toplam $8/8 = 1$ olarak kapanır ve tüm hak sahipleri hisseleri oranında adil indirime gider. Aynı sistematik kontrol, klasik fıkhi muhakemenin iç tutarlılığını gösterir.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Bağlamından Kopuk Tekil Metin Okuması:** Tarihsel ve dilsel bağlam dışındaki parçacı okumalar klasik usul geleneğinin bütünlüğünü bozar.
+2. **Farklı Yorum Ekollerini Çelişki Sanma:** Usul ilkeleri ve delil hiyerarşisindeki yöntem farkları çoğulcu içtihat zenginliği üretir.
+3. **Ferâiz Hesabını Basit Kesir Toplamıyla Kapatma:** Pay toplamı 1'i aştığında (*avl*) veya eksik kaldığında (*red*) özel dengeleme kuralları işletilir.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Yukarıdaki örnekte tereke $240\,000\ \text{TL}$ ise annenin alacağı net pay kaç TL'dir?
+   *İpucu: $240\,000 \times 1/8$ hesabını yapınız.*
+2. Hadis tenkidinde isnad analizi ile metin tenkidi birbirini nasıl tamamlar?
+   *İpucu: Ravî güvenilirliği ve içerik tutarlılığı ölçütlerini ayırt ediniz.*
+3. Tefsirde dirayet ve rivayet yöntemlerinin güçlü ve sınırlı yönleri nelerdir?
+   *İpucu: Nakil ağırlığı ile dil-bağlam tahlili dengesini açıklayınız.*
+
+---
+
+## 7. Kanonik Ders Kitapları
 
 - **İbn Rüşd**, *Faslu’l-Makâl (Felsefe-Din İlişkisi)* (Çev. Bekir Karlığa).
 - **Râgıb el-İsfahânî**, *el-Müfredât fî Garîbi’l-Kur’ân* — Kur’ân kavramları semantik sözlüğü.

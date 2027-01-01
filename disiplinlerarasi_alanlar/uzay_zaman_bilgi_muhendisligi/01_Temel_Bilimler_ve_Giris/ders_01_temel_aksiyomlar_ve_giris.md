@@ -7,6 +7,12 @@
 
 Bu modül, **Uzay Zaman Bilgi Mühendisliği** disiplinini ayakta tutan temel aksiyomları, kavramsal yasaları ve biçimsel ilkeleri tanıtır. Kademe 02–04 arasındaki tüm ileri dersler ve uygulamalar bu aksiyomatik zemin üzerine inşa edilir.
 
+### Tarihsel ve Kavramsal Çerçeve
+
+Uzay zaman bilgi mühendisliği, klasik Newtonian mutlak zaman varsayımını terk ederek bilgi aktarım hızının ışık hızı ($c$) ile sınırlı olduğunu ve saatlerin kütleçekim potansiyeli ile bağıl hıza göre farklı hızlarda işlediğini başlangıç aksiyomu kabul eder. Dağıtık uzay ağları, hassas zamanlama (PNT) ve uydu navigasyon sistemleri bu fiziksel sınırların mühendislik düzeyinde yönetilmesini gerektirir.
+
+Giriş aşamasında öğrenci, elektromanyetik yayılım gecikmesiyle göreli zaman sapmalarının neden doğrudan konum ve senkronizasyon hatasına dönüştüğünü mertebe analiziyle kavrar. Bu temel aksiyomlar, ileriki kademelerde derin uzay haberleşmesi, atomik saat toplulukları ve uzay-zaman tabanlı veri tutarlılığı protokollerini kurmanın zorunlu dilidir.
+
 ---
 
 ## 1. Epistemik Çekirdek İlkeler
@@ -66,7 +72,45 @@ flowchart LR
 
 ---
 
-## 5. Kanonik Giriş Kaynakları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Uydu Zaman Senkronizasyonunda Görelilik Sapması ve Konum Hatası
+
+Orta Dünya yörüngesindeki bir navigasyon uydusunda ($r \approx 26{,}560\ \mathrm{km}$, yörünge hızı $v \approx 3{,}87\ \mathrm{km/s}$) yer alan atomik saat, yeryüzündeki ($R_E \approx 6{,}371\ \mathrm{km}$) referans saatle karşılaştırılıyor. Bir günlük sürede ($T = 86{,}400\ \mathrm{s}$) iki temel göreli etki ortaya çıkar ($c = 2{,}998 \times 10^8\ \mathrm{m/s}$).
+
+1. Özel görelilik (hız kaynaklı yavaşlama):
+
+$$\frac{\Delta\tau_{\text{ÖG}}}{T} \approx -\frac{v^2}{2c^2} = -\frac{(3{,}87 \times 10^3)^2}{2 \times (2{,}998 \times 10^8)^2} \approx -8{,}33 \times 10^{-11} \implies -7{,}2\ \mathrm{\mu s/gün}$$
+
+2. Genel görelilik (zayıf yerçekiminde hızlanma, $\Delta\Phi/c^2 \approx +5{,}3 \times 10^{-10}$): yaklaşık $+45{,}8\ \mathrm{\mu s/gün}$.
+3. Net göreli saat kayması ve karşılık gelen günlük konum hatası:
+
+$$\Delta t_{\text{net}} = +45{,}8 - 7{,}2 = +38{,}6\ \mathrm{\mu s/gün}$$
+
+$$\Delta x = c \cdot \Delta t_{\text{net}} \approx (3{,}0 \times 10^8) \times (38{,}6 \times 10^{-6}) \approx 11{,}580\ \mathrm{m} \approx 11{,}6\ \mathrm{km/gün}$$
+
+Yalnızca birkaç mikrosaniyelik zaman sapması düzeltilmezse sistem bir günde kilometrelerce hatalı konum üretir.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Görelilik Yalnızca Kozmolojide Önemlidir:** Günlük hayatta kullanılan GPS/GNSS alıcıları bile genel ve özel görelilik düzeltmeleri olmadan çalışamaz.
+2. **Bilgi Anlık Olarak Senkronize Edilebilir:** Işık hızı sınırı nedeniyle farklı noktalardaki düğümler arasında fiziksel yayılım gecikmesi ($d/c$) sıfırlanamaz.
+3. **Özel ve Genel Görelilik Aynı Yönde Kaydırır:** Uydu hızı saati yavaşlatırken, yüksek irtifadaki zayıf yerçekimi potansiyeli saati daha büyük ölçüde hızlandırır.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Yalnız $10\ \mathrm{ns}$ ($10^{-8}\ \mathrm{s}$) büyüklüğünde bir zaman senkronizasyon hatası yaklaşık kaç metre konum hatası üretir?
+   *İpucu: $\Delta x = c \cdot \Delta t = (3{,}0 \times 10^8)(10^{-8}) = 3{,}0\ \mathrm{m}$ hata üretir.*
+2. Alçak Dünya yörüngesindeki (LEO) bir uyduda özel görelilik etkisi MEO'ya göre neden daha büyüktür?
+   *İpucu: Dünya'ya daha yakın yörüngede hız $v$ arttığından $-v^2/(2c^2)$ terimi büyür; net kayma işareti bile tersine dönebilir.*
+3. Dünya yüzeyindeki deniz seviyesi saatleri ile dağ tepesindeki bir atomik saat neden farklı hızda ilerler?
+   *İpucu: Kütleçekimsel potansiyel farkı nedeniyle daha yüksekteki saat genel görelilik gereği hafifçe daha hızlı işler.*
+
+---
+
+## 8. Kanonik Giriş Kaynakları
 
 - **Martin Kleppmann** — *Designing Data-Intensive Applications*: Dağıtık veri sistemleri, replikasyon ve güvenilirlik mimarisi.
 - **Thomas H. Cormen et al.** — *Introduction to Algorithms (CLRS)*: Algoritmik analiz ve temel veri yapıları kanonu.

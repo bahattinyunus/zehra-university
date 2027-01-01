@@ -7,6 +7,12 @@
 
 Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencinin **Türkçe Öğretmenliği** alanında belirli bir uzmanlaşma hattına odaklanarak gerçek dünya kısıtları altında uçtan uca proje tasarlamasını sağlar.
 
+### Tarihsel ve Kavramsal Çerçeve
+
+Türkçe öğretmenliğinde ileri uzmanlık ve proje tasarımı, metin seçimini ve okuma-yazma öğretim materyali geliştirmeyi dilbilimsel ölçütlerle destekleyen kurumsal bir tasarım disiplinidir. Bir edebi veya bilgilendirici metnin sınıf düzeyine uygunluğu yalnızca tematik çekiciliğine bakılarak belirlenemez; cümle uzunluğu, sözcüklerin hece yoğunluğu ve sözdizimsel karmaşıklık öğrencinin çalışma belleğini doğrudan zorlar.
+
+Bu aşamada öğretmen adayı, Türkçenin sondan eklemeli yapısına uyarlanmış okunabilirlik formüllerini (örneğin Ateşman formülü) kullanarak metin sadeleştirme ile anlam derinliğini koruma arasındaki ödünleşimi değerlendirir. Aşırı sadeleştirilmiş metinler dil gelişimini durdururken aşırı yoğun metinler motivasyonu kırar; bilimsel hedef, öğrencinin yakınsak gelişim alanına denk gelen metin zorluğunu yakalamaktır.
+
 ---
 
 ## 1. İleri Uzmanlaşma Hatları (Specialization Tracks)
@@ -50,7 +56,43 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 
 ---
 
-## 4. Önerilen İleri Araç Yığını
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Ateşman Okunabilirlik Puanıyla Metin Uyarlama Doğrulaması
+
+Altıncı sınıf bilgilendirici okuma projesi için seçilen bir metin parçasında ortalama kelime başına hece sayısı $H_1 = 2{,}8$ ve cümle başına ortalama kelime sayısı $S_1 = 18{,}0$ olarak ölçülüyor. Türkçe için Ateşman okunabilirlik formülü $P = 198{,}825 - 40{,}175\,H - 2{,}610\,S$ biçimindedir.
+
+1. Özgün metnin okunabilirlik puanı:
+
+$$P_1 = 198{,}825 - (40{,}175 \times 2{,}8) - (2{,}610 \times 18{,}0) = 198{,}825 - 112{,}490 - 46{,}980 = 39{,}355$$
+
+Bu puan "zor" ($30\text{–}49$) bandında yer aldığından uzun bileşik cümleler anlamayı zorlaştırır.
+2. Metin içerik kaybetmeden bölünerek $S_2 = 12{,}0$ ve eş anlamlı daha kısa sözcüklerle $H_2 = 2{,}4$ düzeyine uyarlanıyor:
+
+$$P_2 = 198{,}825 - (40{,}175 \times 2{,}4) - (2{,}610 \times 12{,}0) = 198{,}825 - 96{,}420 - 31{,}320 = 71{,}085$$
+
+Okunabilirlik puanı $31{,}73$ puan yükselerek "kolay" ($70\text{–}89$) bandına taşınmıştır. Uyarlama sonrasında ise kavram doğruluğu ve metnin edebi ritmi öğretmen uzman görüşüyle mutlaka tekrar denetlenmelidir.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **İngilizce Flesch Formülü Türkçeye Uyar:** Türkçe sondan eklemeli olduğu için ortalama hece sayısı İngilizceye göre doğal olarak yüksektir; doğrudan yabancı katsayılar hatalı sonuç verir.
+2. **Yüksek Okunabilirlik = Kaliteli Metin:** Kavramsal derinliği ve bağdaşıklığı yok edilmiş çok kısa cümleler okunabilirlik puanını artırır ama anlama katkısını düşürebilir.
+3. **Yalnız Kelime Uzunluğu Yeterlidir:** Soyut kavram yoğunluğu, gönderim (zamir) belirsizliği ve metin türü okunabilirlik formüllerinin göremediği kritik etkenlerdir.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Ateşman formülünde ortalama hece sayısı $0{,}2$ azaldığında puan kaç artar?
+   *İpucu: $0{,}2 \times 40{,}175 = 8{,}035$ puan artar; kelime yapısı cümle uzunluğuna göre oldukça duyarlıdır.*
+2. Cümle uzunluğunu $18$'den $12$'ye indirirken metinde bağdaşıklığın kopmaması için hangi dilsel araç kullanılır?
+   *İpucu: Uygun geçiş ifadeleri (ancak, bu nedenle, sonuç olarak) ve açık gönderim zincirleri korunur.*
+3. Okunabilirlik analizini öğrencilerin gerçek okuduğunu anlama başarısıyla doğrulamak için hangi yöntem eklenir?
+   *İpucu: Çıkarım ve ana fikir sorularından oluşan kısa kavrama testi veya boşluk doldurma (Cloze) uygulaması yapılır.*
+
+---
+
+## 7. Önerilen İleri Araç Yığını
 
 - **İçerik & Etkileşim:** `H5P`, `Moodle/Canvas`, `Anki`, `GeoGebra`, `PhET`
 - **Değerlendirme:** `Google Forms`, `Quizizz`, `Rubistar`, `Jamovi`

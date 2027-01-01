@@ -7,6 +7,12 @@
 
 Bu modül, **Siber-Fiziksel Sistemler** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Siber-fiziksel sistemler (CPS) araştırmaları; algılayıcı ağları, gerçek zamanlı gömülü denetim, haberleşme gecikmeleri ve fiziksel tesis dinamiklerini tek kapalı çevrim mimaride birleştirir. Akıllı şebekelerden otonom araçlara kadar bu sistemlerde yalnızca yazılım doğruluğu veya yalnızca mekanik kararlılık yeterli değildir; zamanlama gecikmesi ve paket kaybı doğrudan fiziksel güvenliği etkiler.
+
+Bitirme projesinde donanım-döngüde (HIL) veya fiziksel benzetimli sınama düzeneği kurulmalı, en kötü durum yürütme süresi (WCET), jitter ve ağ kesintisi altındaki güvenli bozulma (*fail-safe*) davranışı ölçülmelidir.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,37 @@ Bu modül, **Siber-Fiziksel Sistemler** alanında lisans bitirme projesi veya uy
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Ağlı Kontrol Döngüsünde Gecikme Marjı ve Kararlılık Sınırı
+
+**Problem:** Bir otonom depo robotunda hız kontrol döngüsü $T_s = 20\ \text{ms}$ örnekleme periyoduyla çalışmaktadır. Algılayıcı okuma $2.5\ \text{ms}$, kablosuz iletim ortalaması $6.0\ \text{ms}$ (en kötü durum jitter dahil $11.0\ \text{ms}$), kontrol hesaplaması $1.5\ \text{ms}$ ve eyleyici gecikmesi $2.0\ \text{ms}$ sürmektedir.
+
+**Adım 1 — Toplam Uçtan Uca Gecikme:**
+$$\tau_{\text{ort}} = 2.5 + 6.0 + 1.5 + 2.0 = 12.0\ \text{ms}, \qquad \tau_{\max} = 2.5 + 11.0 + 1.5 + 2.0 = 17.0\ \text{ms}$$
+
+**Adım 2 — Zamanlama ve Faz Yorumu:** En kötü durumda kalan güvenlik payı $20.0 - 17.0 = 3.0\ \text{ms}$'dir. Crossover frekansı $\omega_c = 10\ \text{rad/s}$ olan bir döngüde $\tau_{\max} = 0.017\ \text{s}$ gecikme $\Delta \phi = \omega_c \tau_{\max} = 0.17\ \text{rad} \approx 9.7^\circ$ faz kaybı yaratır. Jitter $3\ \text{ms}$'yi aşarsa son teslim süresi (*deadline*) kaçar; bu nedenle yerel güvenlik zamanlayıcısı (*watchdog*) zorunludur.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Ortalama Gecikmeye Göre Tasarım:** Gerçek zamanlı CPS tasarımında ortalama değil en kötü durum gecikme (*worst-case latency*) güvenliği belirler.
+2. **Sadece Ağ Şifrelemenin Yeterliliği:** Fiziksel sensör sahteciliği veya zaman senkronizasyon bozulması şifreli kanalları aşan arızalara yol açabilir.
+3. **İdeal Simülasyon Yanılgısı:** Sayısal benzetimde kuantizasyon gürültüsü, aktüatör doyumu ve paket düşmesi modellenmezse sahada salınım oluşur.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Yukarıdaki döngüde crossover frekansı iki katına çıkarılırsa aynı gecikmenin yarattığı faz kaybı nasıl değişir?
+   *İpucu: $\Delta \phi = \omega_c \tau$ bağıntısını kullanınız.*
+2. Paket kaybı ardışık üç çevrim sürdüğünde otonom robot hangi emniyet durumuna geçmelidir?
+   *İpucu: Fail-safe / güvenli duruş stratejisini tanımlayınız.*
+3. HIL (Hardware-in-the-Loop) testi saf yazılım simülasyonuna göre hangi riski erken yakalar?
+   *İpucu: Gömülü zamanlama, sürücü ve elektriksel arayüz hatalarını düşününüz.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **I. Goodfellow, Y. Bengio, A. Courville** — *Deep Learning*: Modern derin öğrenme temelleri.
 - **D. MacKay** — *Information Theory, Inference, and Learning Algorithms*: Bilgi kuramı ve olasılık.

@@ -7,6 +7,12 @@
 
 Bu modül, **Antropoloji** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Antropoloji alanında araştırma metodolojisi ve bitirme projesi, katılımcı gözlem ve derinlemesine etnografik görüşme gibi nitel yöntemlerin zenginliğini sistematik örnekleme ve gerektiğinde nicel karşılaştırmalarla birleştirmeyi hedefler. Saha çalışmasında yalnızca birkaç ilginç anlatıya dayanarak kültür genellemesi yapmak ciddi bir temsil yanlılığı yaratır; bu nedenle saha notları, kodlama şemaları ve yapılandırılmış anket verileri üçgenleme (triangulation) ilkesiyle birbirini doğrulamalıdır.
+
+Kültürel örüntülerin yerleşim yeri, yaş kuşağı veya geçim biçimiyle ilişkili olup olmadığını sınarken ki-kare ($\chi^2$) bağımsızlık testi ve Cramér's $V$ / $\phi$ etki büyüklüğü gibi parametrik olmayan istatistikler antropoloğa güçlü bir analitik disiplin kazandırır. Etik açıdan ise bilgilendirilmiş onam, anonimleştirme ve araştırmacının kendi konumuna dair refleksivite (reflexivity), nitel ve nicel tüm bitirme tezlerinin ayrılmaz parçasıdır.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,44 @@ Bu modül, **Antropoloji** alanında lisans bitirme projesi veya uygulamalı ara
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Kırsal-Kentsel Beslenme Örüntüsü Karşılaştırmasında Ki-Kare ($\chi^2$) ve $\phi$ Analizi
+
+Bir etnografi bitirme tezinde $N = 100$ hanehalkı (50 kırsal, 50 kentsel) geleneksel ev yapımı beslenme ağırlıklı mı yoksa karma/işlenmiş beslenme ağırlıklı mı olduklarına göre sınıflandırılmıştır. Gözlenen frekanslar:
+- **Kırsal ($n=50$):** $35$ geleneksel, $15$ karma
+- **Kentsel ($n=50$):** $20$ geleneksel, $30$ karma
+Sütun toplamları: $55$ geleneksel, $45$ karma. Bağımsızlık varsayımı altında beklenen frekanslar her satır için $E_{\text{gel}} = \frac{50 \times 55}{100} = 27.5$ ve $E_{\text{kar}} = \frac{50 \times 45}{100} = 22.5$'tir.
+
+1. **Ki-kare ($\chi^2$) test istatistiği ($df = 1$):**
+$$\chi^2 = \frac{(35-27.5)^2}{27.5} + \frac{(15-22.5)^2}{22.5} + \frac{(20-27.5)^2}{27.5} + \frac{(30-22.5)^2}{22.5}$$
+$$\chi^2 = 2.045 + 2.500 + 2.045 + 2.500 = 9.091$$
+
+2. **Etki büyüklüğü (Phi katsayısı):**
+$$\phi = \sqrt{\frac{\chi^2}{N}} = \sqrt{\frac{9.091}{100}} \approx 0.302$$
+
+**Eleştirel Yorum:** $\chi^2 = 9.091 > 3.841$ ($\alpha = 0.05$ kritik değeri) olduğundan yerleşim yeri ile beslenme örüntüsü arasında istatistiksel olarak anlamlı, orta düzeyde ($\phi = 0.302$) bir ilişki vardır. Ancak bu sayısal ilişki *neden* sorusunu tek başına yanıtlamaz; gıda erişimi, çalışma saatleri ve kuşaklar arası aktarım gibi mekanizmalar derinlemesine mülakatlarla açıklanmalıdır.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Etnografik Saha Çalışmasının Yalnızca İzlenim Yazmaktan İbaret Olduğunu Sanmak:** Güvenilir bir etnografi; düzenli saha günlüğü, açık görüşme rehberi, tematik kodlama ve olumsuz vakaları (negative cases) aramayı gerektirir.
+2. **İstatistiksel Anlamlılığı (p < 0.05) Nedensellik Kanıtı Olarak Sunmak:** Ki-kare testi yalnızca değişkenler arası birliktelik olduğunu gösterir; gelir düzeyi veya yaş gibi karıştırıcı (confounding) değişkenler kontrol edilmelidir.
+3. **Katılımcıların Küçük Bir Köyde İsim Gizlense Bile Tanınamayacağını Varsaymak:** Etnografik çalışmalarda meslek, akrabalık ve benzersiz olay ayrıntıları birleştiğinde dolaylı kimlik ifşası oluşabileceğinden kompozit veya soyutlanmış anlatım gerekebilir.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Örneklem 100 yerine 200 hane olup aynı yüzdeler korunsaydı $\chi^2$ ve $\phi$ değerleri nasıl değişirdi?
+   *İpucu: $\chi^2$'nin örneklemle iki katına çıktığını, $\phi = \sqrt{\chi^2/N}$ değerinin ise 0.302'de sabit kaldığını doğrulayın.*
+2. Kırsal ve kentsel hanelerde gelir düzeyinin beslenme farkını maskelediğini düşünüyorsanız hangi ek tablolamayı yaparsınız?
+   *İpucu: Veriyi gelir katmanlarına göre tabakalandırarak (stratification) ilişkinin her katmanda sürüp sürmediğini inceleyin.*
+3. Antropolojide 'emik' (yerel aktör) ve 'etik' (analitik araştırmacı) bakış açılarını bir bitirme tezinde nasıl dengelersiniz?
+   *İpucu: Katılımcıların kendi anlam dünyasını sadakatle aktarıp ardından karşılaştırmalı kuramsal kavramlarla çözümleme sürecini açıklayın.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **J. W. Creswell & J. D. Creswell** — *Research Design*: Nitel, nicel ve karma araştırma metodolojisi.
 - **İbn-i Haldun** — *Mukaddime*: Tarih, toplum ve medeniyet analizinin klasiği.

@@ -7,6 +7,12 @@
 
 Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencinin **Havacılık Sporları** alanında belirli bir uzmanlaşma hattına odaklanarak gerçek dünya kısıtları altında uçtan uca proje tasarlamasını sağlar.
 
+### Tarihsel ve Kavramsal Çerçeve
+
+Havacılık Sporları (yamaç paraşütü, planör, yelken kanat ve hava balonculuğu), aerodinamik, mikrometeoroloji ve insan faktörleri güvenliğini birleştiren doğa temelli bir yüksek performans spor dalıdır. Motorlu hava araçlarından farklı olarak motorsuz uçuşun tamamı potansiyel enerjinin kontrollü süzülüşe ($L/D$ oranı) ve yükselen termik/yamaç rüzgârı akımlarına dönüştürülmesi üzerine kuruludur.
+
+Kademe 03 ileri uzmanlık ve proje tasarımı, sporcunun kalkış öncesi rota planını "göz kararı yetişirim" yerine rüzgâr vektörü, yer hızı, çöküş oranı ve yoğunluk irtifası (ISA) hesaplarına dayandırmasını sağlar. Özellikle vadi içi karşı rüzgâr ve yüksek rakım koşullarında hava hızının sabit kalması, yer hızını ve dolayısıyla güvenli iniş alanına ulaşma menzilini dramatik biçimde küçültebilir.
+
 ---
 
 ## 1. İleri Uzmanlaşma Hatları (Specialization Tracks)
@@ -50,7 +56,40 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 
 ---
 
-## 4. Önerilen İleri Araç Yığını
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Yamaç Paraşütü Süzülüş Oranı ($L/D$) ve Karşı Rüzgârda Menzil Hesabı
+
+Bir EN-B sınıfı yamaç paraşütü pilotu, iniş alanından $\Delta h = 1{,}200\,\text{m}$ yukarıda bir tepeden kalkış yapmaktadır. Kanadın sakin havada trim hava hızı $V_{\text{hava}} = 36\,\text{km/saat}$ ($10{,}0\,\text{m/s}$) ve çöküş hızı $V_z = 1{,}05\,\text{m/s}$'dir.
+
+1. **Sakin havada süzülüş oranı ve maksimum menzil:**
+$$L/D = \frac{V_{\text{hava}}}{V_z} = \frac{10{,}0}{1{,}05} \approx 9{,}52, \qquad R_0 = \Delta h \times (L/D) = 1{,}200 \times 9{,}52 \approx 11{,}43\,\text{km}$$
+2. **$10\,\text{km/saat}$ karşı rüzgârda uçuş süresi ve gerçek yer menzili:**
+- Uçuş süresi (sadece irtifa kaybı): $t = \frac{1{,}200}{1{,}05} \approx 1{,}142{,}9\,\text{s} \approx 19{,}05\,\text{dk}$.
+- Yer hızı: $V_{\text{yer}} = 36 - 10 = 26\,\text{km/saat} \approx 7{,}22\,\text{m/s}$.
+- Gerçek menzil: $R_w = 7{,}222 \times 1{,}142{,}9 \approx 8{,}254\,\text{m} \approx 8{,}25\,\text{km}$.
+3. **Performans yorumu:** Etkin süzülüş oranı $8{,}25 / 1{,}20 = 6{,}88$'e düşmüştür. İniş alanı $9\,\text{km}$ ötede olsaydı, speed bar (hızlandırıcı) veya termik desteği olmadan hedefe ulaşılamazdı.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Katalogdaki $L/D$ Oranı Her Rüzgârda Geçerlidir:** Katalog değerleri sakin hava içindir; karşı rüzgâr yer hızını düşürürken bastırıcı hava akımları (sink) çöküş hızını artırarak gerçek süzülüşü keskin biçimde azaltır.
+2. **Karşı Rüzgârda Yavaşlamak Havada Kalma Süresini ve Menzili Artırır:** Karşı rüzgârda minimum çöküşte uçmak yer hızını sıfıra yaklaştırır; mesafe kazanmak için polar eğrisine göre daha hızlı (speed bar) uçulmalıdır.
+3. **Yüksek İrtifa ve Sıcak Havada Kalkış Hızı Değişmez:** Yoğunluk irtifası arttıkça hava incelir; aynı kaldırma kuvveti için daha yüksek gerçek hava hızı (TAS) gerekir.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Karşı rüzgâr 10 km/saat yerine 20 km/saat olursa aynı trim hızıyla ($36\,\text{km/saat}$) 1.200 m irtifadan ulaşılabilecek menzil kaç km'ye düşer?
+   *İpucu: Yer hızını $16\,\text{km/saat} = 4{,}44\,\text{m/s}$ alarak $1142{,}9\,\text{s}$ uçuş süresiyle çarpın.*
+2. Pilot iniş alanına 150 m güvenlik yüksekliği ayırırsa (kullanılabilir $\Delta h = 1050\,\text{m}$) 10 km/saat karşı rüzgârda menzil ne olur?
+   *İpucu: Yeni uçuş süresini $1050 / 1{,}05 = 1000\,\text{s}$ olarak güncelleyip yer hızıyla çarpın.*
+3. Sert bir bastırıcı hava akımında ($-2\,\text{m/s}$) pilot neden hızlanarak o bölgeden en kısa sürede çıkmaya çalışır?
+   *İpucu: Toplam çöküş hızı içinde zaman kaybını minimize etmenin toplam irtifa kaybını nasıl azalttığını açıklayın.*
+
+---
+
+## 7. Önerilen İleri Araç Yığını
 
 - **Analiz & Tasarım:** `Kinovea` (hareket analizi), `Excel/Sheets`, `Canva`, `QGIS`
 - **Operasyon & Plan:** `Trello/Notion`, `Google Calendar`, `Hotel/PMS Demo`

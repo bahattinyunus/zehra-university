@@ -7,6 +7,12 @@
 
 Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencinin **Uçak Teknolojisi** alanında belirli bir uzmanlaşma hattına odaklanarak gerçek dünya kısıtları altında uçtan uca proje tasarlamasını sağlar.
 
+### Tarihsel ve Kavramsal Çerçeve
+
+Uçak teknolojisinde ileri uzmanlık ve proje tasarımı, EASA Part-66/Part-145 bakım standartlarını aerodinamik, yapısal onarım ve uçuşa elverişlilik disipliniyle birleştirir. Bir hava aracında yapılan her aviyonik ekleme, kompozit yama veya kargo konfigürasyonu değişikliği yalnızca mekanik sağlamlık açısından değil; ağırlık ve denge (Weight & Balance) zarfı, elektriksel yük dengesi ve bakım el kitabı (AMM/SRM) izlenebilirliği bakımından da doğrulanmak zorundadır.
+
+Ağırlık merkezi (CG) izin verilen zarfın önüne kaydığında kumanda otoritesi azalır ve yakıt tüketimi artar; arkaya kaydığında ise boylamsal kararlılık zayıflayıp stall'dan çıkış zorlaşır. İleri proje tasarımı sürecinde teknisyen, yalnızca kalkış anını değil yakıt tüketildikçe değişen tüm uçuş zarfını hesaplayıp belgelendirir.
+
 ---
 
 ## 1. İleri Uzmanlaşma Hatları (Specialization Tracks)
@@ -50,7 +56,40 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 
 ---
 
-## 4. Önerilen İleri Araç Yığını
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Hafif Uçakta Yükleme ve Yakıt Tüketimi Sonrası Ağırlık Merkezi (CG) Kontrolü
+
+Bir eğitim/genel havacılık uçağında izin verilen CG zarfı referans datumdan itibaren $[2{,}05\text{ m},\; 2{,}20\text{ m}]$ arasındadır. Kalkış yükleme tablosu: boş uçak $m_0 = 800\text{ kg}$ (kol $x_0 = 2{,}10\text{ m}$, moment $1680\text{ kg}\cdot\text{m}$), pilot ve yolcu $m_1 = 170\text{ kg}$ ($x_1 = 2{,}00\text{ m}$, moment $340$), yakıt $m_2 = 130\text{ kg}$ ($x_2 = 2{,}30\text{ m}$, moment $299$) ve bagaj $m_3 = 50\text{ kg}$ ($x_3 = 3{,}20\text{ m}$, moment $160$). Toplam kütle ve kalkış CG'si:
+
+$$M_{\text{kalkış}} = 1150\text{ kg}, \quad \sum M_i x_i = 2479\text{ kg}\cdot\text{m} \implies \text{CG}_{\text{kalkış}} = \frac{2479}{1150} \approx 2{,}156\text{ m}$$
+
+Uçuş sonunda $130\text{ kg}$ yakıtın tamamının tüketildiği sıfır yakıt durumunda:
+
+$$M_{\text{kuru}} = 1020\text{ kg}, \quad \text{Moment}_{\text{kuru}} = 2479 - 299 = 2180\text{ kg}\cdot\text{m} \implies \text{CG}_{\text{kuru}} = \frac{2180}{1020} \approx 2{,}137\text{ m}$$
+
+Hem kalkış hem iniş CG değerleri $[2{,}05,\; 2{,}20]\text{ m}$ zarfı içindedir; ancak bagaj bölümüne fazladan $40\text{ kg}$ eklenirse arka limitin aşılıp aşılmadığı mutlaka yeniden kontrol edilmelidir.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Toplam kalkış kütlesi (MTOW) aşılmadıkça yükün nereye konulduğunun önemsiz olduğunu sanmak:** Kütle limitinin altında bile arka bagajdaki aşırı yük CG'yi arka sınırın dışına taşıyarak uçağı boylamsal olarak kararsız hale getirebilir.
+2. **Kompozit yapı onarımında görsel düzgünlüğü iç bütünlük kanıtı kabul etmek:** Yüzeyde görünmeyen delaminasyon ve çekirdek ezilmesi uçuş yüklerinde büyüyebilir; ultrasonik/tap testi gibi tahribatsız muayeneler (NDT) şarttır.
+3. **Aviyonik veya küçük yapısal tadilatı ağırlık-denge kaydını güncellemeden kapatmak:** Kümülatif küçük modifikasyonlar zamanla temel boş kütleyi (BEW) ve kolu kaydırarak sonraki seferlerde zarf ihlaline yol açar.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Yukarıdaki kalkış yüklemesine arka bagaj bölmesine ($x = 3{,}20\text{ m}$) $40\text{ kg}$ daha eklenirse yeni kalkış CG değeri arka limiti ($2{,}20\text{ m}$) aşar mı?
+   *İpucu: Yeni moment $2479 + 128 = 2607\text{ kg}\cdot\text{m}$ ve yeni kütle $1190\text{ kg}$ olur; $\text{CG} = 2607 / 1190 \approx 2{,}191\text{ m}$ sınırın çok yakınına dayanır.*
+2. Uçuşa elverişlilik bakım kayıtlarında 'onaylı veri' (approved data) kullanma zorunluluğu neyi kapsar?
+   *İpucu: Tüm onarım ve değişikliklerin yalnızca AMM, SRM, SB veya otorite onaylı mühendislik talimatlarına dayanmasını zorunlu kılar.*
+3. Arka CG sınırının hemen içinde uçan bir uçak ön CG sınırına göre neden daha düşük yakıt tüketir fakat daha az kararlıdır?
+   *İpucu: Yatay stabilizatörün denge için aşağı yönlü kuvvet (downforce) üretme ihtiyacı azaldığından indüklenmiş sürükleme düşer; ancak boylamsal kararlılık marjı daralır.*
+
+---
+
+## 7. Önerilen İleri Araç Yığını
 
 - **Çizim & Şema:** `FreeCAD`, `LibreCAD`, `QElectroTech`, `KiCad`
 - **Simülasyon:** `LTspice`, `FluidSIM Demo`, `OpenPLC`

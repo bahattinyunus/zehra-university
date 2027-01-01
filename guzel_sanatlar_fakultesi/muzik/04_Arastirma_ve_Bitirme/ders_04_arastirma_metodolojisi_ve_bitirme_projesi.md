@@ -7,6 +7,12 @@
 
 Bu modül, **Müzik** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Müzik alanında araştırma metodolojisi ve bitirme projesi, icra ve bestecilik pratiğini tarihsel müzikoloji, akustik fizik ve nicel analiz yöntemleriyle buluşturur. Çalgı tınısı, akort sistemleri, ritmik mikro zamanlama veya dinleyici algısı üzerine kurulan bir araştırma sorusu, öznel beğeni ifadelerinin dışına çıkarak spektral ölçümler, nota çözümlemeleri ve karşılaştırmalı kayıt protokolleriyle sınanmalıdır.
+
+Bu çerçevede öğrenci, ses fiziğindeki oran ilişkilerini (harmonik dizi, vuruntu frekansı, sent ölçeği) müzik teorisindeki makam, aralık ve polifoni kavramlarıyla birlikte ele alır. Tekrarlanabilir kayıt koşulları, kaynak eleştirisi ve etik izin süreçleri tamamlandığında bitirme projesi hem sanatsal performansı hem de bilimsel müzik araştırmasını temsil eden özgün bir kaynak hâline gelir.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,46 @@ Bu modül, **Müzik** alanında lisans bitirme projesi veya uygulamalı araştı
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Eşit Tampere ve Doğal Beşli Arasındaki Sent ve Vuruntu Analizi
+
+Bir akort ve entonasyon bitirme çalışmasında referans ses $A_4 = 440\ \mathrm{Hz}$ kabul edilerek $E_5$ (tam beşli, $7$ yarım ton) sesinin doğal/saf (just) oranı ile eşit tampere (ET) sistemdeki değeri karşılaştırılıyor.
+
+1. Saf tam beşli frekansı:
+
+$$f_{\text{saf}} = 440 \times \frac{3}{2} = 660{,}00\ \mathrm{Hz}$$
+
+2. Eşit tampere tam beşli frekansı:
+
+$$f_{\text{ET}} = 440 \times 2^{7/12} \approx 440 \times 1{,}49831 = 659{,}26\ \mathrm{Hz}$$
+
+3. Fark ve sent sapması:
+
+$$\Delta f = 660{,}00 - 659{,}26 = 0{,}74\ \mathrm{Hz},\quad \Delta c = 1200 \log_2\left(\frac{659{,}26}{660{,}00}\right) \approx -1{,}96\ \mathrm{sent}$$
+
+Eşit tampere beşli yalnızca $1{,}96$ sent pes olmasına rağmen, iki sesin armonikleri (3. harmonik $1320\ \mathrm{Hz}$ ile 2. harmonik $1318{,}52\ \mathrm{Hz}$) çakıştığında saniyede yaklaşık $1{,}48\ \mathrm{Hz}$ yavaş vuruntu (beat) üretir. Bu ölçüm, yaylı topluluklarının ve piyanoların farklı tını karakterini sayısal olarak açıklar ve akort metodolojisinde kulakla sayılabilir referans sunar.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Eşit Tampere Matematiksel Olarak En Doğal:** Eşit tampere tüm tonlara modülasyon sağlar; ancak saf tam sayılı armonik oranlara kıyasla özellikle büyük üçlüde ($+13{,}7$ sent) belirgin sapma taşır.
+2. **Kayıt Odası Akustiği Önemsizdir:** Yankılı ve kalibresiz bir ortamda alınan mikrofon kayıtları çalgının spektral zarfını bozarak araştırma bulgularını geçersiz kılabilir.
+3. **Yalnızca Nota Analizi Yeterlidir:** Yazılı partisyon icradaki tempo esnekliği (rubato), mikrotonal çekimler ve dinamik nüansları tam yansıtmaz.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Saf büyük üçlü ($5/4$) ile eşit tampere büyük üçlü ($2^{4/12}$) arasındaki sent farkı neden beşliden çok daha büyüktür?
+   *İpucu: $5/4 = 1{,}2500$ iken $2^{1/3} \approx 1{,}2599$ olduğundan fark yaklaşık $+13{,}7$ senttir ve kulakça çok net hissedilir.*
+2. İki keman $A_4$ ve $E_5$ seslerini tam saf beşlide çalarken 3. ve 2. harmonik arasındaki vuruntu hızı nedir?
+   *İpucu: İki frekans tam eşitleneceğinden ($3\times 440 = 2\times 660 = 1320\ \mathrm{Hz}$) vuruntu $0\ \mathrm{Hz}$ olur.*
+3. Türk müziğinde koma aralıklarını analiz ederken hangi temel ölçüm birimi standartlaştırılır?
+   *İpucu: Logaritmik yapısı sayesinde frekans bölgesinden bağımsız karşılaştırma sağlayan sent (cent) ölçeği kullanılır.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **D. Norman** — *The Design of Everyday Things*: İnsan merkezli tasarım ve ergonomi.
 - **J. Albers** — *Interaction of Color*: Renk algısı ve etkileşimi klasiği.

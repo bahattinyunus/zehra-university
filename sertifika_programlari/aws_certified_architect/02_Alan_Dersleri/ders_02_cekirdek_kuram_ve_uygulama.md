@@ -6,6 +6,12 @@
 
 > *“Veri katmanı ölçeklenemediğinde uygulama katmanındaki hiçbir yatay ölçekleme darboğazı çözemez.”* — **Martin Kleppmann (uyarlama)**
 
+### Tarihsel ve Kavramsal Çerçeve
+
+Bulut çözüm mimarisi (AWS Certified Solutions Architect), tek sunuculu geleneksel veri merkezlerinden esnek, hata toleranslı ve çok bölgeli (Multi-AZ / Multi-Region) dağıtık altyapılara geçişin endüstriyel standardıdır. Mimari kararlar beş sütun (operasyonel mükemmellik, güvenlik, güvenilirlik, performans verimliliği, maliyet optimizasyonu) ekseninde sürekli ödünleşim gerektirir.
+
+Bu çekirdek modülde her hizmet seçimi yalnızca işlev listesiyle değil; erişilebilirlik hedefi (SLA), veri yerleşimi uyumu, en az ayrıcalık ilkesi (IAM Least Privilege) ve toplam sahip olma maliyeti (TCO) üzerinden değerlendirilir.
+
 ---
 
 ## 1. Haftalık Çekirdek Müfredat Planı (14 Hafta)
@@ -73,7 +79,40 @@ for ad, sla in [
 
 ---
 
-## 4. Kanonik Kaynaklar
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Çok Katmanlı Web Uygulamasında Seri Erişilebilirlik (SLA) ve Maliyet Analizi
+
+**Problem:** Bir e-ticaret platformu üç seri bileşenden oluşmaktadır: Yük Dengeleyici (ALB, SLA $\%99.99$), iki ayrı erişilebilirlik alanına (AZ) dağıtılmış uygulama katmanı (tek AZ SLA $\%99.90$) ve çoklu AZ veritabanı (RDS Multi-AZ, SLA $\%99.95$).
+
+**Adım 1 — Uygulama Katmanı Paralel Erişilebilirliği:**
+$$A_{\text{uyg}} = 1 - (1 - 0.9990)^2 = 1 - 10^{-6} = 0.999999\ (\%99.9999)$$
+
+**Adım 2 — Uçtan Uca Seri Erişilebilirlik:**
+$$A_{\text{toplam}} = 0.9999 \times 0.999999 \times 0.9995 \approx 0.9994\ (\%99.94)$$
+
+**Yorum:** Yıllık ($8\,760\ \text{saat}$) beklenebilir plan dışı kesinti $8\,760 \times 0.0006 \approx 5.26\ \text{saat}$'tir. Sistem tek bir AZ'de bırakılsaydı erişilebilirlik $\%99.84$'e (yılda $\sim 14\ \text{saat}$ kesinti) düşerdi.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Sadece Yedekli Sunucu Kurmak = Yüksek Erişilebilirlik:** Veritabanı veya NAT Gateway tek bir erişilebilirlik alanında kalırsa tüm mimari tek arıza noktasına (SPOF) sahiptir.
+2. **S3 Depolamasını Her Zaman Ucuz Sanma:** Büyük hacimli sık erişilen verilerde yanlış depolama sınıfı ve bölgeler arası çıkış (egress) ücretleri maliyeti katlar.
+3. **Güvenlik Grubu Yerine Geniş İzinli IAM:** Ağ kısıtlaması (VPC/SG) kimlik bazlı yetkilendirmenin (IAM) yerini tutmaz; savunma derinliği her iki katmanı gerektirir.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Yukarıdaki seri mimaride erişilebilirliği en çok artırmak için ilk olarak hangi bileşen iyileştirilmelidir?
+   *İpucu: En düşük bireysel SLA değerine sahip darboğazı tespit ediniz.*
+2. RTO ve RPO kavramları arasındaki farkı bir veritabanı felaket kurtarma senaryosunda açıklayınız.
+   *İpucu: Kurtarma süresi ile kabul edilebilir veri kaybı ayrımını yapınız.*
+3. Uygulama sunucularından özel alt ağdaki RDS veritabanına bağlanırken IAM yerine hangi ek katman mutlaka sınırlandırılmalıdır?
+   *İpucu: Security Group kaynak-hedef kuralını düşününüz.*
+
+---
+
+## 7. Kanonik Kaynaklar
 
 - **AWS Architecture Center**, *Disaster Recovery of Workloads on AWS* (Whitepaper).
 - **Alex DeBrie**, *The DynamoDB Book* — Tek tablo (*Single-Table*) tasarımı ve erişim örüntüleri.

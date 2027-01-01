@@ -7,6 +7,12 @@
 
 Bu modül, **Nöro-Tasarım** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Nöro-tasarım alanında araştırma metodolojisi ve bitirme projesi, EEG, göz izleme veya deri iletkenliği gibi fizyolojik ölçümleri deneysel tasarım ilkeleriyle birleştirerek yüksek tekrarlanabilirlikli kullanıcı araştırmaları üretmeyi hedefler. Nörofizyolojik sinyaller yüksek gürültü ve bireyler arası varyans içerdiğinden, kontrolsüz ortamlarda alınan birkaç deneme verisi yanıltıcı örüntüler ve aşırı uyum (false positive) üretebilir.
+
+Bu nedenle bitirme çalışması öncesinde ön kayıt (pre-registration), artefakt eleme kriteri, deneme (trial) sayısı güç hesabı ve çoklu karşılaştırma düzeltmesi açıkça tanımlanmalıdır. Etik kurul onayı ve katılımcı nöro-veri mahremiyeti (nöro-etik), tasarım laboratuvarının bilimsel meşruiyetinin ayrılmaz koşuludur.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,42 @@ Bu modül, **Nöro-Tasarım** alanında lisans bitirme projesi veya uygulamalı 
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: EEG/ERP Deneyinde Sinyal-Gürültü Oranı (SNR) ve Deneme Sayısı Planı
+
+Bir arayüz dikkat tepkisi (P300 ERP bileşeni) bitirme deneyinde tek bir uyaran denemesindeki sinyal-gürültü oranının $\mathrm{SNR}_1 = 0{,}25$ olduğu biliniyor. Güvenilir dalga formu ölçümü için ortalanmış sinyalde en az $\mathrm{SNR}_{\text{hedef}} = 2{,}0$ hedefleniyor ve göz kırpma/kas hareketi nedeniyle denemelerin $\%20$'sinin eleneceği öngörülüyor.
+
+1. Ortalama alma yasası ($\mathrm{SNR}_N = \mathrm{SNR}_1 \sqrt{N}$):
+
+$$\sqrt{N} = \frac{\mathrm{SNR}_{\text{hedef}}}{\mathrm{SNR}_1} = \frac{2{,}0}{0{,}25} = 8 \implies N_{\text{temiz}} = 8^2 = 64\ \text{temiz deneme}$$
+
+2. $\%20$ artefakt kaybı düzeltmesiyle katılımcı başına uygulanması gereken toplam deneme sayısı:
+
+$$N_{\text{toplam}} = \frac{64}{1 - 0{,}20} = \frac{64}{0{,}80} = 80\ \text{deneme}$$
+
+Her deneme arası ortalama $3\ \mathrm{s}$ sürdüğünde tek koşul yaklaşık $4{,}0\ \mathrm{dk}$ alır. Deneyi gereksiz uzatmak yorgunluk ve alışma (habituation) üreteceğinden koşul sayısı dikkatle sınırlandırılmalıdır.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Tek Denemeyle Kesin Beyin Tepkisi Okunur:** Spontan beyin aktivitesi uyaran kaynaklı küçük ERP genliklerini bastırır; zaman kilitli ortalamaya ihtiyaç vardır.
+2. **Gürültüyü Azaltmak İçin Denemeyi 2 Katına Çıkarmak SNR'yi 2 Katlar:** SNR yalnızca $\sqrt{N}$ ile büyür; 2 kat iyileşme için 4 kat temiz deneme gerekir.
+3. **Beyinde Aktifleşme = Olumlu Beğeni:** Aynı kortikal bölgedeki artış dikkati, kaygıyı veya bilişsel çabayı gösterebilir (ters çıkarım hatası).
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Hedef $\mathrm{SNR}$ değerini $2{,}0$ yerine $3{,}0$'e çıkarmak gerekirse temiz deneme sayısı ($N_{\text{temiz}}$) kaça yükselir?
+   *İpucu: $\sqrt{N} = 3{,}0 / 0{,}25 = 12$ olacağından $N_{\text{temiz}} = 144$ denemeye yükselir.*
+2. Koşulların sunum sırasının tüm katılımcılarda aynı olması hangi deneysel yanlılığı doğurur?
+   *İpucu: Öğrenme, yorgunluk ve sıra etkisi (order effect) doğurur; dengeleme (counterbalancing) uygulanmalıdır.*
+3. EEG sinyalinde $50\ \mathrm{Hz}$ şebeke gürültüsü ile göz kırpma artefaktı hangi standart yöntemlerle ayrıştırılır?
+   *İpucu: Çentik (notch) filtre ve bağımsız bileşen analizi (ICA) birlikte uygulanır.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **I. Goodfellow, Y. Bengio, A. Courville** — *Deep Learning*: Modern derin öğrenme temelleri.
 - **D. MacKay** — *Information Theory, Inference, and Learning Algorithms*: Bilgi kuramı ve olasılık.

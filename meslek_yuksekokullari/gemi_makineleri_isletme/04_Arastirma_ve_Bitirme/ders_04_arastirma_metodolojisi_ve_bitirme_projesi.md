@@ -7,6 +7,12 @@
 
 Bu modül, **Gemi Makineleri İşletme** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Gemi makineleri işletme bitirme projesi, denizcilik endüstrisinin enerji verimliliği, emniyet ve çevresel mevzuat (IMO MARPOL Ek VI, EEXI/CII) hedeflerini termodinamik ve işletme verisiyle çözümleyen uygulamalı bir araştırma sürecidir. Ana dizel makine, yardımcı jeneratörler, kazanlar ve yakıt sistemlerinden toplanan seyir verileri kalibre edilmiş sensör kayıtları ve kararlı durum kabulleriyle analiz edilmelidir.
+
+Bilimsel metodoloji kapsamında öğrenci, özgül yakıt tüketimi (SFOC), egzoz gazı sıcaklığı ve yük oranı değişimlerinin hem seyir maliyetine hem de $\mathrm{CO_2}$ emisyon envanterine etkisini nicel olarak değerlendirir. Deniz şartları (akıntı, dalga, rüzgâr) ve yakıt alt ısıl değeri düzeltmeleri yapılmadan yapılan kıyaslamalar yanıltıcı sonuç vereceğinden belirsizlik analizi raporun çekirdeğini oluşturur.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,43 @@ Bu modül, **Gemi Makineleri İşletme** alanında lisans bitirme projesi veya u
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Ana Makine Özgül Yakıt Tüketimi (SFOC) ve Sefer Emisyon Bütçesi
+
+Bir dökme yük gemisinin bitirme performans analizinde ana dizel makine ortalama $P = 8{,}000\ \mathrm{kW}$ güçte çalışıyor ve deniz deneyi eğrisine göre özgül yakıt tüketimi $\mathrm{SFOC} = 185\ \mathrm{g/kWh}$ olarak ölçülüyor. Planlanan sefer $10$ gün ($240\ \mathrm{sa}$) sürecek ve düşük kükürtlü yakıt (LSFO) emisyon faktörü $C_F = 3{,}151\ \mathrm{t\ CO_2 / t\ yakıt}$ olarak alınacaktır.
+
+1. Günlük ana makine yakıt tüketimi:
+
+$$m_{\text{gün}} = \frac{P \times \mathrm{SFOC} \times 24}{10^6} = \frac{8{,}000 \times 185 \times 24}{1{,}000{,}000} = 35{,}52\ \mathrm{t/gün}$$
+
+2. $10$ günlük sefer tüketimi ve $\%15$ emniyet paylı bunker planı: $m_{\text{sefer}} = 355{,}2\ \mathrm{t}$; emniyet payıyla $355{,}2 \times 1{,}15 = 408{,}48\ \mathrm{t}$.
+3. Sefer kaynaklı toplam $\mathrm{CO_2}$ salımı:
+
+$$E_{\mathrm{CO_2}} = 355{,}2 \times 3{,}151 = 1{,}119{,}2\ \mathrm{t\ CO_2}$$
+
+Bu hesap, yardımcı jeneratör ve kazan tüketimi hariç yalnız ana makine katkısını gösterir; gerçek sefer planlamasında yakıt rezervi ayrıca sert hava payı ve liman manevra tüketimleriyle genişletilmelidir.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Nominal SFOC = Gerçek Deniz Tüketimi:** Katalog değerleri ISO referans koşullarında verilir; kirli tekne altı, düşük yük ve yüksek ortam sıcaklığı SFOC'yi belirgin artırır.
+2. **Hız Yarıya İnerse Yakıt Yarılar:** Denizcilikte pervane güç yasası yaklaşık kübik ($P \propto V^3$) olduğundan yavaş seyir (slow steaming) yakıtı çok daha sert düşürür.
+3. **Bunker Hesabında Hacim Yeterlidir:** Yakıt enerjisi ve emisyon kütleye göre değişir; yoğunluk ($15^\circ\mathrm{C}$) düzeltmesi yapılmadan litre/metreküp hesabı yanıltır.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Aynı makinede enjektör bakımı sonrası $\mathrm{SFOC}$ değeri $185$'ten $178\ \mathrm{g/kWh}$'ye inerse $10$ günlük seferde kaç ton yakıt tasarrufu sağlanır?
+   *İpucu: Fark $7\ \mathrm{g/kWh}$ olup $(8{,}000 \times 7 \times 240)/10^6 = 13{,}44\ \mathrm{t}$ yakıt (yaklaşık $42{,}3\ \mathrm{t\ CO_2}$) tasarrufu sağlar.*
+2. Ana makine gücünü kübik yasa uyarınca seyir hızını $\%10$ azaltarak düşürürseniz yaklaşık güç oranı ne olur?
+   *İpucu: $0{,}9^3 = 0{,}729$, yani anlık güç yaklaşık $\%27{,}1$ azalır.*
+3. IMO CII (Karbon Yoğunluğu Göstergesi) hesaplanırken yalnız tüketilen yakıt miktarı mı kullanılır?
+   *İpucu: Hayır; taşınan yük kapasitesi (DWT veya GT) ve katedilen deniz mili ($\mathrm{nm}$) paydada yer alır.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **R. L. Boylestad** — *Introductory Circuit Analysis*: Temel elektrik ve devre uygulamaları.
 - **TSE / MEB Modülleri** — *Teknik Resim ve Ölçme Bilgisi*: Standart çizim ve atölye pratikleri.

@@ -7,6 +7,12 @@
 
 Bu modül, **Tıbbi Görüntüleme Teknikleri** akademik birikimini küresel ölçekte geçerli standartlara, akreditasyonlara, mesleki sertifikasyonlara ve doğrulanabilir bir kariyer portfolyosuna dönüştürmek için hazırlanmıştır.
 
+### Tarihsel ve Kurumsal Çerçeve
+
+Tıbbi görüntüleme tekniklerinde mesleki standartlar ve sertifikasyon, hem hasta güvenliğini hem de sağlık çalışanının iyonlaştırıcı radyasyon maruziyetini koruyan yasal zorunluluklardır. Uluslararası Radyolojik Korunma Komisyonu (ICRP) ilkeleri, IEC cihaz güvenliği standartları ve Türkiye'de Nükleer Düzenleme Kurumu (NDK) yönetmelikleri; gerekçelendirme, optimizasyon (ALARA) ve doz sınırları olmak üzere üç temel sütun üzerine oturur.
+
+Görüntüleme teknikerinin yetkinliği yalnızca cihaz çekim protokollerini çalıştırmakla sınırlı değildir; kalite kontrol (QC) fantom testleri, kişisel dozimetre takibi, kolimasyon disiplini ve DICOM/PACS veri güvenliği denetimlerini eksiksiz yürütebilmek gerekir. Bu kurumsal çerçeve, düşük dozda yüksek tanısal görüntü kalitesini garanti altına alarak hem tekrar çekimleri hem de gereksiz kümülatif dozu önler.
+
 ---
 
 ## 1. Küresel Standartlar ve Sertifikasyon Matrisi
@@ -40,7 +46,40 @@ Bu modül, **Tıbbi Görüntüleme Teknikleri** akademik birikimini küresel öl
 
 ---
 
-## 4. Tıbbi Görüntüleme Teknikleri Kariyer Merdiveni
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Ters Kare Yasası ve Kurşun Eşdeğerli Zırhlama ile Radyasyon Doz Azaltımı
+
+Bir floroskopi ünitesinde tüp/hasta kaynaklı saçılan radyasyon doz hızı $d_1 = 1{,}0\text{ m}$ mesafede $\dot{D}_1 = 40\text{ }\mu\text{Sv/sa}$ olarak ölçülmüştür. Tekniker mesafesini $d_2 = 2{,}0\text{ m}$'ye çıkardığında ters kare yasasına göre:
+
+$$\dot{D}_2 = \dot{D}_1 \left(\frac{d_1}{d_2}\right)^2 = 40 \times \left(\frac{1{,}0}{2{,}0}\right)^2 = 10\text{ }\mu\text{Sv/sa}$$
+
+Ardından ilgili enerji bandında yarı değer kalınlığı $\text{HVL} = 0{,}125\text{ mm Pb}$ olan bir sistemde $t = 0{,}50\text{ mm Pb}$ kurşun eşdeğerli koruyucu önlük ($n = 0{,}50 / 0{,}125 = 4\text{ HVL}$) kullanıldığında kalan doz hızı:
+
+$$\dot{D}_3 = \frac{\dot{D}_2}{2^n} = \frac{10}{2^4} = \frac{10}{16} = 0{,}625\text{ }\mu\text{Sv/sa}$$
+
+Yılda $1000\text{ saat}$ bu konumda çalışıldığı varsayılırsa yıllık doz $625\text{ }\mu\text{Sv} = 0{,}625\text{ mSv}$ olur ve bu değer mesleki yıllık sınır olan $20\text{ mSv}$'nin yalnızca $\%3{,}1$'ine karşılık gelir; ancak tiroit koruyucu ve lens güvenliği ayrıca korunmalıdır.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Kurşun önlüğü birincil (primer) X-ışını demetinde tam kalkan sanmak:** Koruyucu önlükler ikincil/saçılan radyasyon için tasarlanmıştır; birincil demette zayıflatma yetersiz kalır ve uzuvlar asla primer alana sokulmamalıdır.
+2. **Mesafeyi iki katına çıkarmanın dozu yalnızca yarıya indirdiğini düşünmek:** Nokta kaynak yaklaşımında mesafenin iki katı doz hızını dörtte bire düşürür; mesafe ALARA'nın en hızlı ve maliyetsiz aracıdır.
+3. **Dijital radyografide yüksek mAs kullanımının her zaman daha iyi tanı verdiğini varsaymak:** Aşırı doz dijital dedektörde görüntü parlaklığını bozmadan gizlenebildiğinden ("doz kayması") maruziyet indeksi (EI) mutlaka izlenmelidir.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Kurşun önlüklerin yılda en az bir kez floroskopi/radyografi ile çatlak kontrolüne alınma nedeni nedir?
+   *İpucu: Katlama veya yanlış asma sonucu oluşan iç çatlaklar dışarıdan görünmez; zırhlama bütünlüğünün bozulması lokal yüksek doz maruziyeti yaratır.*
+2. Birincil mesafeyi $1\text{ m}$'den $3\text{ m}$'ye çıkarmak saçılan doz hızını kaçta kaçına düşürür?
+   *İpucu: $(1/3)^2 = 1/9$ oranına düşerek doz hızını yaklaşık $4{,}44\text{ }\mu\text{Sv/sa}$ seviyesine indirir.*
+3. Kişisel TLD veya OSL dozimetrenin kurşun önlük içinde mi dışında mı takılması gerekir?
+   *İpucu: Kurumsal protokole göre genellikle önlük altında göğüs hizasında ana dozimetre, yüksek dozlu girişimsel işlemde ise önlük dışında ek yaka dozimetresi kullanılır.*
+
+---
+
+## 7. Tıbbi Görüntüleme Teknikleri Kariyer Merdiveni
 
 | Seviye | Unvan Örnekleri | Temel Sorumluluk ve Etki Alanı |
 | :--- | :--- | :--- |

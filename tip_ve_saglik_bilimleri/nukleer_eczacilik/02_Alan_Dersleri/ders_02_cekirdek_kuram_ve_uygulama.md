@@ -7,6 +7,12 @@
 
 Moleküler genetik, analitik kimya, farmakokinetik, biyoinformatik ve kalite-düzenleme standartlarını bütünleştirir. Bu modül, **Nükleer Eczacılık** bölümünün zorunlu alan omurgasını 14 haftalık yapılandırılmış ders ve teslimat planıyla sunar.
 
+### Tarihsel ve Kavramsal Çerçeve
+
+Nükleer eczacılık, klasik farmakokinetik ilkelerini radyoaktif bozunum kinetiğiyle aynı anda yönetmek zorunda olan yüksek hassasiyetli bir uygulamalı bilim dalıdır. Bir radyofarmasötiğin hasta dokusundaki etkin konsantrasyonu, hem hedef organdan biyolojik temizlenme (klirens) hızına hem de radyonüklidin fiziksel yarı ömrüne bağlıdır. Bu nedenle ilaç hazırlama, kalite kontrol ve enjeksiyon zamanlaması tek bir kapalı denklemler sistemi içinde ele alınır.
+
+Çekirdek uygulama düzeyinde öğrenci, radyokimyasal saflık testleri ile doz kalibratörü ölçümlerini tek bölmeli farmakokinetik modellerle ilişkilendirir. Fiziksel ve biyolojik süreçlerin birlikte modellenmesi, hem tanısal görüntü kalitesinin (sinyal/arka plan oranı) optimize edilmesini hem de hastanın ve personelin ALARA ilkesi uyarınca gereksiz radyasyon dozundan korunmasını sağlar.
+
 ---
 
 ## 1. 14 Haftalık Çekirdek Müfredat Planı
@@ -74,7 +80,42 @@ if __name__ == "__main__":
 
 ---
 
-## 5. Kanonik Ders Kitapları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Teknesyum-99m Doz Kalibrasyonu ve Etkin Yarı Ömür Hesabı
+
+Bir nükleer tıp laboratuvarında $^{99m}\mathrm{Tc}$ işaretli radyofarmasötik ($t_{1/2,f} = 6{,}0\ \mathrm{sa}$) saat $08{:}00$'de $A_0 = 1000\ \mathrm{MBq}$ olarak hazırlanıyor. Enjeksiyon saat $11{:}00$'de ($t = 3{,}0\ \mathrm{sa}$) yapılacak ve hastanın hedef organında ajanın biyolojik yarı ömrü $t_{1/2,b} = 3{,}0\ \mathrm{sa}$ kabul edilecektir.
+
+1. Fiziksel bozunum sabiti ve enjeksiyon anındaki aktivite: $\lambda_f = \ln 2 / 6{,}0 = 0{,}1155\ \mathrm{sa^{-1}}$.
+
+$$A(3) = 1000 \cdot e^{-0{,}1155 \times 3{,}0} = 1000 \cdot 2^{-0{,}5} = 707{,}1\ \mathrm{MBq}$$
+
+2. Organ içindeki etkin yarı ömür:
+
+$$\frac{1}{t_{1/2,e}} = \frac{1}{t_{1/2,f}} + \frac{1}{t_{1/2,b}} = \frac{1}{6{,}0} + \frac{1}{3{,}0} = \frac{3}{6{,}0} = 0{,}5\ \mathrm{sa^{-1}} \implies t_{1/2,e} = 2{,}0\ \mathrm{sa}$$
+
+Dolayısıyla enjeksiyon öncesi $3$ saatlik bekleme aktiviteyi $\%29{,}3$ azaltmıştır; hedef doz tam $740\ \mathrm{MBq}$ ise $08{:}00$'de yaklaşık $740 / 0{,}7071 = 1047\ \mathrm{MBq}$ çekilmelidir. Enjeksiyon sonrasında ise $2{,}0\ \mathrm{sa}$'lık etkin yarı ömür, $6$ saat içinde aktivitenin $(1/2)^3 = 1/8$'ine düşeceğini gösterir.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Yarı Ömürleri Doğrudan Toplamak:** Etkin yarı ömrün $t_{1/2,f} + t_{1/2,b}$ olduğu sanılır; oysa paralel kayıp hızları (sabitler) toplanır, dolayısıyla $t_{1/2,e}$ her ikisinden de küçüktür.
+2. **Kimyasal ve Radyokimyasal Saflığı Karıştırmak:** Radyokimyasal saflık radyonüklidin doğru moleküler formda bulunma oranıdır; yanlış kimyasal form doğru izotop olsa da yanlış organa gider.
+3. **Kalibrasyon Zamanını İhmal Etmek:** Enjeksiyon geciktiğinde yalnız hacim kontrolü yapmak, hastaya öngörülenden çok daha düşük tanısal aktivite verilmesine yol açar.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Biyolojik yarı ömür çok uzunsa ($t_{1/2,b} \gg t_{1/2,f}$) etkin yarı ömür hangi değere yaklaşır?
+   *İpucu: $1/t_{1/2,b} \to 0$ olacağından $t_{1/2,e} \to t_{1/2,f}$ fiziksel yarı ömrüne yaklaşır.*
+2. Sabah $08{:}00$'de $1000\ \mathrm{MBq}$ çekilen doz $14{:}00$'e kadar beklerse ($6\ \mathrm{sa}$) ne kadar aktivite kalır?
+   *İpucu: Tam bir fiziksel yarı ömür geçtiğinden $A(6) = 500\ \mathrm{MBq}$ kalır.*
+3. Görüntüleme protokolünde neden kısa fiziksel yarı ömürlü izotoplar tanı için tercih edilir?
+   *İpucu: Yüksek foton akısıyla kısa sürede net görüntü sağlarken hastanın uzun süreli iç ışınlanma dozunu sınırlarlar.*
+
+---
+
+## 8. Kanonik Ders Kitapları
 
 - **D. L. Nelson & M. M. Cox** — *Lehninger Principles of Biochemistry*: Biyokimya ve metabolizma kanonu.
 - **B. Alberts et al.** — *Molecular Biology of the Cell*: Hücre ve moleküler genetik başyapıtı.

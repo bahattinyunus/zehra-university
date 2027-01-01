@@ -7,6 +7,12 @@
 
 Bu modül, **Gerontoloji** akademik birikimini küresel ölçekte geçerli standartlara, akreditasyonlara, mesleki sertifikasyonlara ve doğrulanabilir bir kariyer portfolyosuna dönüştürmek için hazırlanmıştır.
 
+### Tarihsel ve Kurumsal Çerçeve
+
+Küresel demografik yaşlanma, gerontolojiyi akademik bir ilgi alanından çıkıp yaşlı bakım tesisleri, yerel yönetimler ve sosyal politika kurumları için vazgeçilmez bir standartlar disiplinine dönüştürmüştür. DSÖ'nün Yaş Dostu Şehir ve Topluluklar (Age-Friendly Cities) çerçevesi, uzun süreli bakım kalite denetim kriterleri ve kapsamlı geriatrik değerlendirme (KGD) protokolleri, yaşlı bireyin kırılganlık (frailty), düşme riski ve bağımsızlık düzeyini nesnel ölçütlerle takip etmeyi şart koşar.
+
+Kurumsal bakım ortamlarında her bir düşme olayı yalnızca tıbbi bir yaralanma değil; aynı zamanda yüksek bakım maliyeti, mobilite kaybı ve kurumsal sorumluluk riski doğurur. Bu nedenle Zamanlı Kalk ve Yürü (Timed Up and Go - TUG) gibi tarama testlerinin yalnızca uygulanması değil, o kurumdaki duyarlılık, özgüllük, pozitif öngörü değeri ve göreli risk oranlarıyla periyodik olarak doğrulanması gerekir.
+
 ---
 
 ## 1. Küresel Standartlar ve Sertifikasyon Matrisi
@@ -40,7 +46,41 @@ Bu modül, **Gerontoloji** akademik birikimini küresel ölçekte geçerli stand
 
 ---
 
-## 4. Gerontoloji Kariyer Merdiveni
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Huzurevi Düşme Riski Taramasında TUG Testinin Tanısal Doğruluk ve Göreli Risk Analizi
+
+$80$ sakinin bulunduğu bir huzurevinde yıl başında uygulanan TUG testinde $30$ kişi yüksek riskli ($\text{TUG} > 14\text{ s}$) ve $50$ kişi düşük riskli ($\text{TUG} \le 14\text{ s}$) olarak sınıflandırılmıştır. Bir yıllık izlemde yüksek riskli gruptan $18$ kişi, düşük riskli gruptan ise $7$ kişi en az bir kez düşmüştür (toplam $25$ düşen, $55$ düşmeyen).
+
+1. **Duyarlılık ve Özgüllük:**
+$$\text{Duyarlılık} = \frac{18}{25} = 0.72\ (\%72.0), \qquad \text{Özgüllük} = \frac{50 - 7}{55} = \frac{43}{55} \approx 0.782\ (\%78.2)$$
+
+2. **Pozitif Öngörü Değeri (PPV) ve Göreli Risk (RR):**
+$$\text{PPV} = \frac{18}{30} = 0.60\ (\%60.0)$$
+$$\text{RR} = \frac{18/30}{7/50} = \frac{0.60}{0.14} \approx 4.29$$
+
+**Eleştirel Yorum:** $\text{TUG} > 14\text{ s}$ olan sakinlerin yıl içinde düşme olasılığı diğerlerine göre $4.29$ kat daha yüksektir; bu da denge egzersizi ve çevre aydınlatması gibi müdahaleleri önceliklendirmek için güçlü bir kanıttır. Ancak düşük riskli grupta da $7$ düşme yaşandığından (yanlış negatif) evrensel temel güvenlik önlemleri tüm sakinlere uygulanmalıdır.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **TUG Testinde 14 Saniye Altı Çıkan Bireylerin Hiç Düşmeyeceğini Varsaymak:** Duyarlılık %72 olduğundan gerçekte düşenlerin %28'i bu eşik tarafından yakalanamamıştır; ilaç yan etkileri ve bilişsel faktörler de ayrıca taranmalıdır.
+2. **Pozitif Öngörü Değeri (PPV) İle Duyarlılığı Aynı Kavram Sanmak:** Duyarlılık 'gerçekten düşenlerin kaçı pozitif çıktı?' sorusunu, PPV ise 'testi pozitif çıkanların kaçı gerçekten düştü?' sorusunu yanıtlar ve prevalanstan etkilenir.
+3. **Yaş Dostu Kurum Standartlarını Yalnızca Fiziksel Rampadan İbaret Görmek:** DSÖ çerçevesi; ulaşım, sosyal katılım, saygı-sosyal içerme, konut güvenliği ve iletişim erişilebilirliğini bütüncül olarak değerlendirir.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Bu taramada yanlış negatif (FN) ve yanlış pozitif (FP) sayıları kaçar kişidir?
+   *İpucu: Düşen 25 kişiden yakalanamayanları ve düşmeyen 55 kişiden riskli işaretlenenleri 2×2 tabloda gösterin.*
+2. Kurumda yıl içi düşme sıklığı (prevalans) çok daha düşük olsaydı PPV değeri nasıl değişirdi?
+   *İpucu: Sabit duyarlılık ve özgüllükte düşük prevalansın yanlış pozitif sayısını toplam pozitifler içinde büyüttüğünü düşünün.*
+3. Çok faktörlü düşme önleme programlarında polifarmasi gözden geçirmesi neden fiziksel egzersiz kadar önemlidir?
+   *İpucu: Sedatif ve antihipertansif ilaçların ortostatik hipotansiyon ve denge bozukluğuna etkisini açıklayın.*
+
+---
+
+## 7. Gerontoloji Kariyer Merdiveni
 
 | Seviye | Unvan Örnekleri | Temel Sorumluluk ve Etki Alanı |
 | :--- | :--- | :--- |

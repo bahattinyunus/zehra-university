@@ -7,6 +7,12 @@
 
 Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencinin **Podoloji** alanında belirli bir uzmanlaşma hattına odaklanarak gerçek dünya kısıtları altında uçtan uca proje tasarlamasını sağlar.
 
+### Tarihsel ve Kavramsal Çerçeve
+
+Podoloji alanında ileri uzmanlık ve proje tasarımı, yalnızca rutin tırnak ve nasır bakımının ötesinde; yüksek riskli diyabetik ayak değerlendirmesi, plantar basınç dağılımı optimizasyonu (tabanlık/ortez tasarımı) ve periferik arter hastalığı (PAH) taramasına dayanır. Diyabetik hastalarda nöropati (duyu kaybı) ile vasküler yetmezlik birleştiğinde fark edilmeyen küçük bir mekanik sürtünme hızla ülser ve amputasyon zincirine dönüşebilir.
+
+Bu ileri uygulama kademesinde proje tasarımı, el tipi Doppler cihazıyla yapılan Ayak Bileği-Kol İndeksi (Ankle-Brachial Index - ABI) taramasını ve risk tabakalama protokolünü sistematik biçimde kullanmayı gerektirir. Doğru ABI yorumlaması, hangi hastaya güvenle basınç/kompresyon veya debridman uygulanabileceğini ve hangi hastanın gecikmeden damar cerrahisine sevk edilmesi gerektiğini nesnel olarak belirler.
+
 ---
 
 ## 1. İleri Uzmanlaşma Hatları (Specialization Tracks)
@@ -50,7 +56,42 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 
 ---
 
-## 4. Önerilen İleri Araç Yığını
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Diyabetik Ayak Kliniğinde Bilateral ABI Taraması ve Sevk Önceliklendirmesi
+
+Kronik diyabet öyküsü olan bir danışanın bilateral el tipi Doppler ölçümünde her iki koldan alınan en yüksek brakiyal sistolik basınç $P_{\text{kol}} = 130\text{ mmHg}$ olarak ölçülmüştür. Sağ ayak bileğinde ölçülen en yüksek sistolik basınç $P_{\text{sağ}} = 104\text{ mmHg}$, sol ayak bileğinde ise $P_{\text{sol}} = 68\text{ mmHg}$ bulunmuştur.
+
+1. **Sağ ve sol ABI değerleri:**
+$$\text{ABI}_{\text{sağ}} = \frac{104}{130} = 0.80$$
+$$\text{ABI}_{\text{sol}} = \frac{68}{130} \approx 0.52$$
+
+2. **Klinik sınıflandırma:**
+- Sağ bacak ($0.80$): Hafif periferik arter hastalığı bandı ($0.70$–$0.89$); koruyucu takip ve risk faktörü kontrolü gerekir.
+- Sol bacak ($0.52$): Orta dereceli periferik arter hastalığı ($0.40$–$0.69$); ciddi iskemi riski nedeniyle agresif debridman ve sıkı kompresyon kontrendikedir.
+
+**Eleştirel Yorum:** Sol ayaktaki $\text{ABI} = 0.52$ bulgusu acil vasküler değerlendirme ve hekim sevki gerektirir. Ayrıca uzun süreli diyabetiklerde damar duvarı kireçlenmesi (Mönckeberg sklerozu) basıncı yapay olarak şişirip $\text{ABI} > 1.30$ üretebileceğinden şüpheli vakalarda ayak başparmak-kol indeksi (TBI) tamamlayıcı olarak ölçülmelidir.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **ABI > 1.30 Değerini 'Mükemmel Kan Dolaşımı' Olarak Yorumlamak:** Sıkıştırılamayan kireçlenmiş arterler yüksek ama yanıltıcı basınç üretir; bu durumda gerçek perfüzyon bozukluğu gizlenebilir ve TBI ölçümü şarttır.
+2. **Ayak Bileğinde Nabız Hissedilmiyor Diye Hemen Yoğun Debridman ve Sıcak Uygulama Yapmak:** İskemik ve nöropatik ayakta sıcak uygulama yanık oluşturur, agresif kesim ise iyileşmeyen nekrotik ülser başlatabilir.
+3. **Diyabetik Ayak Yara Önlemede Sadece Yara Çıktıktan Sonra Müdahalenin Yeterli Olduğunu Sanmak:** 10 g monofilament duyu testi, uygun ortez/ayakkabı ve günlük öz-muayene eğitimi diyabetik ülserlerin büyük bölümünü oluşmadan engeller.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Sağ ayak bileği basıncı 104 mmHg yerine 140 mmHg ve brakiyal basınç 130 mmHg olsaydı ABI kaç çıkardı ve nasıl yorumlanırdı?
+   *İpucu: $140 / 130 \approx 1.08$ değerinin normal (1.00–1.30) aralıkta yer aldığını doğrulayın.*
+2. Diyabetik bir hastada ABI = 0.52 iken neden yüksek basınçlı kompresyon çorabı önerilmesi tehlikelidir?
+   *İpucu: Dışarıdan uygulanan basıncın zaten düşük olan arteriyel kan akımını daha da keserek doku nekrozu riskini artırmasını açıklayın.*
+3. Bir podoloji kliniğinde sterilizasyon ve yük azaltma (offloading) protokollerinin birlikte yönetilmesi neden iyileşme oranını belirler?
+   *İpucu: Enfeksiyon kontrolü ile plantar tepe basıncının düşürülmesinin yara iyileşmesindeki tamamlayıcı rolünü özetleyin.*
+
+---
+
+## 7. Önerilen İleri Araç Yığını
 
 - **Kayıt & Eğitim:** `Anki`, `WHO ICD-11 Tarayıcı`, `HBYS Eğitim Demoları`
 - **Güvenlik & Kalite:** `SKS Kontrol Listeleri`, `Excel/Sheets (IQC grafikleri)`

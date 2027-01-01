@@ -7,6 +7,12 @@
 
 Bu modül, **Ebelik** akademik birikimini küresel ölçekte geçerli standartlara, akreditasyonlara, mesleki sertifikasyonlara ve doğrulanabilir bir kariyer portfolyosuna dönüştürmek için hazırlanmıştır.
 
+### Tarihsel ve Kurumsal Çerçeve
+
+Ebelik mesleği, tarihsel olarak kuşaktan kuşağa aktarılan geleneksel deneyimden günümüzde Uluslararası Ebeler Konfederasyonu (ICM) temel yetkinlikleri ve Dünya Sağlık Örgütü (DSÖ) güvenli doğum kılavuzlarıyla çerçevelenen kanıta dayalı bir sağlık disiplinine dönüşmüştür. Anne ve yenidoğan ölümlerini azaltmaya yönelik küresel hedefler, doğum eyleminin her evresinde standartlaştırılmış izlem (partogram/DSÖ doğum bakım kılavuzu), zamanında eskalasyon ve acil obstetrik müdahale sertifikasyonlarını (ör. yenidoğan canlandırma - NRP) zorunlu kılmaktadır.
+
+Kurumsal kalite sistemleri açısından ebelerin yalnızca gözleme dayalı sezgisel karar alması yerine objektif ölçüm araçları kullanması hasta güvenliğini doğrudan yükseltir. Özellikle doğum sonrası kanama (postpartum hemoraji - PPH) gibi dünya genelinde önlenebilir anne ölümlerinin önde gelen nedeninde, görsel tahminin sistematik olarak düşük çıkması nedeniyle gravimetrik (tartımlı) ölçüm protokolleri ulusal ve uluslararası standartlara girmiştir.
+
 ---
 
 ## 1. Küresel Standartlar ve Sertifikasyon Matrisi
@@ -40,7 +46,41 @@ Bu modül, **Ebelik** akademik birikimini küresel ölçekte geçerli standartla
 
 ---
 
-## 4. Ebelik Kariyer Merdiveni
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Doğum Sonrası Kanamada (PPH) Gravimetrik Kan Kaybı Ölçümü ve Eskalasyon Eşiği
+
+Vajinal doğum sonrasında ebenin klinik izleminde görsel tahminle yaklaşık $350\text{ mL}$ kanama olduğu düşünülmüş, ancak hastane protokolü uyarınca gravimetrik (nicel) ölçüm yapılmıştır. Kullanılan tüm kuru ped ve gazlı bezlerin toplam kütlesi $m_{\text{kuru}} = 210\text{ g}$, kanla ıslanmış aynı malzemelerin tartım kütlesi $m_{\text{ıslak}} = 860\text{ g}$ olarak ölçülmüş; ayrıca doğum altı kalibreli toplama torbasında $V_{\text{torba}} = 220\text{ mL}$ sıvı birikmiştir. Tam kan yoğunluğu $\rho \approx 1.05\text{ g/mL}$ kabul edilsin.
+
+1. **Malzemelere emilen kan kütlesi ve hacmi:**
+$$\Delta m = m_{\text{ıslak}} - m_{\text{kuru}} = 860 - 210 = 650\text{ g}$$
+$$V_{\text{emilen}} = \frac{650}{1.05} \approx 619\text{ mL}$$
+
+2. **Toplam tahmini kan kaybı:**
+$$V_{\text{toplam}} = V_{\text{emilen}} + V_{\text{torba}} = 619 + 220 = 839\text{ mL}$$
+
+**Eleştirel Yorum:** Görsel tahmin ($350\text{ mL}$) gerçek kan kaybının ($839\text{ mL}$) yarısından bile az kalmış ve vajinal doğumda $500\text{ mL}$ olan PPH tanı eşiği sessizce aşılmıştır. Gravimetrik protokol sayesinde uterotonik tedavi, damar yolu desteği ve ekip eskalasyonu gecikmeden başlatılarak hipovolemik şok önlenir.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Klinik Deneyimli Görsel Tahminin Kan Kaybı İçin Yeterli Olduğunu Sanmak:** Literatürde görsel tahminlerin özellikle 500 mL üzerindeki kanamalarda %30–50 oranında eksik tahmin edildiği defalarca gösterilmiştir; tartımlı ölçüm standarttır.
+2. **Amniyon Sıvısı ve İdrarın Toplama Torbasındaki Hacmi Yanlışlıkla Kan Olarak Saymak:** Membran rüptüründen sonra kalan amniyon sıvısı veya yıkama sıvıları torbaya karışıyorsa net kan hacmi için bu hacimler ayrıca kayıt altına alınıp düşülmelidir.
+3. **Vital Bulgular Normalken Ciddi Kanama Olmayacağını Varsaymak:** Sağlıklı ve genç gebelerde fizyolojik rezerv yüksek olduğundan taşikardi ve hipotansiyon geç belirir; yalnızca tansiyona güvenmek müdahaleyi geciktirir.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Toplama torbasındaki 220 mL sıvının 70 mL'si doğum yıkama sıvısıysa düzeltilmiş toplam kan kaybı kaç mL olur?
+   *İpucu: 220 mL'den 70 mL'yi çıkarıp emilen 619 mL ile toplayın ve 500 mL eşiğiyle tekrar kıyaslayın.*
+2. Sezaryen doğumda genel olarak PPH tanı eşiğinin 1000 mL kabul edilmesi klinik hazırlık planını nasıl farklılaştırır?
+   *İpucu: Cerrahi kan kaybı beklentisi, önceden kan grubu/cross-match hazırlığı ve damar yolu çapı açısından değerlendirin.*
+3. DSÖ'nün yenidoğan canlandırma (NRP) sertifikasyonunda 'altın dakika' (golden minute) kuralı neyi ifade eder?
+   *İpucu: Doğumdan sonraki ilk 60 saniye içinde spontan solunum yoksa pozitif basınçlı ventilasyonun başlatılması gereğini açıklayın.*
+
+---
+
+## 7. Ebelik Kariyer Merdiveni
 
 | Seviye | Unvan Örnekleri | Temel Sorumluluk ve Etki Alanı |
 | :--- | :--- | :--- |

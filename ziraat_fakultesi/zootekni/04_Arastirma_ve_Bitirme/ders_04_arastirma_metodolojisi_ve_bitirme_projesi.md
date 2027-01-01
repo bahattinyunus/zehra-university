@@ -7,6 +7,12 @@
 
 Bu modül, **Zootekni** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Zootekni alanında yürütülen bitirme projeleri, klasik gözleme dayalı sürü takibinden biyometri, kantitatif genetik ve hassas hayvancılık (PLF) sensörlerine uzanan bir yöntemsel dönüşümün ürünüdür. Hayvan refahı, yemden yararlanma oranı (FCR), çevresel metan salımı ve ürün kalitesi aynı deney düzeneğinde birbirini etkileyen çok boyutlu çıktılardır; bu nedenle yalnızca ortalama verim artışı raporlamak bilimsel açıdan yetersiz kabul edilir.
+
+Bu kademede araştırma sorusunun rastgele blok deneme deseni, uygun örneklem büyüklüğü ve etik kurul onayıyla kurgulanması beklenir. Ham verideki mevsim, ırk, yaş ve bakım koşulu gibi karıştırıcı etkenler istatistiksel modele açıkça dahil edilmeden elde edilen sonuçlar saha ölçeğine aktarılamaz.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,37 @@ Bu modül, **Zootekni** alanında lisans bitirme projesi veya uygulamalı araşt
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Rasyon Denemesinde Yemden Yararlanma Oranı ve İstatistiksel Güç Değerlendirmesi
+
+**Senaryo:** İki farklı protein kaynağı içeren rasyonun (Grup A: kontrol, Grup B: deneme) etlik piliçlerde 42 günlük canlı ağırlık artışına ve FCR değerine etkisi araştırılmaktadır. Her grupta 4 tekrarlı bölme ($n = 4$ deney birimi, her bölmede 50 hayvan) kurulmuştur. Grup A'da ortalama yem tüketimi $4.20\ \text{kg}$ ve canlı ağırlık artışı $2.40\ \text{kg}$; Grup B'de yem tüketimi $4.12\ \text{kg}$ ve canlı ağırlık artışı $2.50\ \text{kg}$ ölçülmüştür.
+
+**Adım 1 — FCR Hesabı:**
+$$\text{FCR}_A = \frac{4.20}{2.40} = 1.75, \qquad \text{FCR}_B = \frac{4.12}{2.50} \approx 1.65$$
+
+**Adım 2 — Ekonomik ve İstatistiksel Yorum:** $0.10$ birimlik FCR düşüşü, $10\,000$ hayvanlık bir kümes için $10\,000 \times 2.50 \times 0.10 = 2\,500\ \text{kg}$ yem tasarrufu anlamına gelir. Ancak istatistiksel analizde deney birimi tekil piliç ($200$) değil **bölme** ($4$) olarak alınmalıdır; aksi halde sözde-tekrarlama (*pseudoreplication*) nedeniyle Tip I hata olasılığı yapay olarak şişer.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Sözde-Tekrarlama Hatası:** Aynı bölmedeki 50 hayvanı birbirinden bağımsız deney birimi gibi analiz etmek serbestlik derecesini yapay olarak büyütür.
+2. **Sadece Verim Odaklı Yorum:** Canlı ağırlık artışını yem maliyeti, ölüm oranı ve karkas kalitesi olmadan değerlendirmek ekonomik geçerliliği bozar.
+3. **Düşük Örneklemle Sıfır Etki İddiası:** İstatistiksel olarak anlamsız çıkan küçük bir denemede rasyonların tamamen eşdeğer olduğunu ileri sürmek güç analizini ihmal etmektir.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Bir kümes denemesinde aynı yemlik ve çevre koşulunu paylaşan hayvanlar neden ayrı ayrı deney birimi sayılmaz?
+   *İpucu: Bölme içi korelasyon ve bağımsızlık varsayımını düşününüz.*
+2. FCR değerindeki 0.10'luk iyileşme neden tek başına yüksek proteinli rasyonun kârlı olduğunu kanıtlamaz?
+   *İpucu: Birim yem fiyatı ile tasarruf edilen yem miktarını karşılaştırınız.*
+3. Hayvan deneylerinde etik kurul onayına ek olarak hangi üç '3R' ilkesi araştırma protokolünde açıklanır?
+   *İpucu: İkame, azaltma ve iyileştirme kavramlarını hatırlayınız.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **R. R. Weil & N. C. Brady** — *The Nature and Properties of Soils*: Toprak bilimi başyapıtı.
 - **L. Taiz & E. Zeiger** — *Plant Physiology and Development*: Bitki fizyolojisi kanonu.

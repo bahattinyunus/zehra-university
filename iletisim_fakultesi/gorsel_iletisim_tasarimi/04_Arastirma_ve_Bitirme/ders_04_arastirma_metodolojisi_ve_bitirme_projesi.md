@@ -7,6 +7,12 @@
 
 Bu modül, **Görsel İletişim Tasarımı** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Görsel iletişim tasarımı bitirme projeleri; tipografi, renk kuramı, bilgi hiyerarşisi ve ızgara sistemlerini kullanıcı deneyimi araştırması ve erişilebilirlik standartlarıyla (WCAG) bütünleştirir. Tasarım kararlarının estetik tercih olmaktan çıkıp bilimsel gerekçe kazanması, hedef kitleyle yapılan gözlem ve görev tamamlama testlerine bağlıdır.
+
+Araştırma sürecinde prototip sürümleri A/B karşılaştırması, okunabilirlik testleri ve kontrast denetimleriyle belgelenmelidir; özellikle dijital arayüzlerde mobil okunabilirlik ve renk körlüğü uyumluluğu vazgeçilmez kalite ölçütleridir.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,37 @@ Bu modül, **Görsel İletişim Tasarımı** alanında lisans bitirme projesi ve
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: WCAG Kontrast Oranı ve Mobil Görev Tamamlama Testi Analizi
+
+**Senaryo:** Bir kamu sağlığı bilgilendirme portalının yeniden tasarımında gövde metninin göreli parlaklığı $L_1 = 0.85$ (açık zemin) ve $L_2 = 0.08$ (koyu metin) olarak ölçülmüştür. Ayrıca 20 katılımcıyla yapılan kullanılabilirlik testinde eski tasarımda randevu bulma süresi ortalama $42\ \text{s}$ (başarı $\%75$), yeni tasarımda $24\ \text{s}$ (başarı $\%95$) çıkmıştır.
+
+**Adım 1 — WCAG Kontrast Oranı:**
+$$CR = \frac{L_1 + 0.05}{L_2 + 0.05} = \frac{0.90}{0.13} \approx 6.92 : 1$$
+
+**Adım 2 — Erişilebilirlik ve Verim Yorumu:** $6.92:1$ oranı normal metin için WCAG AA ($4.5:1$) eşiğini fazlasıyla geçer ve AAA ($7.0:1$) sınırına çok yakındır. Görev süresindeki $\%42.9$'luk düşüş, görsel hiyerarşinin yalnızca beğeni değil doğrudan işlevsel kazanç sağladığını kanıtlar.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **İnce Yazı Tipi = Modern ve Okunaklı:** Küçük ekranlarda ve düşük parlaklıkta aşırı ince (hairline) fontlar karakter bütünlüğünü kaybeder.
+2. **Sadece Renkle Durum Bildirme:** Renk körü kullanıcılar için kırmızı/yeşil farkını simge veya metin etiketi olmadan kullanmak bilgiyi gizler.
+3. **Tasarımcı Zevkini Kullanıcı Testi Yerine Koyma:** Kendi prototipini test etmeden yayımlamak algısal ve bilişsel yük sorunlarını gizler.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Yukarıdaki arayüzde metin parlaklığı $L_2 = 0.07$ yapılırsa WCAG AAA ($7:1$) eşiği sağlanır mı?
+   *İpucu: $(0.85 + 0.05) / (0.07 + 0.05)$ değerini hesaplayınız.*
+2. Bilgi yoğun bir afişte görsel hiyerarşiyi kurmak için renk dışında hangi iki temel tipografik değişken kullanılır?
+   *İpucu: Boyut ölçeği, ağırlık ve boşluk (beyaz alan) düzenini düşününüz.*
+3. Kullanılabilirlik testinde görev tamamlama süresi kadar hata oranı neden birlikte raporlanır?
+   *İpucu: Hız-doğruluk ödünleşimini açıklayınız.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **D. Norman** — *The Design of Everyday Things*: İnsan merkezli tasarım ve ergonomi.
 - **J. Albers** — *Interaction of Color*: Renk algısı ve etkileşimi klasiği.

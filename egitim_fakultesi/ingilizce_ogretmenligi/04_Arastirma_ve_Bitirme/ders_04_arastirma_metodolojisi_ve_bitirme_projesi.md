@@ -7,6 +7,12 @@
 
 Bu modül, **İngilizce Öğretmenliği** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+İngilizce öğretmenliği (ELT) bitirme araştırmaları, yabancı dil edinimi kuramlarını sınıf içi pedagojik müdahalelerle test eden uygulamalı dilbilim çalışmalarıdır. Yarı deneysel ön test–son test kontrol gruplu desenler, görev temelli öğrenme (TBLT), aralıklı tekrar (SRS) veya yapay zekâ destekli yazma dönütü gibi yeniliklerin gerçekten öğrenme kazancı üretip üretmediğini ölçmek için yaygın biçimde kullanılır.
+
+Bununla birlikte hazır şubeler rastgele atanamadığından başlangıç yeterlilik farkları ve "yenilik etkisi" (novelty effect) başlıca iç geçerlik tehditleridir. Araştırmacı, ham puan artışının yanı sıra tavan etkisini kontrol eden normalize edilmiş öğrenme kazancını (Hake's $g$), etki büyüklüğünü ve puanlayıcılar arası güvenirliği (özellikle konuşma/yazma rubriklerinde) raporlayarak sonuçlarını bilimsel açıdan güçlendirmelidir.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,36 @@ Bu modül, **İngilizce Öğretmenliği** alanında lisans bitirme projesi veya 
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Sözcük Öğretiminde Ön Test–Son Test ve Hake Normalize Öğrenme Kazancı Analizi
+
+Lise B1 düzeyinde yürütülen $6$ haftalık mobil aralıklı tekrar (SRS) çalışmasında $50$ puanlık sözcük bilgisi testi kullanılmıştır. Kontrol grubunun ($n = 28$) ortalaması $24{,}0$'dan $29{,}2$'ye yükselirken, deney grubunun ($n = 28$) ortalaması $26{,}0$'dan $38{,}0$'a çıkmıştır. Başlangıç farkını ve tavan etkisini dengeleyen normalize kazanç ($g = \frac{\text{Son} - \text{Ön}}{\text{Maks} - \text{Ön}}$):
+
+$$g_{\text{kontrol}} = \frac{29{,}2 - 24{,}0}{50 - 24{,}0} = \frac{5{,}2}{26{,}0} = 0{,}20, \quad g_{\text{deney}} = \frac{38{,}0 - 26{,}0}{50 - 26{,}0} = \frac{12{,}0}{24{,}0} = 0{,}50$$
+
+Ham kazanç farkı $12{,}0 - 5{,}2 = 6{,}8$ puan ve ortak kazanç standart sapması $s = 6{,}0$ için Cohen's $d = 6{,}8 / 6{,}0 \approx 1{,}13$ (büyük etki) elde edilmiştir. Bununla birlikte son test hemen müdahale bitiminde yapıldığı için kalıcılık (delayed post-test) verisi eklenmeden uzun dönem sözcük edinimi iddia edilmemelidir.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Yalnızca deney grubunun ön test ve son testini karşılaştırıp yöntemin etkili olduğunu ilan etmek:** Kontrol grubu olmadan gözlenen ilerleme olgunlaşma, paralel dersler veya test alıştırma etkisinden (testing effect) ayırt edilemez.
+2. **Öğretmen-araştırmacının kendi sınıfına verdiği konuşma puanlarını ikinci puanlayıcısız kullanmak:** Beklenti yanlılığını önlemek için performansların en az $\%20$–$30$'u kör (kimliği gizlenmiş) ikinci bir değerlendirici tarafından puanlanmalıdır.
+3. **Anlamlı $p$ değerini büyük eğitsel katkı olarak sunmak:** Küçük bir ortalama artışı yüksek örneklemle anlamlı çıkabilir; ders saati ve maliyetle kıyaslanabilmesi için etki büyüklüğü ($d$ veya $\eta_p^2$) şarttır.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Hazır sınıflarla çalışırken ön test puanlarındaki başlangıç dengesizliğini hangi istatistiksel yöntemle kontrol edebilirsiniz?
+   *İpucu: Ön test puanını eşdeğişken (covariate) olarak alan ANCOVA veya fark puanı/karışık model (linear mixed-effects model) kullanarak.*
+2. Dört hafta sonra uygulanacak bir gecikmiş son testte deney grubunun puanı hızla düşerse bulgunuzu nasıl yorumlarsınız?
+   *İpucu: Kısa dönem bellek veya yenilik etkisinin baskın olduğunu, uzun dönem kalıcılık için aralıklı gözden geçirme süresinin uzatılması gerektiğini belirtirsiniz.*
+3. Yazma becerisi rubriğinde CEFR düzey betimleyicilerinin kullanılması hangi geçerlik türünü güçlendirir?
+   *İpucu: Ölçüt ve kapsam geçerliğini artırarak puanların uluslararası yeterlilik standartlarıyla yorumlanabilirliğini sağlar.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **J. Biggs & C. Tang** — *Teaching for Quality Learning at University*: Yapıcı hizalama standardı.
 - **R. E. Slavin** — *Educational Psychology*: Gelişim, öğrenme ve sınıf uygulaması.

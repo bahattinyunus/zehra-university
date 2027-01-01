@@ -7,6 +7,12 @@
 
 Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencinin **Stratejik Hammadde Ekonomisi** alanında belirli bir uzmanlaşma hattına odaklanarak gerçek dünya kısıtları altında uçtan uca proje tasarlamasını sağlar.
 
+### Tarihsel ve Kavramsal Çerçeve
+
+Stratejik hammadde ekonomisinde ileri uzmanlık ve proje tasarımı, enerji dönüşümü ve savunma sanayiinin bağımlı olduğu kritik minerallerde (lityum, kobalt, nadir toprak elementleri) jeopolitik yoğunlaşma riskini nicel araçlarla modellemeye odaklanır. Bir tedarik zinciri tasarımında en düşük birim fiyat seçimi, tek kaynaklı arz kesintisi, ihracat kotası veya navlun şoku yaşandığında tüm endüstriyel ekosistemi durma noktasına getirebilir.
+
+Ödünleşim ve doğrulama çerçevesinde uzman, fiyat maliyeti ile tedarik dayanıklılığı (resilience) arasındaki dengeyi Herfindahl–Hirschman Endeksi (HHI), geri dönüşüm payı ve stratejik stok maliyetleriyle sayısallaştırır. Böylece kamu ve özel sektör kararları, kısa vadeli spot piyasa dalgalanmalarının ötesinde uzun dönemli arz güvenliği portföyü olarak optimize edilir.
+
 ---
 
 ## 1. İleri Uzmanlaşma Hatları (Specialization Tracks)
@@ -50,7 +56,42 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 
 ---
 
-## 4. Önerilen İleri Araç Yığını
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Kritik Mineral Tedarik Yoğunlaşması: HHI Risk Analizi ve Çeşitlendirme
+
+Bir batarya üretim konsorsiyumu, işlenmiş rafine lityum tedarikinin 4 ülkeden sağlandığı mevcut portföyde pazar paylarını $s_1 = \%60, s_2 = \%20, s_3 = \%12, s_4 = \%8$ olarak raporluyor. Yönetişim kurulu, yeni rafineri ve geri dönüşüm ortaklıklarıyla payları $\%40, \%25, \%20, \%15$ düzeyine çeşitlendirme senaryosunu değerlendiriyor.
+
+1. Mevcut yoğunlaşma (Herfindahl–Hirschman Endeksi, $\mathrm{HHI} = \sum s_i^2$, $0\text{–}10{,}000$ ölçeği):
+
+$$\mathrm{HHI}_1 = 60^2 + 20^2 + 12^2 + 8^2 = 3{,}600 + 400 + 144 + 64 = 4{,}208$$
+
+2. Çeşitlendirme sonrası yoğunlaşma:
+
+$$\mathrm{HHI}_2 = 40^2 + 25^2 + 20^2 + 15^2 = 1{,}600 + 625 + 400 + 225 = 2{,}850$$
+
+$\mathrm{HHI}$ değerinin $4{,}208$'den $2{,}850$'ye düşmesi $1{,}358$ puanlık belirgin risk azalışı sağlar. Bununla birlikte $2{,}500$ üzeri hâlen "yüksek yoğunlaşma" bandında olduğundan ek olarak şehir madenciliği (ikincil geri dönüşüm) ve alternatif batarya kimyası (sodyum-iyon) opsiyonları da değerlendirilmelidir.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Maden Rezervi = Rafineri Kapasitesi:** Bir ülkenin düşük maden rezervine sahip olması tedarik hâkimiyetini engellemez; darboğaz çoğunlukla kimyasal işleme ve rafinasyondadır.
+2. **Düşük Fiyatlı Tek Kaynak En Verimlidir:** Beklenen kesinti maliyeti ve üretim duruş riski hesaplandığında çeşitlendirilmiş portföy daha düşük risk-düzeltilmiş maliyet sunar.
+3. **Geri Dönüşüm Kısa Vadede Talebi Karşılar:** Hızlı büyüyen yeşil dönüşüm talebi nedeniyle ömrünü tamamlamış ürünlerden gelen ikincil arz 10–15 yıllık gecikmeyle büyür.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Eğer tedarik $\%100$ tek ülkeden sağlansaydı $\mathrm{HHI}$ değeri kaç olurdu; 4 eşit kaynaklı ($\ \%25$'er) portföyde kaçtır?
+   *İpucu: Tek kaynakta $100^2 = 10{,}000$; dört eşit kaynakta $4 \times 25^2 = 2{,}500$ olur.*
+2. HHI hesabına neden yalnız coğrafi pay değil ülke yönetişim/politik risk katsayısı (WGI) da çarpılarak eklenir?
+   *İpucu: Benzer pazar payına sahip istikrarlı ve yüksek riskli tedarikçiler aynı arz kesintisi olasılığına sahip değildir.*
+3. Stratejik hammadde projesinde ikame edilebilirlik (substitutability) düşükse fiyat esnekliği nasıl davranır?
+   *İpucu: Kısa vadede talep fiyat esnekliği çok düşüktür; küçük arz şokları aşırı fiyat sıçramaları üretir.*
+
+---
+
+## 7. Önerilen İleri Araç Yığını
 
 - **Veri & Ekonometri:** `Python (pandas/statsmodels)`, `R (fixest/AER)`, `Stata/gretl`, `SQL`
 - **Modelleme & Raporlama:** `Excel/LibreOffice`, `Power BI`, `EVDS/FRED API`, `Quarto`

@@ -7,6 +7,12 @@
 
 Bu modül, **Makine Mühendisliği** akademik birikimini küresel ölçekte geçerli standartlara, akreditasyonlara, mesleki sertifikasyonlara ve doğrulanabilir bir kariyer portfolyosuna dönüştürmek için hazırlanmıştır.
 
+### Tarihsel ve Kurumsal Çerçeve
+
+Makine mühendisliğinde endüstriyel standartlar, özellikle basınçlı kaplar, enerji tesisleri, kaldırma ekipmanları ve dönen makinelerde can güvenliğini koruyan zorunlu mühendislik kurallarını tanımlar. ASME Boiler and Pressure Vessel Code (BPVC), Avrupa Birliği Basınçlı Ekipmanlar Direktifi (PED 2014/68/EU) ve EN 13445 gibi kodlar; malzeme seçimi, tasarım katsayıları, kaynak prosedür onayı (WPS/PQR) ve tahribatsız muayene oranlarını birbirine bağlar.
+
+Bu çerçevede hesaplama doğruluğu tek başına sertifikasyon için yeterli değildir; malzeme test sertifikasının (EN 10204 3.1/3.2) izlenebilirliği, onaylı kaynakçı sertifikası ve hidrostatik basınç testi kayıtları bir arada değerlendirilir. Dolayısıyla makine mühendisi, mukavemet formüllerini kurumsal denetim ve güvenlik yönetmelikleriyle bütünleştirmek durumundadır.
+
 ---
 
 ## 1. Küresel Standartlar ve Sertifikasyon Matrisi
@@ -40,7 +46,36 @@ Bu modül, **Makine Mühendisliği** akademik birikimini küresel ölçekte geç
 
 ---
 
-## 4. Makine Mühendisliği Kariyer Merdiveni
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: ASME Section VIII Div. 1'e Göre Silindirik Basınçlı Kap Et Kalınlığı Seçimi
+
+İç tasarım basıncı $P = 2{,}0\text{ MPa}$, iç yarıçapı $R = 600\text{ mm}$ olan karbon çelik (SA-516 Gr 70) silindirik bir tankın izin verilen gerilmesi $S = 138\text{ MPa}$, kısmi radyografik muayeneye karşılık kaynak verim faktörü $E = 0{,}85$ ve korozyon payı $c = 2{,}0\text{ mm}$ olarak verilmiştir. ASME Section VIII Div. 1 (UG-27) çevresel gerilme formülüne göre gereken minimum et kalınlığı:
+
+$$t = \frac{P R}{S E - 0{,}6 P} + c = \frac{2{,}0 \times 600}{(138 \times 0{,}85) - (0{,}6 \times 2{,}0)} + 2{,}0 = \frac{1200}{116{,}1} + 2{,}0 = 12{,}34\text{ mm}$$
+
+Piyasada bulunan bir üst standart sac kalınlığı $t_{\text{nom}} = 14\text{ mm}$ seçildiğinde haddeleme negatif toleransı ve bükme incelmesi de emniyetli biçimde karşılanır. Eğer $\%100$ radyografik muayene yapılarak $E = 1{,}00$ alınsaydı kalınlık $10{,}77\text{ mm}$'ye düşebilecekti; burada malzeme tasarrufu ile NDT maliyeti arasında mühendislik ödünleşimi yapılmalıdır.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **İzin verilen gerilme yerine doğrudan malzeme akma dayanımını kullanmak:** Basınçlı kap kodları $S$ değerine güvenlik katsayıları ve sıcaklık düşümünü zaten dahil etmiştir; doğrudan akma dayanımı kullanmak ağır emniyet ihlalidir.
+2. **Hidrostatik testi tasarım hatasını telafi eden bir kontrol sanmak:** Hidrostatik test sızdırmazlık ve imalat bütünlüğünü doğrular; ancak yorulma ömrünü veya uzun dönem sürünme davranışını ölçmez.
+3. **CE işaretlemesini yalnızca son montaj etiketleme işlemi olarak görmek:** PED kapsamında CE uygunluğu; risk analizi, teknik dosya, onaylanmış kuruluş denetimi ve üretim izlenebilirliğinin eksiksiz tamamlanmasını şart koşar.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Aynı tankta $\%100$ radyografi ($E = 1{,}00$) tercih edilirse hangi maliyet kalemleri artar, hangileri azalır?
+   *İpucu: NDT süresi ve muayene maliyeti artar; ancak sac kütlesi, kaynak dolgu miktarı, taşıma yükü ve muhtemelen ısıl işlem maliyeti azalır.*
+2. EN 10204 3.1 ile 3.2 malzeme sertifikaları arasındaki kurumsal yetki farkı nedir?
+   *İpucu: 3.1 sertifikası üreticinin bağımsız muayene bölümü tarafından, 3.2 ise buna ek olarak üçüncü taraf onaylanmış kuruluş/müşteri temsilcisi tarafından doğrulanır.*
+3. Çalışma sıcaklığı $400\,^\circ\text{C}$ üzerine çıktığında neden ek olarak sürünme (creep) verisi kontrol edilmelidir?
+   *İpucu: Yüksek sıcaklıkta malzemenin uzun süreli sabit gerilme altında zamanla kalıcı şekil değiştirmesi ve kopma riski, oda sıcaklığı akma kriterinin önüne geçer.*
+
+---
+
+## 7. Makine Mühendisliği Kariyer Merdiveni
 
 | Seviye | Unvan Örnekleri | Temel Sorumluluk ve Etki Alanı |
 | :--- | :--- | :--- |

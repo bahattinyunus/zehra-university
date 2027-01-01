@@ -7,6 +7,12 @@
 
 Bu modül, **Geleneksel Çin Veteriner Hekimliği** disiplinini ayakta tutan temel aksiyomları, kavramsal yasaları ve biçimsel ilkeleri tanıtır. Kademe 02–04 arasındaki tüm ileri dersler ve uygulamalar bu aksiyomatik zemin üzerine inşa edilir.
 
+### Tarihsel ve Kavramsal Çerçeve
+
+Geleneksel Çin Veteriner Hekimliği (TCVM), binlerce yıllık klinik gözlem birikimini Yin-Yang dengesi, Beş Element (Wu Xing), Qi-Kan dolaşımı ve meridyen (Jing-Luo) ağı aksiyomlarıyla sistemleştiren bütüncül bir yaklaşımdır. Modern veteriner tıbbından farklı olarak hastalıkları yalnızca tekil bir patojen veya organ lezyonu şeklinde değil, organizma ile çevresel faktörler arasındaki dinamik örüntü (pattern/Zhi-Zheng) bozukluğu olarak sınıflandırır.
+
+Bu giriş kademesinde kritik bilimsel disiplin, geleneksel örüntü farklılaştırma (Bian Zheng) dilini modern kanıta dayalı veteriner tıp ölçütleriyle (ör. AAEP topallık skoru, ağrı ölçekleri) köprülemektir. TCVM uygulamaları özellikle kronik ağrı, kas-iskelet sertliği ve yaşam kalitesi desteğinde bütünleyici (integrative) olarak kullanıldığında, tedavi etkisinin nesnel skorlarla izlenmesi ve kontrol grubuyla kıyaslanması epistemik güvenilirliği sağlar.
+
 ---
 
 ## 1. Epistemik Çekirdek İlkeler
@@ -65,7 +71,41 @@ flowchart TD
 
 ---
 
-## 5. Kanonik Giriş Kaynakları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Kronik At Topallığında Bütünleyici Akupunktur Protokolünün AAEP Skoru İle Karşılaştırılması
+
+Kronik kas-iskelet kaynaklı topallığı olan $N = 40$ spor atı rastgele iki eşit gruba ayrılmıştır: $n_1 = 20$ at standart veteriner bakımına ek olarak haftada bir elektro-akupunktur (bütünleyici grup), $n_2 = 20$ at ise yalnızca standart bakım (kontrol grubu) almıştır. Değerlendirme, Amerikan At Uygulayıcıları Birliği (AAEP) topallık ölçeği ($0 = \text{normal}$, $5 = \text{ağırlık verememe}$) ile yapılmıştır.
+
+1. **Başlangıç ve 6. hafta ortalamaları:**
+- Bütünleyici grup: $\bar{x}_{1,\text{ön}} = 3.2 \longrightarrow \bar{x}_{1,\text{son}} = 1.4$ ($\Delta_1 = 1.4 - 3.2 = -1.8$ puan)
+- Kontrol grubu: $\bar{x}_{2,\text{ön}} = 3.1 \longrightarrow \bar{x}_{2,\text{son}} = 2.3$ ($\Delta_2 = 2.3 - 3.1 = -0.8$ puan)
+
+2. **Net grup farkı (farkların farkı - DiD):**
+$$\text{DiD} = \Delta_1 - \Delta_2 = -1.8 - (-0.8) = -1.0\text{ puan}$$
+
+**Eleştirel Yorum:** Her iki grupta da zamanla iyileşme görülmüştür; kontrol grubundaki $-0.8$ puanlık düşüş dinlenme ve standart bakımın etkisini yansıtır. Bütünleyici grupta gözlenen ek $1.0$ puanlık azalma umut vericidir, ancak değerlendiricinin körleştirilmesi (blinding) ve örneklem varyansına dayalı hipotez testi yapılmadan nedensel üstünlük kesin ilan edilmemelidir.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Bütünleyici TCVM'yi Acil Travma veya Akut Enfeksiyon Tedavisinin Yerine Geçirmek:** Akut kırık, sepsis veya kolik cerrahisinde modern acil veteriner müdahalesi vazgeçilmezdir; TCVM tamamlayıcı ve destekleyici bir katman olarak konumlanır.
+2. **Önce-Sonra Gelişimini Tamamen Akupunktura Bağlayıp Kontrol Grubunu İhmal Etmek:** Dinlenme, doğal iyileşme ve bakımveren beklentisi skorları aşağı çekebilir; gerçek ek etki ancak karşılaştırma grubuyla (DiD) ayrıştırılır.
+3. **Yin-Yang ve Beş Element Kavramlarını Katı Anatomik Organlarla Birebir Eşitlemek:** Geleneksel sistemdeki 'Karaciğer' veya 'Böbrek' kavramları yalnızca modern histolojik organı değil, işlevsel düzenleyici ağları (tendonlar, kemik/yaşam özü gibi) ifade eder.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Kontrol grubu olmadan yalnızca bütünleyici grubun 3.2'den 1.4'e düşmesine bakılsaydı tedavi etkisi kaç puan abartılmış olurdu?
+   *İpucu: Kontrol grubunun kendiliğinden/standart bakımla sağladığı -0.8 puanlık iyileşmeyi göz önünde bulundurun.*
+2. AAEP topallık değerlendirmesinde 'körleştirme' (blinding) yapılmadığında hangi önyargı türü sonucu şişirebilir?
+   *İpucu: Hekimin veya at sahibinin tedavi beklentisine bağlı gözlemci yanlılığını (expectation bias) tartışın.*
+3. Beş Element (Wu Xing) döngüsünde üretim (Sheng) ve denetim (Ke) ilişkileri klinik dengesizliği okumada nasıl kullanılır?
+   *İpucu: Bir elementteki aşırılık veya eksikliğin komşu işlevsel ağlara etkisini kavramsal olarak açıklayın.*
+
+---
+
+## 8. Kanonik Giriş Kaynakları
 
 - **J. Loscalzo, A. Fauci et al.** — *Harrison's Principles of Internal Medicine*: Klinik muhakeme ve iç hastalıkları referansı.
 - **V. Kumar, A. Abbas, J. Aster** — *Robbins & Cotran Pathologic Basis of Disease*: Genel ve sistemik patoloji.

@@ -7,6 +7,12 @@
 
 Bu modül, **Müzecilik** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Müzecilikte araştırma metodolojisi ve bitirme projesi, küratöryel anlatım ve sergi tasarımını önleyici koruma (preventive conservation), envanter standartları (SPECTRUM, CIDOC-CRM) ve ziyaretçi çalışmalarıyla birleştirir. Bir eserin sergideki başarısı yalnızca estetik ışıklandırmasıyla değil; ışığa duyarlılık sınırlarının (lüks-saat bütçesi), bağıl nem (RH) ve sıcaklık kararlılığının sürekli kayıt altında tutulmasıyla ölçülür.
+
+Özellikle ahşap, tekstil ve kâğıt gibi higroskopik organik eserler, yüksek veya düşük nemden çok *ani nem dalgalanmalarına* karşı savunmasızdır. Bu nedenle çağdaş müzecilik araştırmaları, veri kaydedici (data logger) zaman serilerinden hedef iklim bandına uyum oranını hesaplayarak iklimlendirme sisteminin performansını ve eserlerin fiziksel risk düzeyini bilimsel olarak belgelemeyi gerektirir.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,41 @@ Bu modül, **Müzecilik** alanında lisans bitirme projesi veya uygulamalı ara�
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Sergi Salonunda Veri Kaydedici İle Bağıl Nem (RH) Koruma Bandı Uyum Analizi
+
+Tarihi el yazmaları ve tekstil eserlerin sergilendiği bir salonda bir aylık ($30\text{ gün} \times 24\text{ saat} = 720\text{ saat}$) saatlik veri kaydedici (data logger) ölçümü alınmıştır. Önleyici koruma protokolüne göre kabul edilebilir güvenli bağıl nem bandı $\%45 \le \text{RH} \le \%55$ olarak tanımlanmıştır. Kayıtlar incelendiğinde $648$ saatin bant içinde, $72$ saatin ise bant dışında ($48$ saat $>\%55$, $24$ saat $<\%45$) geçtiği tespit edilmiştir.
+
+1. **İklim bandı uyum oranı:**
+$$\text{Uyum Oranı} = \frac{648}{720} \times 100 = \%90.0$$
+
+2. **Riskli saat dağılımı:**
+- Küf/biyolojik bozulma riski bölgesi ($>\%55$): $\frac{48}{720} \approx \%6.7$
+- Kuruma/çatlama riski bölgesi ($<\%45$): $\frac{24}{720} \approx \%3.3$
+
+**Eleştirel Yorum:** $\%90.0$ uyum ilk bakışta iyi görünse de $72$ saatlik sapmanın hangi saatlere (ör. yoğun okul grubu ziyareti veya gece klima kapatılması) denk geldiği incelenmelidir. Ani ve tekrarlayan döngüler higroskopik eserlerde gerilme çatlağı ürettiğinden dış mekândan bağımsız tamponlu mikroklima vitrinleri ve silika jel stabilizasyonu değerlendirilmelidir.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Eski Eserleri Sergide Çok Parlak Aydınlatmanın Yalnızca Estetik Bir Tercih Olduğunu Sanmak:** Işık hasarı birikimli ve geri döndürülemezdir; kâğıt ve tekstil için genellikle ≤50 lüks sınırı ve UV filtresi koruma zorunluluğudur.
+2. **Aylık Ortalama Bağıl Nem %50 İse Salon İkliminin Güvenli Olduğunu Varsaymak:** Gündüz %30, gece %70 ölçülen bir salonun ortalaması da %50 çıkar; ancak bu geniş günlük salınım eserleri hızla parçalar.
+3. **Ziyaretçi Memnuniyetini Yalnızca Çıkışta 'Beğendiniz mi?' Anketiyle Ölçmek:** Gerçek etkiyi ölçmek için eser önünde bekleme süresi (dwell time), rota izleme ve sergi sonrası kavramsal öğrenme soruları birlikte kullanılmalıdır.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. İklimlendirme bakımı sonrası bant dışı saatler 72'den 18'e düşürülürse aylık uyum oranı yüzde kaç olur?
+   *İpucu: $(720 - 18) / 720 \times 100$ işlemini yaparak iyileşme puanını bulun.*
+2. Açık salon iklimini dar bir bantta tutmak yerine hassas eserleri kapalı tamponlu vitrinlere (silika jel) almanın enerji avantajı nedir?
+   *İpucu: Tüm bina hacmini değil yalnızca birkaç metreküp vitrin içini koşullandırmanın HVAC yükünü azaltması üzerinden yanıtlayın.*
+3. SPECTRUM standardına göre müze envanterinde nesne hareketi (location & movement control) kayıtları neden kritik önem taşır?
+   *İpucu: Hırsızlık/kayıp önleme, ödünç verme (loan) denetimi ve hasar sorumluluk zinciri açısından açıklayın.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **J. W. Creswell & J. D. Creswell** — *Research Design*: Nitel, nicel ve karma araştırma metodolojisi.
 - **İbn-i Haldun** — *Mukaddime*: Tarih, toplum ve medeniyet analizinin klasiği.

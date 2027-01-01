@@ -7,6 +7,12 @@
 
 Bu modül, **Akupunktur ve Moxibustion** disiplinini ayakta tutan temel aksiyomları, kavramsal yasaları ve biçimsel ilkeleri tanıtır. Kademe 02–04 arasındaki tüm ileri dersler ve uygulamalar bu aksiyomatik zemin üzerine inşa edilir.
 
+### Tarihsel ve Kavramsal Çerçeve
+
+Akupunktur ve Moxibustion, kökeni binlerce yıl öncesine uzanan *Huangdi Neijing* (Sarı İmparator'un İç Hastalıkları Klasiği) metinlerindeki sistematik gözlem geleneği ile modern nörofizyoloji, ağrı biyolojisi ve kanıta dayalı tıp ilkelerinin buluştuğu disiplinlerarası bir alandır. Geleneksel Çin tıbbındaki Yin-Yang dengesi ve Qi/meridyen kavramları, çağdaş literatürde otonom sinir sistemi homeostazı, periferik A$\delta$ ve C sinir liflerinin uyarılması, omurilik kapı kontrol mekanizması ve endojen opioid salınımıyla karşılaştırmalı biçimde incelenmektedir.
+
+Kademe 01'in kuramsal giriş çerçevesi, öğrencinin anatomik güvenlikle birlikte bireyselleştirilmiş ölçüm standardı olan *cun* (orantısal vücut birimi) sistemini kavramasını amaçlar. Mutlak santimetre ölçüleri farklı boy ve vücut yapısındaki hastalarda ciddi lokalizasyon hataları yaratacağından, her hastanın kendi kemik nirengi noktalarına göre oranlama yapılması temel aksiyomdur. Ayrıca moxibustion uygulamalarında ısı dozimetrisi ve klinik etkililiğin Görsel Analog Skala (VAS) gibi nicel ölçeklerle izlenmesi bilimsel geçerliliğin şartıdır.
+
 ---
 
 ## 1. Epistemik Çekirdek İlkeler
@@ -65,7 +71,40 @@ flowchart TD
 
 ---
 
-## 5. Kanonik Giriş Kaynakları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Orantısal Cun Ölçümü ve Klinik Ağrı Skoru (VAS) Değişimi
+
+Geleneksel oranlama aksiyomuna göre dirsek kıvrımı ile bilek kıvrımı arasındaki mesafe tüm yetişkinlerde $12\,\text{cun}$ kabul edilir. Yaygın kullanılan *PC6 (Neiguan)* noktası, bilek kıvrımından $2\,\text{cun}$ proksimalde (dirseğe doğru) yer alır.
+
+1. **İki farklı hastada anatomik yerelleştirme:**
+- Hasta A (ön kol boyu $24{,}0\,\text{cm}$): $1\,\text{cun} = \frac{24{,}0}{12} = 2{,}0\,\text{cm}$, dolayısıyla PC6 uzaklığı $2 \times 2{,}0 = 4{,}0\,\text{cm}$'dir.
+- Hasta B (ön kol boyu $30{,}0\,\text{cm}$): $1\,\text{cun} = \frac{30{,}0}{12} = 2{,}5\,\text{cm}$, dolayısıyla PC6 uzaklığı $2 \times 2{,}5 = 5{,}0\,\text{cm}$'dir.
+Sabit $4{,}0\,\text{cm}$ cetvel kullanılsaydı Hasta B'de nokta $1{,}0\,\text{cm}$ hatalı seçilirdi.
+2. **Klinik izlem (VAS analizi):** 4 haftalık tamamlayıcı protokol sonunda ortalama ağrı skoru $7{,}2$'den $4{,}3$'e inmiştir:
+$$\Delta VAS = 7{,}2 - 4{,}3 = 2{,}9\,\text{puan}, \qquad \text{Yüzde Azalma} = \frac{2{,}9}{7{,}2} \times 100 \approx \%40{,}28$$
+3. **Yorum:** $2{,}9$ puanlık azalma, kronik ağrıda minimum klinik anlamlı fark eşiği olan $\text{MCID} \ge 2{,}0$ puanın üzerindedir; ancak plasebo ve doğal seyir etkilerini ayırmak için kontrollü karşılaştırma gerekir.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **1 Cun Her İnsanda Sabit 2,5 Santimetredir:** Cun sabit metrik bir birim değil, hastanın kendi eklem-kemik aralıklarına dayalı orantısal ölçüdür; sabit cetvel lokalizasyon hatası üretir.
+2. **Geleneksel Kuram ile Modern Biyomedikal Açıklama Dışlayıcıdır:** Meridyen haritaları tarihsel bir klinik semiyoloji dili sunar; sinir-fasya-endokrin mekanizmaları ise aynı uyarımın ölçülebilir fizyolojik yolaklarını inceler.
+3. **Ağrı Skorundaki Her Düşüş Özgül Nokta Etkisini Kanıtlar:** Beklenti etkisi, dokunma ve terapötik iletişim de VAS skorunu düşürebilir; özgül etki yalnızca uygun kontrol kollarıyla ayrıştırılabilir.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Ön kol uzunluğu 27,6 cm olan bir hastada bilekten 3 cun proksimalde yer alan bir nokta kaç cm uzakta konumlanır?
+   *İpucu: Önce 27,6 cm'yi 12 cun'a bölerek 1 cun değerini bulun, ardından 3 ile çarpın.*
+2. Akciğer apeksi veya büyük damarlara komşu bölgelerde iğneleme derinliği ve açısı belirlenirken neden anatomik güvenlik cun ölçümünün önüne geçer?
+   *İpucu: Pnömotoraks ve damar yaralanması risklerinin geleneksel oranlama tablosundan bağımsız mutlak anatomik kısıtlar olduğunu açıklayın.*
+3. Bir pilot çalışmada VAS 7,2'den 5,7'ye düşerse (%20,8 azalma) bu sonuç MCID ≥ 2,0 eşiğini karşılar mı?
+   *İpucu: Mutlak farkı (1,5 puan) klinik anlamlılık eşiğiyle kıyaslayarak istatistiksel ve klinik fark arasındaki ayrımı yorumlayın.*
+
+---
+
+## 8. Kanonik Giriş Kaynakları
 
 - **J. Loscalzo, A. Fauci et al.** — *Harrison's Principles of Internal Medicine*: Klinik muhakeme ve iç hastalıkları referansı.
 - **V. Kumar, A. Abbas, J. Aster** — *Robbins & Cotran Pathologic Basis of Disease*: Genel ve sistemik patoloji.

@@ -7,6 +7,12 @@
 
 Bu modül, **Raylı Sistemler Mühendisliği** akademik birikimini küresel ölçekte geçerli standartlara, akreditasyonlara, mesleki sertifikasyonlara ve doğrulanabilir bir kariyer portfolyosuna dönüştürmek için hazırlanmıştır.
 
+### Tarihsel ve Kurumsal Çerçeve
+
+Raylı sistemler mühendisliği, yüksek yolcu güvenliği gereksinimi nedeniyle dünyanın en sıkı emniyet ve birlikte çalışabilirlik standartlarına tabidir. EN 50126 (RAMS), EN 50128 (yazılım emniyeti), EN 50129 (sinyalizasyon donanımı) ve TSI (Karşılıklı İşletilebilirlik Teknik Şartnameleri) bir projenin işletmeye alınabilmesi için zorunlu bağımsız doğrulama çerçevesini oluşturur.
+
+Bu kademede yalnızca tasarım hesabı değil; Güvenlik Bütünlük Seviyesi (SIL 0–4) tahsisi, tehlike günlüğü (Hazard Log) ve bağımsız emniyet değerlendiricisi (ISA) onayı esas alınır.
+
 ---
 
 ## 1. Küresel Standartlar ve Sertifikasyon Matrisi
@@ -40,7 +46,37 @@ Bu modül, **Raylı Sistemler Mühendisliği** akademik birikimini küresel öl�
 
 ---
 
-## 4. Raylı Sistemler Mühendisliği Kariyer Merdiveni
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Sinyalizasyon Sisteminde Tehlikeli Arıza Oranı (THR) ve SIL Seviyesi Kontrolü
+
+**Problem:** Bir yüksek hızlı tren hattının sinyalizasyon bileşeni için EN 50129 kapsamında hedeflenen tolere edilebilir tehlikeli arıza oranı $\text{THR} \le 10^{-8}\ \text{saat}^{-1}$'dir. Seri yapıda iki kritik alt sistemden A'nın saatlik tehlikeli arıza oranı $\lambda_A = 4 \times 10^{-9}\ \text{sa}^{-1}$ ve B'nin $\lambda_B = 3 \times 10^{-9}\ \text{sa}^{-1}$ hesaplanmıştır.
+
+**Adım 1 — Toplam Sistem Arıza Oranı:**
+$$\text{THR}_{\text{toplam}} \approx \lambda_A + \lambda_B = 7 \times 10^{-9}\ \text{sa}^{-1}$$
+
+**Adım 2 — SIL Uygunluk Yorumu:** $7 \times 10^{-9} \le 10^{-8}$ olduğundan sistem **SIL 4** ($10^{-9} \le \text{THR} < 10^{-8}$) bandının gerekliliğini karşılar; ancak sınır değerine yakınlık nedeniyle donanım arızalarına karşı çeşitlendirilmiş yedeklilik (*2oo3 oylama*) ve düzenli test marjı korunmalıdır.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Yüksek Güvenilirlik = Yüksek Emniyet:** Bir sinyal lambası sürekli kırmızı kalarak emniyetli duruş sağlayabilir (düşük erişilebilirlik, yüksek emniyet).
+2. **SIL 4'ü Sadece Yazılımla Kanıtlama:** EN 50128/50129 donanım-yazılım ayrımı, biçimsel doğrulama ve bağımsız inceleme zinciri şart koşar.
+3. **Tek Seferlik Onayla Ömür Boyu İşletim:** Yazılım yaması veya araç modifikasyonu sonrası etki analizi ve yeniden sertifikasyon zorunludur.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Seri mimariye $\lambda_C = 5 \times 10^{-9}\ \text{sa}^{-1}$ oranlı üçüncü bir bileşen eklenirse SIL 4 hedefi korunur mu?
+   *İpucu: Toplam THR ile $10^{-8}$ eşiğini kıyaslayınız.*
+2. RAMS kısaltmasındaki dört kavramı raylı sistem örneğiyle birer cümlede tanımlayınız.
+   *İpucu: Güvenilirlik, erişilebilirlik, bakım kolaylığı ve emniyet ayrımını yapınız.*
+3. Bağımsız Emniyet Değerlendiricisinin (ISA) tasarım ekibinden organizasyonel olarak ayrı olması neden zorunludur?
+   *İpucu: Çıkar çatışması ve doğrulama tarafsızlığını düşününüz.*
+
+---
+
+## 7. Raylı Sistemler Mühendisliği Kariyer Merdiveni
 
 | Seviye | Unvan Örnekleri | Temel Sorumluluk ve Etki Alanı |
 | :--- | :--- | :--- |

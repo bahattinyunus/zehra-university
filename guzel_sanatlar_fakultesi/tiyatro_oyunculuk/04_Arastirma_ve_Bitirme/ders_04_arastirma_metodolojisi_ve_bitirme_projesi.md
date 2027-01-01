@@ -7,6 +7,12 @@
 
 Bu modül, **Tiyatro ve Oyunculuk** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Tiyatro ve oyunculuk araştırmaları; Stanislavski'nin fiziksel eylem çözümlemesinden Brecht'in epik tiyatro yabancılaştırmasına, dramaturjik metin analizinden sahne mekânı ve seyirci alımlamasına uzanan çok katmanlı bir performans bilimi çerçevesine sahiptir. Sahne pratiği, prova günlüğü, mizansen şeması ve seyirci gözlemiyle belgelendiğinde tekrarlanabilir akademik bilgiye dönüşür.
+
+Bitirme çalışmasında bir rolün veya rejinin başarısı yalnızca "inandırıcı oyunculuk" gibi öznel ifadelerle savunulamaz; tempo, ritim, ses projeksiyonu, mekânsal gerilim ve dramaturjik tutarlılık ölçütleri somut örneklerle raporlanmalıdır.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,37 @@ Bu modül, **Tiyatro ve Oyunculuk** alanında lisans bitirme projesi veya uygula
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Sahne Rejisi Tempo-Ritim Planlaması ve Akustik Kapsama Hesabı
+
+**Senaryo:** 60 dakikalık bir tek perdelik oyun üç dramaturjik bölümden (serim, düğüm, çözüm) oluşmaktadır. Prova kayıtlarına göre serim 14 dk (ortalama replik hızı $115\ \text{kelime/dk}$), düğüm 32 dk ($145\ \text{kelime/dk}$ ve 4 sessizlik anı) ve çözüm 14 dk ($95\ \text{kelime/dk}$) sürmektedir.
+
+**Adım 1 — Ağırlıklı Ortalama Tempo ve Yük:**
+$$\bar{v} = \frac{14(115) + 32(145) + 14(95)}{60} = \frac{1\,610 + 4\,640 + 1\,330}{60} = 126.3\ \text{kelime/dk}$$
+
+**Adım 2 — Yorum:** Düğüm bölümünde temponun $\%26$ artması gerilimi yükseltir; ancak 300 kişilik salonda arka sıradaki ($18\ \text{m}$) bir seyircinin konuşmayı anlaşılır biçimde duyması için yüksek hızlı bölümlerde artikülasyon netliği ve nefes desteği ayrıca çalışılmalıdır.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Ses Yüksekliği = Doğru Projeksiyon:** Bağırmak vokal yorgunluk ve tını sertleşmesi yaratır; rezonans ve diyafram desteği netliği sağlar.
+2. **Metni Sahneleme Kararlarından Ayırmak:** Dramaturjik analiz yapılmadan kurulan mizansen karakter çatışmasını görsel olarak destekleyemez.
+3. **Tek İzleyici Tepkisiyle Genelleme:** Açılış gecesi alkışı performans tutarlılığını ölçmek için farklı akşamların gözlem notları kadar güvenilir değildir.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Bir oyunun doruk noktasında kısa sessizlik (*pause*) kullanımının algılanan tempo üzerindeki etkisi nedir?
+   *İpucu: Kontrast ve seyirci beklenti gerilimini değerlendiriniz.*
+2. Prova sürecinde tutulan karakter eylem çizelgesi bitirme tezinde nasıl bir kanıt işlevi görür?
+   *İpucu: Niyet ile gözlemlenen sahne eylemi arasındaki dönüşümü açıklayınız.*
+3. Farklı iki sahne düzeninde (İtalyan sahne ve meydan sahne) oyuncu yönelimi hangi kurallara göre değişir?
+   *İpucu: Seyirci görüş açıları ve akustik dağılımı düşününüz.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **D. Norman** — *The Design of Everyday Things*: İnsan merkezli tasarım ve ergonomi.
 - **J. Albers** — *Interaction of Color*: Renk algısı ve etkileşimi klasiği.

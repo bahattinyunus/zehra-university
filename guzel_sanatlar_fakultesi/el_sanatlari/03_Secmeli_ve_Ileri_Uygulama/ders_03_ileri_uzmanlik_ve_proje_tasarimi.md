@@ -7,6 +7,12 @@
 
 Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencinin **El Sanatları** alanında belirli bir uzmanlaşma hattına odaklanarak gerçek dünya kısıtları altında uçtan uca proje tasarlamasını sağlar.
 
+### Tarihsel ve Kavramsal Çerçeve
+
+El sanatlarında ileri uzmanlaşma; yöresel dokuma, ahşap oymacılığı, keçe, deri ve seramik üretim tekniklerini sürdürülebilir malzeme tedariki, ergonomik üretim akışı ve çağdaş ürün tasarımıyla bütünleştirir. Geleneksel zanaat bilgisi, ölçülü reçeteler ve standartlaştırılmış kalite kontrol adımlarıyla belgelendiğinde kültürel sürdürülebilirlik yanında ekonomik ölçeklenebilirlik kazanır.
+
+Bu kademede öğrenci, tekil bir el emeği denemesinden çıkıp maliyet, fire oranı, doğal boya haslığı ve küçük seri üretim tutarlılığı doğrulanmış bir koleksiyon projesi geliştirir.
+
 ---
 
 ## 1. İleri Uzmanlaşma Hatları (Specialization Tracks)
@@ -50,7 +56,40 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 
 ---
 
-## 4. Önerilen İleri Araç Yığını
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Doğal Boyalı El Dokuma Kilim Koleksiyonunda Fire ve Birim Maliyet Analizi
+
+**Senaryo:** Küçük seri ($20$ adet) el dokuma kilim üretiminde her kilim için net $2.4\ \text{kg}$ yün iplik gerekmektedir. Doğal boyama ve dokuma sırasında toplam fire oranı $\%12$'dir. İplik fiyatı $450\ \text{TL/kg}$, doğal boya+mordan $180\ \text{TL/kg}$ (satın alınan brüt ağırlık üzerinden) ve kilim başı işçilik+tezgâh payı $1\,600\ \text{TL}$'dir.
+
+**Adım 1 — Brüt İplik Gereksinimi:**
+$$m_{\text{brüt}} = \frac{2.4}{1 - 0.12} \approx 2.73\ \text{kg/kilim}$$
+
+**Adım 2 — Birim Maliyet:**
+$$\text{Maliyet} = 2.73 \times (450 + 180) + 1\,600 = 1\,719.9 + 1\,600 \approx 3\,320\ \text{TL}$$
+
+**Yorum:** Satış fiyatı $\%40$ brüt kâr marjı hedefiyle belirlenirse $3\,320 / 0.60 \approx 5\,533\ \text{TL}$ olur; fire oranının $\%12$'den $\%6$'ya düşürülmesi koleksiyon genelinde belirgin tasarruf yaratır.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Kendi Emeğini Sıfır Maliyet Sayma:** Zaman ve atölye amortismanı hesaba katılmazsa fiyatlandırma sürdürülemez hale gelir.
+2. **Fire Oranını Net Ağırlığa Basitçe Eklemek:** $2.4 \times 1.12$ yerine brüt ihtiyacın $2.4 / (1 - 0.12)$ ile bulunması yüksek firede fark yaratır.
+3. **Doğal Boya = Koşulsuz Kalıcı Renk:** Uygun mordanlama ve yıkama-ışık haslığı testi yapılmazsa doğal renkler hızla solar.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Koleksiyonda brüt ağırlık $2.73\ \text{kg}$ yerine $2.55\ \text{kg}$'a inerse kilim başı malzeme tasarrufu kaç TL olur?
+   *İpucu: $(2.73 - 2.55) \times 630$ işlemini hesaplayınız.*
+2. Doğal boyalı tekstillerde renk tutarlılığını korumak için hangi iki süreç değişkeni kayıt altına alınır?
+   *İpucu: Su pH'ı, banyo sıcaklığı ve mordan oranını düşününüz.*
+3. Zanaat kökenli ürünlerde coğrafi işaret veya hikâye kartı tüketici güvenini nasıl destekler?
+   *İpucu: İzlenebilirlik ve kültürel özgünlük kanıtlarını açıklayınız.*
+
+---
+
+## 7. Önerilen İleri Araç Yığını
 
 - **2B & Tipografi:** `Inkscape`, `GIMP/Krita`, `Figma`, `Scribus`
 - **3B & Modelleme:** `Blender`, `FreeCAD`, `Rhino/Grasshopper`, `Godot`

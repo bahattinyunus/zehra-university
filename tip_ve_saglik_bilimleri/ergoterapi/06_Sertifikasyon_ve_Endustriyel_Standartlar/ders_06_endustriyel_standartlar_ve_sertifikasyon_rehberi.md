@@ -7,6 +7,12 @@
 
 Bu modül, **Ergoterapi** akademik birikimini küresel ölçekte geçerli standartlara, akreditasyonlara, mesleki sertifikasyonlara ve doğrulanabilir bir kariyer portfolyosuna dönüştürmek için hazırlanmıştır.
 
+### Tarihsel ve Kurumsal Çerçeve
+
+Ergoterapi, bireyin günlük yaşam aktivitelerine (GYA) katılımını çevresel uyarlama, yardımcı teknoloji ve anlamlı aktivite eğitimiyle destekleyen bir sağlık mesleğidir. Küresel ölçekte Dünya Ergoterapistler Federasyonu (WFOT) eğitim standartları, Uluslararası İşlevsellik, Yetiyitimi ve Sağlık Sınıflandırması (ICF) çerçevesi ve ulusal mesleki akreditasyonlar, uygulamanın yalnızca semptom odaklı değil katılım ve bağımsızlık odaklı olmasını güvence altına alır.
+
+Endüstriyel ve kurumsal standartlar açısından ergoterapist, müdahalenin işe yaradığını öznel kanaatle değil; Barthel İndeksi, FIM (Fonksiyonel Bağımsızlık Ölçümü) veya COPM gibi geçerliği kanıtlanmış ölçeklerle raporlamak zorundadır. Bunun yanında istatistiksel anlamlılık tek başına yeterli değildir; klinik etki büyüklüğü (Cohen's $d$) ve Minimum Klinik Anlamlı Fark (MCID) eşiğinin karşılanıp karşılanmadığı, sağlık sigortası geri ödemesi ve kalite denetimleri için temel ölçüttür.
+
 ---
 
 ## 1. Küresel Standartlar ve Sertifikasyon Matrisi
@@ -40,7 +46,41 @@ Bu modül, **Ergoterapi** akademik birikimini küresel ölçekte geçerli standa
 
 ---
 
-## 4. Ergoterapi Kariyer Merdiveni
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: İnme Sonrası Ev Uyarlaması Programında Barthel Değişimi, Cohen's $d$ ve MCID Analizi
+
+Bir rehabilitasyon merkezinde inme sonrası $n = 20$ danışana 12 haftalık ev adaptasyonu (tutunma barı, eşik rampası, uyarlanmış mutfak araçları) ve el becerisi ergoterapi programı uygulanmıştır. Program öncesi ortalama Barthel İndeksi skoru $\bar{x}_1 = 52.0$, program sonrası $\bar{x}_2 = 74.0$ olarak ölçülmüştür. Bireysel fark skorlarının standart sapması $\text{SD}_{\text{fark}} = 11.0$ puandır. Danışanların $16$'sında en az $\text{MCID} = 10$ puanlık artış gözlemlenmiştir.
+
+1. **Ortalama kazanım ve eşleştirilmiş etki büyüklüğü (Cohen's $d_z$):**
+$$\Delta \bar{x} = 74.0 - 52.0 = +22.0\text{ puan}$$
+$$d_z = \frac{\Delta \bar{x}}{\text{SD}_{\text{fark}}} = \frac{22.0}{11.0} = 2.00$$
+
+2. **Klinik yanıt oranı (MCID karşılama):**
+$$\text{Yanıt Oranı} = \frac{16}{20} = \%80.0$$
+
+**Eleştirel Yorum:** $d_z = 2.00$ değeri çok büyük bir etki büyüklüğüne işaret ederken danışanların $\%80$'i günlük bağımsızlığı anlamlı biçimde değiştiren 10 puan eşiğinin üzerine çıkmıştır. Ancak kalan $\%20$'lik grupta bilişsel engeller veya bakımveren desteği eksikliği araştırılarak kişiye özel destek planı revize edilmelidir.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Yüksek İstatistiksel Anlamlılığın ($p < 0.05$) Klinik Olarak Büyük İyileşme Demek Olduğunu Sanmak:** Çok büyük örneklemlerde 1–2 puanlık önemsiz bir Barthel artışı bile anlamlı $p$ değeri üretebilir; karar için mutlaka MCID ve etki büyüklüğüne bakılmalıdır.
+2. **ICF Çerçevesinde Yetersizliği Yalnızca Bireyin Vücut Fonksiyonuna İndirgemek:** Ergoterapide engellilik bireyin bozukluğuyla çevresel bariyerlerin etkileşiminden doğar; rampa ve ergonomi gibi çevresel düzenlemeler en az egzersiz kadar etkilidir.
+3. **Klinik Gözlem Yerine Öz-Bildirim Ölçeklerinin Gereksiz Olduğunu Düşünmek:** Aktivite anlamı ve öncelikleri kişiden kişiye değişir; COPM gibi danışan merkezli ölçekler motivasyonu ve müdahale uyumunu yükseltir.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Aynı 20 danışanda ortalama artış 11 puan ve farkların standart sapması 11 puan olsaydı Cohen's $d_z$ kaç olurdu?
+   *İpucu: Ortalama farkı fark standart sapmasına bölerek yorum sınıfını (büyük etki ≥ 0.8) kontrol edin.*
+2. Kalan 4 danışanın MCID eşiğine ulaşamamasını araştırmak için kontrol grubu olmadan bu çalışmanın hangi sınırlılığını belirtirdiniz?
+   *İpucu: Doğal iyileşme (spontaneous recovery) ve eşlik eden fizik tedavi etkilerinin ayrıştırılamaması sorununu tartışın.*
+3. WFOT akreditasyonuna sahip bir ergoterapi programından mezun olmanın uluslararası hareketlilik açısından avantajı nedir?
+   *İpucu: Eğitim müfredatı, klinik staj saati (en az 1000 saat) ve yeterlilik tanınırlığı boyutlarıyla açıklayın.*
+
+---
+
+## 7. Ergoterapi Kariyer Merdiveni
 
 | Seviye | Unvan Örnekleri | Temel Sorumluluk ve Etki Alanı |
 | :--- | :--- | :--- |

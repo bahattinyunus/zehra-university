@@ -7,6 +7,12 @@
 
 Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencinin **Peyzaj Mimarlığı** alanında belirli bir uzmanlaşma hattına odaklanarak gerçek dünya kısıtları altında uçtan uca proje tasarlamasını sağlar.
 
+### Tarihsel ve Kavramsal Çerçeve
+
+Peyzaj Mimarlığı, yalnızca estetik bitkilendirme ve açık alan düzenlemesi değil; kent ekolojisi, yağmur suyu yönetimi, mikroiklim düzenlemesi ve biyoçeşitlilik koridorlarını bütünleştiren mekânsal mühendislik disiplinidir. İklim kriziyle artan ani sağanaklar karşısında geleneksel geçirimsiz asfalt ve beton meydanlar kentsel sel ve ısı adası etkisini şiddetlendirmektedir. Bu nedenle çağdaş "sünger şehir" (LID/SuDS) yaklaşımı, yağmur suyunu hızla kanala atmak yerine düştüğü yerde sızdırmayı, filtrelemeyi ve depolamayı hedefler.
+
+Kademe 03 ileri uzmanlık ve proje tasarımı, peyzaj tasarım kararlarını Rasyonel Yöntem ($Q = C \cdot I \cdot A$) üzerinden hidrolojik pik debi hesabıyla doğrular. Yüzey akış katsayısını ($C$) düşüren geçirgen kaplamalar, biyotutma çukurları ve yağmur bahçeleri belediye yağmur suyu şebekesindeki taşkın yükünü doğrudan sayısal olarak azaltır.
+
 ---
 
 ## 1. İleri Uzmanlaşma Hatları (Specialization Tracks)
@@ -50,7 +56,40 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 
 ---
 
-## 4. Önerilen İleri Araç Yığını
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Sünger Şehir Tasarımında Yüzey Akışı Pik Debisi (Rasyonel Yöntem)
+
+Kentsel dönüşüm kapsamında yeniden tasarlanan $A = 2{,}0\,\text{ha}$ ($20{,}000\,\text{m}^2$) büyüklüğündeki bir kent meydanı için $I = 50\,\text{mm/saat}$ ($0{,}050\,\text{m/saat}$) tasarım yağışı altında mevcut asfalt durum ile geçirgen sünger şehir senaryosu karşılaştırılmaktadır.
+
+1. **Birim dönüşümlü Rasyonel Yöntem:**
+$$Q\,(\text{L/s}) = C \cdot \frac{0{,}050\,\text{m}}{3600\,\text{s}} \cdot 20{,}000\,\text{m}^2 \cdot 1000\,\text{L/m}^3$$
+2. **Mevcut geçirimsiz asfalt yüzey ($C_1 = 0{,}85$):**
+$$Q_1 = 0{,}85 \times 277{,}78 \approx 236{,}11\,\text{L/s}$$
+3. **Geçirgen taş ve yağmur bahçesi senaryosu ($C_2 = 0{,}35$):**
+$$Q_2 = 0{,}35 \times 277{,}78 \approx 97{,}22\,\text{L/s}$$
+4. **Tasarım yorumu:** Pik yüzey akışı $138{,}89\,\text{L/s}$ yani $\frac{236{,}11 - 97{,}22}{236{,}11} \times 100 \approx \%58{,}82$ oranında düşürülmüştür. Bu azalma mevcut yağmur suyu kolektörünün genişletme maliyetini ortadan kaldırırken yeraltı su tablasını besler.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Peyzaj Tasarımındaki Çim Alan Her Zaman Tamamen Geçirgendir:** Yoğun yaya trafiğiyle sıkışmış killi toprak üzerindeki çim, yağışın başında asfalt kadar yüksek yüzey akışı üretebilir.
+2. **Yağmur Bahçesi Sadece Süs Havuzudur:** Doğru katmanlı biyotutma sistemi suyu saatler içinde filtreleyip sızdırır; sürekli durgun su sivrisinek üreme alanıdır.
+3. **Ağaçlandırma Yalnızca Gölge Sağlar:** Buharlaşma-terleme (evapotranspirasyon) ve kök gözenekleri hem yerel hava sıcaklığını düşürür hem yağışın bir kısmını taçta tutar (intersepsiyon).
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Meydanın yalnızca yarısında (1 ha) geçirgen dönüşüm yapılırsa ortalama yüzey akış katsayısı $C_{\text{ort}}$ ve pik debi $Q$ kaç olur?
+   *İpucu: Ağırlıklı katsayıyı $0{,}5(0{,}85) + 0{,}5(0{,}35) = 0{,}60$ alarak $Q$'yu hesaplayın.*
+2. 1 saat süren 50 mm sağanakta iki senaryo arasındaki toplam sızdırılan/tutulan su hacmi farkı yaklaşık kaç $\text{m}^3$'tür?
+   *İpucu: Saniyelik debi farkı $138{,}89\,\text{L/s}$ değerini 3.600 saniye ile çarpıp 1.000'e bölün.*
+3. Kışın yoğun don ve tuzlama yapılan bir meydanda geçirgen asfalt seçerken bakım ve tıkanma riski nasıl yönetilmelidir?
+   *İpucu: Vakumlu süpürme, gözenek temizliği ve donma-çözülme döngüsüne dayanıklı alt temel agregası gereksinimini değerlendirin.*
+
+---
+
+## 7. Önerilen İleri Araç Yığını
 
 - **2B & Tipografi:** `Inkscape`, `GIMP/Krita`, `Figma`, `Scribus`
 - **3B & Modelleme:** `Blender`, `FreeCAD`, `Rhino/Grasshopper`, `Godot`

@@ -7,6 +7,12 @@
 
 Bu modül, **Rus Dili ve Edebiyatı** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Rus dili ve edebiyatı alanındaki araştırma projeleri; 19. yüzyıl realizminden Rus biçimciliğine (Şklovski, Jakobson), Bakhtin'in çokseslilik kuramına ve çağdaş çeviri/derlem çalışmalarına uzanan güçlü bir eleştirel gelenek üzerinde yükselir. Metin çözümlemelerinde özgün Rusça alıntıların doğru transliterasyonu ve birincil kaynak edisyonunun belirtilmesi akademik güvenilirliğin temel şartıdır.
+
+Bitirme tezinde yalnızca yazar biyografisi özetlemekten kaçınılmalı; belirli bir anlatı tekniği, motif örgüsü veya çeviri kararı daraltılmış araştırma sorusu çerçevesinde kanıtlanmalıdır.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,37 @@ Bu modül, **Rus Dili ve Edebiyatı** alanında lisans bitirme projesi veya uygu
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Karşılaştırmalı Çeviri İncelemesinde Anlatıcı Mesafesi ve Sıklık Analizi
+
+**Senaryo:** Bir Rus klasik romanından seçilen $1\,200$ sözcüklük pasajda iki farklı Türkçe çeviri (Çeviri A ve Çeviri B) serbest dolaylı anlatım ve hitap biçimleri (*ты/вы* ayrımı) açısından incelenmektedir. Özgün metinde karakterler arası statü kırılmasını işaretleyen 14 *ты*→*вы* geçişi bulunmaktadır. Çeviri A bu geçişlerin 12'sini (%85.7) dilbilgisel/sözcüksel ipuçlarıyla korurken, Çeviri B yalnızca 6'sını (%42.9) yansıtabilmiştir.
+
+**Adım 1 — Koruma Oranı ve Fark:**
+$$\Delta R = 85.7\% - 42.9\% = 42.8\ \text{yüzde puan}$$
+
+**Adım 2 — Eleştirel Yorum:** Sayısal döküm tek başına estetik üstünlük kanıtlamaz; Çeviri B'nin bazı geçişleri bilinçli olarak akıcılık lehine mi yoksa dikkatsizlik sonucu mu sadeleştirdiği nitel yakın okuma örnekleriyle belgelenmelidir.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **İkinci El Çeviri Üzerinden Dilbilimsel İddia:** Özgün Rusça metni kontrol etmeden yapılan üslup çıkarımları çevirmenin tercihlerini yazara mal eder.
+2. **Transliterasyon Karışıklığı:** Aynı tezde ISO 9, bilimsel ve Türkçe fonetik aktarım sistemlerini karıştırmak kaynakça taramasını bozar.
+3. **Tarihsel Bağlamdan Kopuk Okuma:** Dönemin toplumsal tabaka ve bürokrasi dilini bilmeden yapılan yorumlar ironi ve alt metni kaçırır.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Rus edebiyatında 'yabancılaştırma' (*ostranenie*) tekniğini somut bir pasajda hangi kanıtlarla gösterirsiniz?
+   *İpucu: Alışıldık algının kırıldığı sözcük ve bakış açısı seçimlerini inceleyiniz.*
+2. İki çeviri arasındaki farkları incelerken nicel sıklık tablosu ile nitel yakın okuma birbirini nasıl tamamlar?
+   *İpucu: Örüntü tespiti ile bağlamsal yorum farkını belirtiniz.*
+3. Birincil Rusça kaynağın hangi baskısının kullanıldığını dipnotta belirtmek neden zorunludur?
+   *İpucu: Sansürlenmiş veya düzeltilmiş farklı edisyon olasılığını düşününüz.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **T. Eagleton** — *Literary Theory: An Introduction*: Modern edebiyat kuramlarına temel giriş.
 - **F. de Saussure** — *Course in General Linguistics*: Modern dilbilimin kurucu eseri.

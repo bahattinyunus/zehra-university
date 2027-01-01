@@ -7,6 +7,12 @@
 
 Bu modül, **Hititoloji** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Hititoloji bitirme araştırması, Hattuşa (Boğazköy) ve diğer Anadolu merkezlerinden ele geçen çivi yazılı kil tabletlerin filolojik çözümlemesini tarihsel, arkeolojik ve dilsel yöntemlerle birleştiren disiplinlerarası bir süreçtir. CTH (Catalogue des Textes Hittites) sınıflandırması çerçevesinde bir metni incelerken; kopyanın yazıldığı dönem (Eski, Orta, Yeni Hitit) ile metnin bestelendiği özgün dönemi ayırmak paleografik ve dilsel ölçütlerin (işaret formları, arkaik ekler, yazım alışkanlıkları) titizlikle karşılaştırılmasını gerektirir.
+
+Modern araştırmada çeviriyazı (transliterasyon), transkripsiyon ve çeviri katmanlarının birbirinden kesin sınırlarla ayrılması bilimsel dürüstlüğün gereğidir. Ayrıca korpus temelli kelime veya ideogram analizlerinde ham geçiş sayıları tablet korunma oranlarından etkilendiğinden, dönemlere göre normalleştirilmiş frekans ve temel istatistiksel sınama yaklaşımları filolojik yorumu yanlılıktan korur.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,40 @@ Bu modül, **Hititoloji** alanında lisans bitirme projesi veya uygulamalı ara�
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Hitit Korpusunda Dönemler Arası Normalleştirilmiş Sözcük Frekansı ve Ki-Kare Testi
+
+Bir ritüel fiilinin Eski Hitit (EH), Orta Hitit (OH) ve Yeni Hitit (YH) tablet korpuslarındaki geçişleri incelenmiştir. Korpus büyüklükleri sırasıyla $12\,000$, $20\,000$ ve $80\,000$ sözcük (toplam $112\,000$); gözlenen sayılar ise $18$, $34$ ve $160$ (toplam $212$) olsun. Ham sayılara bakıldığında YH dönemindeki kullanım EH'ye göre $8{,}9$ kat fazla görünse de $10\,000$ sözcük başına normalleştirilmiş oranlar:
+
+$$f_{\text{EH}} = 15{,}0, \quad f_{\text{OH}} = 17{,}0, \quad f_{\text{YH}} = 20{,}0$$
+
+Tekdüze dağılım hipotezi altında beklenen sayılar $E_{\text{EH}} = 22{,}71$, $E_{\text{OH}} = 37{,}86$ ve $E_{\text{YH}} = 151{,}43$'tür. Ki-kare istatistiği:
+
+$$\chi^2 = \frac{(18 - 22{,}71)^2}{22{,}71} + \frac{(34 - 37{,}86)^2}{37{,}86} + \frac{(160 - 151{,}43)^2}{151{,}43} = 0{,}978 + 0{,}393 + 0{,}485 \approx 1{,}86$$
+
+$df = 2$ için kritik değer $\chi^2_{0{,}05} = 5{,}991$ olduğundan gözlenen artış istatistiksel olarak anlamlı değildir; ham artış büyük ölçüde YH tabletlerinin daha fazla korunmasından kaynaklanmaktadır.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Geç dönem (YH) kopyasını doğrudan o dönemin özgün bestesi saymak:** Hitit yazıcıları Eski ve Orta Hitit metinlerini yüzyıllar boyunca kopyalayıp güncellemiştir; kopya tarihi (paleografi) ile beste tarihi (dilbilgisi) ayrı kanıtlanmalıdır.
+2. **Sümerogram ve Akkadogramları yazıldıkları dilde okundukları gibi yorumlamak:** Örneğin *LUGAL* veya *ANA* grafemleri Hititçe metinde çoğunlukla Hititçe okunuşun (*haššuš* vb.) yazılı kısaltmasıdır; fonetik tamamlamalar dikkate alınmalıdır.
+3. **Kırık veya eksik tablet satırlarındaki tamamlamaları kesin veri olarak analiz etmek:** Köşeli parantez $[...]$ içindeki rekonstrüksiyonlar editör tahminidir; frekans ve sözdizimi istatistiklerinde şüpheli tamamlamalar ayrıca işaretlenmelidir.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Bir tabletin tek bir el yazısı kopyasında geçen yüksek sözcük sıklığı dönemsel genellemeyi nasıl çarpıtabilir?
+   *İpucu: Aynı ritüel kalıbının tekrarlı listeleri veya tek bir yazıcının üslubu toplam oranı şişirebilir; metin/CTH bazlı dağılımı ayrıca kontrol edin.*
+2. Hititoloji yayınlarında *transliterasyon* ile *transkripsiyon* arasındaki metodolojik ayrım nedir?
+   *İpucu: Transliterasyon kil tabletteki her hece işaretini tirelerle birebir yansıtır; transkripsiyon ise kelimelerin olası fonetik okunuşunu yorumlayarak birleştirir.*
+3. Dönemler arası karşılaştırmada neden korpus büyüklüğüne bölme (normalizasyon) zorunludur?
+   *İpucu: Yeni Hitit imparatorluk arşivlerinden çok daha fazla tablet günümüze ulaştığı için ham sayılar kültürel artışı değil arkeolojik korunma yanlılığını yansıtır.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **T. Eagleton** — *Literary Theory: An Introduction*: Modern edebiyat kuramlarına temel giriş.
 - **F. de Saussure** — *Course in General Linguistics*: Modern dilbilimin kurucu eseri.

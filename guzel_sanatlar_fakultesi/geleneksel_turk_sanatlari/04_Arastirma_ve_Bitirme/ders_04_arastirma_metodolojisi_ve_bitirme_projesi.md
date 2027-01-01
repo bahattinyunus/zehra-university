@@ -7,6 +7,12 @@
 
 Bu modül, **Geleneksel Türk Sanatları** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Geleneksel Türk sanatları araştırmaları; hat, tezhip, ebru, minyatür, çini ve dokuma mirasındaki usta-çırak aktarımını sanat tarihi belgeleri, malzeme analizi (pigment, kâğıt, zamk) ve belgeleme standartlarıyla birleştirir. Koruma ve yeniden üretim projelerinde estetik duyarlılık kadar arşiv kanıtı ve özgünlük etiği de belirleyicidir.
+
+Bitirme çalışması ister uygulamalı bir eser üretimi ister arşiv kataloğu olsun; motif envanteri, ölçekli çizim, renk kodu kaydı ve kullanılan malzemenin yaşlanma davranışı sistematik olarak belgelenmelidir.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,38 @@ Bu modül, **Geleneksel Türk Sanatları** alanında lisans bitirme projesi veya
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Tezhip Kompozisyonunda Oran, Modüler Rapor ve Motif Yoğunluğu Analizi
+
+**Senaryo:** 16. yüzyıl üslubundan esinlenerek hazırlanan bir zahriye sayfası tasarımında dış bordür genişliği $B = 2.4\ \text{cm}$, iç alan boyutu $16\ \text{cm} \times 24\ \text{cm}$ olarak belirlenmiştir. Dış bordürün dört kenarında kesintisiz simetrik rapor (tekrarlayan kartuş) uygulanacaktır.
+
+**Adım 1 — Alan ve Rapor Hesabı:**
+$$\text{İç alan} = 16 \times 24 = 384\ \text{cm}^2, \qquad \text{Dış kenarlı toplam alan} = (16 + 4.8)(24 + 4.8) = 20.8 \times 28.8 = 599.04\ \text{cm}^2$$
+$$\text{Bordür alanı oranı} = \frac{599.04 - 384}{599.04} \approx \%35.9$$
+
+**Adım 2 — Köşe Uyumu Yorumu:** Kısa kenarda $4$, uzun kenarda $6$ tam kartuş ($16/4 = 4\ \text{cm}$ modül) kullanıldığında köşe dönüşlerinde yarım motif kırılması oluşmaz; böylece oran dengesi ve tarihsel simetri kuralı korunur.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Kopyalamayı Özgün Araştırma Sanma:** Tarihsel bir örneği malzeme, dönem ve üslup çözümlemesi olmadan birebir aktarmak bitirme tezi standardını karşılamaz.
+2. **Modern Sentetik Malzemenin Eşdeğerliği:** Doğal mineral pigment ve aharlanmış kâğıdın ışık-nem dayanımı modern akrilik veya asitli kâğıttan köklü biçimde farklıdır.
+3. **Belgeleme Eksikliği:** Aşama fotoğrafları ve pigment reçeteleri tutulmayan uygulamalı çalışmalar yeniden üretilemez.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Yukarıdaki tezhip sayfasında modül boyutu $4\ \text{cm}$ yerine $3\ \text{cm}$ seçilirse $16\ \text{cm}$ kenarda hangi tasarım sorunu doğar?
+   *İpucu: Tam bölünemeyen kenarlarda köşe birleşimi simetrisini hesaplayınız.*
+2. Arşivdeki bir yazma eserin pigment analizinde tahribatsız yöntemler (ör. XRF/Raman) neden tercih edilir?
+   *İpucu: Eser bütünlüğü ve geri döndürülemez hasar riskini düşününüz.*
+3. Uygulamalı bitirme dosyasında renk yönetiminde monitör yerine fiziksel renk kartelası referansı neden gereklidir?
+   *İpucu: Baskı/ekran sapması ve ışık kaynağı metamerizmini açıklayınız.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **D. Norman** — *The Design of Everyday Things*: İnsan merkezli tasarım ve ergonomi.
 - **J. Albers** — *Interaction of Color*: Renk algısı ve etkileşimi klasiği.

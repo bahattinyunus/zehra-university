@@ -7,6 +7,12 @@
 
 Bu modül, **Otomotiv Mühendisliği** akademik birikimini küresel ölçekte geçerli standartlara, akreditasyonlara, mesleki sertifikasyonlara ve doğrulanabilir bir kariyer portfolyosuna dönüştürmek için hazırlanmıştır.
 
+### Tarihsel ve Kurumsal Çerçeve
+
+Otomotiv mühendisliğinde ürün pazara sunulmadan önce UNECE tip onay yönetmelikleri, emisyon çevrimleri (WLTP/RDE), çarpışma güvenliği (Euro NCAP) ve gömülü elektronik güvenlik standartlarından geçmek zorundadır. Özellikle elektrikli ve sürüş destekli araçlarla birlikte ISO 26262 fonksiyonel güvenlik standardı ve ISO/SAE 21434 siber güvenlik çerçevesi, mekanik tasarım kadar yazılım ve donanım mimarisinin merkezine yerleşmiştir.
+
+Sertifikasyon başarısı, ürünün sonundaki araç testine bırakılamaz; V-modeli boyunca gereksinimlerden doğrulama testlerine kadar çift yönlü izlenebilirlik kurulmalıdır. ASIL (Automotive Safety Integrity Level) sınıflandırması, her tehlikeli olayın maruziyet, şiddet ve kontrol edilebilirlik parametreleriyle riskini nicelleştirerek mimari yedeklilik ve arıza kapsama hedeflerini belirler.
+
 ---
 
 ## 1. Küresel Standartlar ve Sertifikasyon Matrisi
@@ -40,7 +46,38 @@ Bu modül, **Otomotiv Mühendisliği** akademik birikimini küresel ölçekte ge
 
 ---
 
-## 4. Otomotiv Mühendisliği Kariyer Merdiveni
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: ISO 26262 Kapsamında Fren Kontrol ECU İçin ASIL D ve SPFM Hesabı
+
+Yüksek hızlı otoyolda istemsiz frenleme kaybı tehlikesine yönelik Tehlike Analizi ve Risk Değerlendirmesinde (HARA); şiddet $S3$ (yaşamı tehdit eden yaralanma), maruziyet $E4$ (yüksek olasılık) ve kontrol edilebilirlik $C3$ (kontrolü zor) belirlenmiştir. Bu bileşim en katı düzey olan **ASIL D** gereksinimini doğurur.
+
+ASIL D için donanım rastgele arıza hedefleri: $\text{PMHF} < 10^{-8}\text{ saat}^{-1}$ ($< 10\text{ FIT}$), Tek Nokta Arıza Metriği $\text{SPFM} \ge \%99$ ve Gizli Arıza Metriği $\text{LFM} \ge \%90$'dır. Bir fren ECU tasarımında güvenlikle ilgili toplam bileşen arıza oranı $\lambda_{\text{SR}} = 250\text{ FIT}$ ($1\text{ FIT} = 10^{-9}\text{ saat}^{-1}$) ve tanı mekanizmasıyla yakalanamayan artık arıza $\lambda_{\text{RF}} = 2{,}0\text{ FIT}$ olsun. Güvenli arıza bulunmadığı varsayılırsa:
+
+$$\text{SPFM} = 1 - \frac{\lambda_{\text{RF}}}{\lambda_{\text{SR}}} = 1 - \frac{2{,}0}{250} = 0{,}992 = 99{,}2\%$$
+
+$\text{SPFM}$ hedefi aşsa da tek başına $2{,}0\text{ FIT}$ artık arıza, toplam $10\text{ FIT}$'lik ASIL D PMHF bütçesinin $\%20$'sini tükettiğinden çoklu nokta arızalar da sıkı biçimde denetlenmelidir.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **ASIL D seviyesini yalnızca yazılım test sayısını artırarak sağlayabileceğini sanmak:** ASIL D hem sistematik geliştirme süreçlerini hem de kilitli çift çekirdek (lockstep) gibi donanım yedekliliği ve kantitatif FIT hedeflerini birlikte zorunlu kılar.
+2. **Laboratuvar içi tip onay testini gerçek yol koşullarının birebir eşdeğeri kabul etmek:** Bu yüzden WLTP laboratuvar çevrimi yanında gerçek sürüş emisyonları (RDE) testiyle çevre sıcaklığı, eğim ve trafik değişkenliği ayrıca doğrulanır.
+3. **Fonksiyonel güvenliği araç siber güvenliğiyle aynı kapsamda görmek:** ISO 26262 kaza ve rastgele arızalara, ISO/SAE 21434 ise kasıtlı saldırı ve yetkisiz erişime odaklanır; ikisi birbirini tamamlar.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Eğer aynı ECU'da tanı kapsaması düşüp $\lambda_{\text{RF}} = 4{,}0\text{ FIT}$ olursa ASIL D SPFM şartı sağlanır mı?
+   *İpucu: $1 - 4/250 = 0{,}984 = 98{,}4\% < 99\%$ olduğundan şart sağlanmaz; ek watchdog, CRC veya kanal yedekliliği gerekir.*
+2. Sertifikasyon sürecinde V-modelinin sol ve sağ kolları arasındaki çift yönlü izlenebilirlik neden kritik kabul edilir?
+   *İpucu: Her güvenlik gereksiniminin en az bir tasarım öğesine ve test vakasına bağlandığını kanıtlayarak kapsanmamış tehlike kalmamasını sağlar.*
+3. Bataryalı elektrikli araçlarda UNECE R100 yönetmeliği hangi temel güvenlik başlıklarını denetler?
+   *İpucu: Yüksek gerilim yalıtım direnci, çarpışma sonrası elektriksel güvenlik, termal kaçak koruması ve batarya paketinin mekanik/elektriksel testleri kapsanır.*
+
+---
+
+## 7. Otomotiv Mühendisliği Kariyer Merdiveni
 
 | Seviye | Unvan Örnekleri | Temel Sorumluluk ve Etki Alanı |
 | :--- | :--- | :--- |

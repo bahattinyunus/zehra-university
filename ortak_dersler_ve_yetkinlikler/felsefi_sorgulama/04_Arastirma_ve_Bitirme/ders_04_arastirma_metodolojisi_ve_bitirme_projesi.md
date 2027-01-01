@@ -7,6 +7,12 @@
 
 Bu modül, **Felsefi Sorgulama** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Felsefi sorgulama ve bitirme araştırmaları, Sokratik soru sorma ve Aristotelesçi mantık geleneğinden modern analitik argüman haritalamasına, bilim felsefesine ve yanlışlanabilirlik ölçütüne uzanır. İyi bir felsefi araştırma metni yalnızca büyük düşünürlerin görüşlerini sıralamakla kalmaz; öncüllerin geçerliliğini sınar, karşı-argümanları en güçlü biçimiyle (*steelmanning*) kurar ve sonuçların sınırlarını açıkça bildirir.
+
+Bu kademede kavram analizi, geçerlilik-sağlamlık ayrımı ve düşünce deneylerinin metodolojik disiplini uygulamalı bir argüman dosyasıyla birleştirilir.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,39 @@ Bu modül, **Felsefi Sorgulama** alanında lisans bitirme projesi veya uygulamal
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Karmaşık Bir Tez Argümanının Mantıksal Geçerlilik ve Sağlamlık Analizi
+
+**Senaryo:** "Tam otonom sistemlerin kararları şeffaf biçimde açıklanamadığında toplumsal güven azalır" iddiasını inceleyen bir araştırma argümanı üç öncül üzerinden kuruluyor:
+1. $P_1$: Ahlaki sorumluluk, karar gerekçesinin denetlenebilir olmasını gerektirir.
+2. $P_2$: Kara kutu derin ağların karar gerekçesi tam olarak denetlenebilir değildir.
+3. $C$: Dolayısıyla kara kutu sistemler tek başına tam ahlaki sorumluluk yüklenemez.
+
+**Adım 1 — Biçimsel Yapı Testi:** $P_1$ ve $P_2$ doğru kabul edildiğinde sonuç ($C$) zorunlu olarak çıktığı için argüman biçimsel olarak **geçerlidir**.
+
+**Adım 2 — Sağlamlık ve Karşı-Argüman Testi:** Ancak $P_2$'ye karşı XAI (açıklanabilir YZ) veya insan gözetimli istatistiksel doğrulama itirazı getirilebilir. Dolayısıyla araştırma, $P_2$'yi "mutlak" değil "dereceli" olarak yeniden tanımlayıp hangi risk eşiğinde açıklamadan vazgeçilemeyeceğini tartışmalıdır.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Geçerli Argüman = Doğru Sonuç:** Mantıksal biçimi kusursuz bir argüman yanlış öncüllerle tamamen yanlış bir sonuca ulaşabilir.
+2. **Korkuluk Safsatası (Strawman):** Karşı görüşü zayıflatılmış karikatürüyle çürütmek akademik ikna gücünü yok eder.
+3. **Kavram Kayması:** Aynı terimin (ör. 'özgürlük' veya 'adalet') öncülde ve sonuçta farklı anlamlarda kullanılması çıkarımı bozar.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Biçimsel olarak geçerli ancak sağlam olmayan bir argümana günlük veya bilimsel hayattan bir örnek veriniz.
+   *İpucu: Yanlış bir öncülden doğru mantık kuralıyla çıkan çıkarımı kurgulayınız.*
+2. Karşı-argümanı 'steelmanning' yöntemiyle güçlendirmenin yazarın kendi tezine katkısı nedir?
+   *İpucu: En güçlü itiraza dayanıklı savunma geliştirme ilkesini açıklayınız.*
+3. Yanlışlanabilirlik ilkesi felsefi argümanlarla ampirik bilim iddialarını hangi sınırda ayırır?
+   *İpucu: Gözlemsel çürütülebilirlik ölçütünü düşününüz.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **Marcus Aurelius** — *Kendime Düşünceler (Meditations)*: Öz-disiplin ve stoik denge klasiği.
 - **C. Newport** — *Deep Work*: Dikkat ekonomisinde derin odaklanma.

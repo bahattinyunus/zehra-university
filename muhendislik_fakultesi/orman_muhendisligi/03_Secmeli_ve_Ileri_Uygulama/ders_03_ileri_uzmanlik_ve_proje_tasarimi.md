@@ -7,6 +7,12 @@
 
 Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencinin **Orman Mühendisliği** alanında belirli bir uzmanlaşma hattına odaklanarak gerçek dünya kısıtları altında uçtan uca proje tasarlamasını sağlar.
 
+### Tarihsel ve Kavramsal Çerçeve
+
+Orman mühendisliğinde ileri uygulama; klasik odun üretimi odaklı amenajman planlarından karbon yutağı yönetimi, yangın riski modellemesi, havza hidrolojisi ve uydu/LiDAR destekli biyokütle envanterine doğru genişlemektedir. Ekosistem hizmetleri ile ekonomik sürdürülebilirlik arasındaki denge, çok yıllı büyüme projeksiyonları ve yasal koruma ölçütleriyle kurulur.
+
+Bu kademede proje tasarımları yalnızca saha ölçüm çizelgelerini değil; FSC/PEFC sürdürülebilirlik sertifikasyonu kriterlerini ve iklim şoklarına dayanıklılık senaryolarını da kapsamalıdır.
+
 ---
 
 ## 1. İleri Uzmanlaşma Hatları (Specialization Tracks)
@@ -50,7 +56,41 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 
 ---
 
-## 4. Önerilen İleri Araç Yığını
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Orman Meşceresinde Gövde Hacmi ve Yıllık Karbon Tutulum Tahmini
+
+**Problem:** $50\ \text{ha}$'lık bir kızılçam meşceresinde yıllık artım $i = 6.0\ \text{m}^3\cdot\text{ha}^{-1}\cdot\text{yıl}^{-1}$ olarak ölçülmüştür. Kuru odun yoğunluğu $\rho = 0.50\ \text{t/m}^3$, biyokütle genişletme faktörü $\text{BEF} = 1.30$, karbon oranı $f_C = 0.48$ kabul edilirse sahanın yıllık tuttuğu yaklaşık $\text{CO}_2$ eşdeğeri nedir?
+
+**Adım 1 — Yıllık Biyokütle ve Karbon:**
+$$V = 50 \times 6.0 = 300\ \text{m}^3/\text{yıl}$$
+$$M_C = V \cdot \rho \cdot \text{BEF} \cdot f_C = 300 \times 0.50 \times 1.30 \times 0.48 = 93.6\ \text{t C/yıl}$$
+
+**Adım 2 — $\text{CO}_2$ Eşdeğeri:** (molekül oranı $44/12 \approx 3.667$)
+$$M_{\text{CO}_2} = 93.6 \times \frac{44}{12} \approx 343.2\ \text{t CO}_2/\text{yıl}$$
+
+**Yorum:** Bu değer odun hasadı, orman yangını ve toprak karbonu kaybı hariç brüt artım tahminidir; karbon kredisi raporlamasında sızıntı ve kalıcılık kesintileri ayrıca uygulanır.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Kuru Biyokütleyi Doğrudan $\text{CO}_2$ Sanma:** Karbon kütlesi ile $\text{CO}_2$ eşdeğeri arasında $44/12 \approx 3.67$ oranı vardır.
+2. **Tek Yaşlı Monokültürü En Güvenli Görme:** Çeşitliliği düşük meşcereler böcek salgınları ve tepe yangınlarına karşı çok daha kırılgandır.
+3. **Artım ile Eta'yı Eşitlememek:** Sürdürülebilir ormancılıkta yıllık kesim miktarı (eta) uzun dönemli artımı aşmamalıdır.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Aynı sahada yıllık $400\ \text{m}^3$ kesim yapılması on yıl içinde meşcere servetini nasıl etkiler?
+   *İpucu: Yıllık artım ($300\ \text{m}^3$) ile net farkı hesaplayınız.*
+2. Yangın riski haritalamasında eğim, bakı ve rüzgâr yanında hangi biyolojik değişken eklenmelidir?
+   *İpucu: Yanıcı madde yükü ve nem içeriğini düşününüz.*
+3. FSC sertifikasyonunun çevresel koruma dışındaki sosyal boyutu neyi kapsar?
+   *İpucu: Yerel topluluk hakları ve iş güvenliği ilkelerini açıklayınız.*
+
+---
+
+## 7. Önerilen İleri Araç Yığını
 
 - **Hassas Tarım & CBS:** `QGIS`, `ESA SNAP`, `Google Earth Engine`, `Arduino/LoRa`
 - **İstatistik & Veri:** `R (agricolae)`, `Jamovi`, `Python (pandas)`

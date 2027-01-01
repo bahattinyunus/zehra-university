@@ -6,6 +6,12 @@
 
 > *“Kriz anında doğrulanmamış bilgi gürültüdür; zamanında ulaşmayan yardım ise lojistik başarısızlıktır.”* — **İnsani Lojistik İlkesi**
 
+### Tarihsel ve Kavramsal Çerçeve
+
+Acil yardım ve afet yönetiminde CBS/uzaktan algılama, stokastik lojistik ve kriz haberleşmesi, belirsizlik altında hayat kurtarıcı karar alma mimarisinin üç taşıyıcı sütununu oluşturur. Deprem, sel veya endüstriyel kaza sonrasında ilk 72 saatte talep düğümlerindeki ihtiyaç verisi eksiktir, yol şebekesi kısmen çökmüştür ve arz miktarı talebin gerisindedir. Bu nedenle klasik ticari tedarik zincirlerinin maliyet minimizasyonu tek başına yetersiz kalır.
+
+Bu dersin kuramsal çerçevesi, verimlilik ile hakkaniyet (eşitlik) arasındaki ödünleşimi sayısal olarak kurmayı hedefler. Uydu görüntülerinden üretilen hasar haritaları talep ağırlıklarını belirlerken, eşitlikçi yardım dağıtım modelleri en dezavantajlı bölgenin hizmet seviyesini yukarı çekmeye odaklanır; dayanıklı kriz haberleşmesi ise bu geri besleme döngüsünün kesintiye uğramadan çalışmasını güvence altına alır.
+
 ---
 
 ## 1. Haftalık Çekirdek Müfredat Planı (14 Hafta)
@@ -84,7 +90,40 @@ for b in bolgeler:
 
 ---
 
-## 4. Kanonik Ders Kitapları
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: İki Bölgeli Eşitlikçi Yardım Dağıtımı ve Karşılama Oranı Analizi
+
+Deprem sonrası ilk sevkiyatta elde $S = 120$ palet temel tıbbi ve su yardımı bulunuyor. Uzaktan algılama hasar analizi iki ayrı yerleşimde talepleri $D_1 = 80$ palet ve $D_2 = 120$ palet (toplam talep $200$ palet) olarak tahmin ediyor. Amaç, bölgelerin karşılama oranlarını $r_i = x_i / D_i$ tanımlayarak minimum karşılama oranını maksimize eden (max-min) eşitlikçi tahsisi bulmaktır.
+
+1. Toplam arz/talep oranı: $r^* = S / (D_1 + D_2) = 120 / 200 = 0{,}60$ ($\%60$).
+2. Eşitlikçi (oransal) dağıtım miktarları: $x_1 = 0{,}60 \times 80 = 48$ palet, $x_2 = 0{,}60 \times 120 = 72$ palet ($48 + 72 = 120$).
+3. Naive eşit adet dağıtımıyla ($x_1 = 60, x_2 = 60$) karşılaştırma:
+
+$$r_1^{\text{eşit}} = \frac{60}{80} = 0{,}75,\quad r_2^{\text{eşit}} = \frac{60}{120} = 0{,}50,\quad |r_1 - r_2| = 0{,}25$$
+
+Eşit adet dağıtımında toplam karşılanan talep aynı ($120$ palet) kalsa da büyük nüfuslu bölge $\%50$ düzeyine geriler ve bölgesel adaletsizlik farkı $25$ yüzde puanına çıkar. Oransal dağıtım en düşük hizmet seviyesini $\%50$'den $\%60$'a yükseltir. Gerçek operasyonda buna ek olarak yol riski ve hastane yoğunluğu katsayıları da ağırlık olarak eklenmelidir.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Eşit Adet = Adalet Yanılgısı:** Her bölgeye aynı sayıda tır veya palet göndermek, farklı nüfus ve hasar büyüklüklerinde ağır yoksunluk farkları yaratır.
+2. **İlk Saatlerde Kesin Talep Verisi:** Uzaktan algılama ve ilk ihbarların hatasız talep ürettiği varsayımı stokastik yeniden planlama gereğini gözden kaçırır.
+3. **Haberleşme Yalnızca Destek Unsurudur:** Kriz haberleşmesinin çökmesi, araç ve stok mevcut olsa bile yanlış düğüme yönlendirme nedeniyle etkin kapasiteyi sıfırlayabilir.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Bölge 1'de yol kapalı olduğu için palet başına teslim süresi 3 kat uzunsa max-min modeline nasıl bir ceza veya öncelik eklersiniz?
+   *İpucu: Zaman ağırlıklı yoksunluk maliyeti fonksiyonu veya bölgeye özel hava/alternatif koridor kapasite kısıtı ekleyin.*
+2. Arz $120$ yerine $160$ palete çıktığında karşılama oranı $r^*$ ve karşılanamayan toplam açık ne olur?
+   *İpucu: $r^* = 160/200 = \%80$; açık $40$ palet olur ($16$ ve $24$ palet).*
+3. CBS tabanlı hasar tespitinde bulut örtüsü optik görüntüleri engellediğinde hangi sensör türüne geçilir?
+   *İpucu: Buluttan etkilenmeyen Sentetik Açıklıklı Radar (SAR) interferometrisi tercih edilir.*
+
+---
+
+## 7. Kanonik Ders Kitapları
 
 - **M. Tomasini & L. N. Van Wassenhove**, *Humanitarian Logistics* (Palgrave Macmillan).
 - **Brian Tomaszewski**, *Geographic Information Systems (GIS) for Disaster Management* (CRC Press).

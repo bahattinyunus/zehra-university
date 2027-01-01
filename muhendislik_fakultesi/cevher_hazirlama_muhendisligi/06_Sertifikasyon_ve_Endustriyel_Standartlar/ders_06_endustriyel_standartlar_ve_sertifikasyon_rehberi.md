@@ -7,6 +7,12 @@
 
 Bu modül, **Cevher Hazırlama Mühendisliği** akademik birikimini küresel ölçekte geçerli standartlara, akreditasyonlara, mesleki sertifikasyonlara ve doğrulanabilir bir kariyer portfolyosuna dönüştürmek için hazırlanmıştır.
 
+### Tarihsel ve Kurumsal Çerçeve
+
+Cevher hazırlama endüstrisi; küresel hammadde arz güvenliği, su geri kazanımı, enerji yoğun kırma-öğütme devreleri ve atık barajı emniyeti nedeniyle son derece sıkı uluslararası raporlama ve çevre standartlarına tabidir. JORC ve NI 43-101 kaynak raporlama kodları, ISO 14001 çevre yönetimi ve GISTM (Küresel Atık Yönetimi Standardı) günümüz tesislerinde finansman ve ruhsatlandırmanın ön koşuludur.
+
+Bu kademede metalurjik verim, kütle dengesi uzlaştırması ve güvenli atık bertarafı yalnızca laboratuvar başarısı olarak değil, denetlenebilir kurumsal uyum çerçevesinde ele alınır.
+
 ---
 
 ## 1. Küresel Standartlar ve Sertifikasyon Matrisi
@@ -40,7 +46,40 @@ Bu modül, **Cevher Hazırlama Mühendisliği** akademik birikimini küresel öl
 
 ---
 
-## 4. Cevher Hazırlama Mühendisliği Kariyer Merdiveni
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Flotasyon Tesisinde Kütle Dengesi ve Metal Kazanım (Recovery) Denetimi
+
+**Problem:** Bir bakır flotasyon devresinde besleme akışı $F = 100\ \text{t/sa}$ (tenör $f = \%1.0\ \text{Cu}$), konsantre akışı $C = 3.2\ \text{t/sa}$ (tenör $c = \%26.5\ \text{Cu}$) ve artık akışı $T = 96.8\ \text{t/sa}$ (tenör $t = \%0.16\ \text{Cu}$) olarak raporlanmıştır. Metal dengesinin kapanıp kapanmadığını ve konsantre kazanım verimini ($R$) hesaplayınız.
+
+**Adım 1 — Metal Kütle Dengesi:**
+$$\text{Giriş Cu} = 100 \times 0.010 = 1.000\ \text{t/sa}$$
+$$\text{Çıkış Cu} = (3.2 \times 0.265) + (96.8 \times 0.0016) = 0.848 + 0.155 = 1.003\ \text{t/sa}$$
+
+**Adım 2 — Kazanım Verimi ve Sapma:**
+$$R = \frac{C\,c}{F\,f} \times 100 = \frac{0.848}{1.000} \times 100 = \%84.8$$
+Kütle dengesi sapması yalnızca $+\%0.3$'tür ve numuneleme belirsizliği sınırları içindedir.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Tenör ve Verimi Aynı Şey Sanma:** Yüksek konsantre tenörü çoğu zaman artıkta daha fazla metal kaybıyla (düşük verim) ödünleşir.
+2. **Örnekleme Hatalarını İhmal Etme:** Süreç içi kontrol kadar Gy örnekleme kuramına uymayan numune alımı yanlış raporlama yaratır.
+3. **Enerji Maliyetini Göz Ardı Etme:** Aşırı ince öğütme kazanımı küçük miktarda artırırken kWh/ton enerji tüketimini hızla fırlatır.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Yukarıdaki tesiste artık tenörü $t = \%0.25$'e çıkarsa (diğer değerler yaklaşık) hangi operasyonel sorun aranır?
+   *İpucu: Özgürleşme boyutu, reaktif dozu ve köpük stabilitesini düşününüz.*
+2. JORC/NI 43-101 raporlarında 'Yetkili Kişi' (*Competent Person*) imzası yatırımcıya ne sağlar?
+   *İpucu: Bağımsız teknik sorumluluk ve şeffaflık standardını açıklayınız.*
+3. Atık barajı güvenliğinde GISTM standardının öne çıkardığı temel ilke nedir?
+   *İpucu: Risk-tabanlı yaşam döngüsü gözetimi ve su kontrolünü belirtiniz.*
+
+---
+
+## 7. Cevher Hazırlama Mühendisliği Kariyer Merdiveni
 
 | Seviye | Unvan Örnekleri | Temel Sorumluluk ve Etki Alanı |
 | :--- | :--- | :--- |

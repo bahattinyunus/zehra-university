@@ -7,6 +7,12 @@
 
 Bu modül, **Sosyal Hizmet** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Sosyal hizmette araştırma metodolojisi ve bitirme projesi, kırılgan grupların yaşam koşullarını iyileştirmeye dönük müdahalelerin yalnız niyet beyanıyla değil, etik güvenceli ve kanıta dayalı etki değerlendirmesiyle sınanmasını hedefler. Kısıtlı sosyal destek bütçelerinin adil ve etkili dağıtılması için mülakatlardan elde edilen nitel deneyimler ile standart ihtiyaç endeksleri ve karşılaştırmalı etki ölçümleri birleştirilmelidir.
+
+Bitirme çalışmasında araştırmacı, güç dengesizliklerini gözeten bilgilendirilmiş onam ve gizlilik ilkelerine sıkı sıkıya bağlı kalır. Müdahale alan bir grupla benzer başlangıç koşullarındaki karşılaştırma grubunu zamansal olarak izlemek (örneğin fark-içinde-fark yaklaşımı), genel ekonomik dalgalanmaları programın gerçek etkisinden ayrıştırarak savunulabilir sosyal politika önerileri sunar.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,42 @@ Bu modül, **Sosyal Hizmet** alanında lisans bitirme projesi veya uygulamalı a
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Sosyal Destek Programında Fark-İçinde-Fark (DiD) Etki Değerlendirmesi
+
+Bir belediye sosyal hizmet biriminde yürütülen bitirme araştırmasında $12$ aylık psikososyal destek ve istihdam danışmanlığı programının hane yaşam kalitesi puanı ($0\text{–}100$) üzerindeki net etkisi değerlendiriliyor. Müdahale grubunda ortalama puan $T_0 = 48$ düzeyinden $T_1 = 66$'ya yükselirken, benzer sosyoekonomik yapıdaki kontrol grubunda $C_0 = 50$'den $C_1 = 56$'ya çıkmıştır.
+
+1. Grup içi zamansal değişimler:
+
+$$\Delta T = 66 - 48 = +18\ \text{puan},\quad \Delta C = 56 - 50 = +6\ \text{puan}$$
+
+2. Fark-içinde-fark (Difference-in-Differences, DiD) net program etkisi:
+
+$$\hat{\delta}_{\mathrm{DiD}} = \Delta T - \Delta C = 18 - 6 = +12\ \text{puan}$$
+
+Eğer yalnız müdahale grubunun öncesi ve sonrası kıyaslansaydı ($+18$ puan), genel ekonomik iyileşme veya mevsimsel etkiyi temsil eden $+6$ puanlık arka plan artışı yanlışlıkla programa yazılacaktı. DiD tahmini, paralel eğilim varsayımı sağlandığında programın gerçek katkısını $+12$ puan olarak ayrıştırır.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Yardım Alanların Memnuniyeti = Program Etkisi:** Minnettarlık ve sosyal beğenilirlik yanlılığı nedeniyle katılımcılar etkisiz programlara bile yüksek memnuniyet puanı verebilir.
+2. **Öncesi-Sonrası Fark Kesin Nedenselliktir:** Kontrol grubu olmadan dış şoklar, enflasyon değişimleri veya doğal toparlanma müdahale etkisiyle karışır.
+3. **Nitel Veri Bilimsel Değildir:** Derinlemesine görüşmeler sayısal göstergelerin göremediği damgalanma, erişim engeli ve kültürel bağlamı açığa çıkarır.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. DiD yönteminin geçerli olabilmesi için müdahale öncesinde hangi temel varsayımın kontrol edilmesi gerekir?
+   *İpucu: Müdahale olmasaydı iki grubun aynı eğilimde ilerleyeceğini ifade eden paralel eğilim (parallel trends) varsayımı kontrol edilir.*
+2. Kırılgan gruplarla yapılan anketlerde neden 'zarar vermeme' (non-maleficence) ve yönlendirme protokolü hazırlanır?
+   *İpucu: Hassas soruların travma tetiklemesi ihtimaline karşı katılımcıya anında profesyonel destek bağlantısı sunabilmek için hazırlanır.*
+3. Kontrol grubunda zamanla puan $50$'den $44$'e düşseydi ($-6$), müdahale grubunun $+18$ değişimi için net DiD etkisi kaç olurdu?
+   *İpucu: $\hat{\delta}_{\mathrm{DiD}} = 18 - (-6) = +24$ puan olurdu; program olası kötüleşmeyi de engellemiş görünür.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **J. W. Creswell & J. D. Creswell** — *Research Design*: Nitel, nicel ve karma araştırma metodolojisi.
 - **İbn-i Haldun** — *Mukaddime*: Tarih, toplum ve medeniyet analizinin klasiği.

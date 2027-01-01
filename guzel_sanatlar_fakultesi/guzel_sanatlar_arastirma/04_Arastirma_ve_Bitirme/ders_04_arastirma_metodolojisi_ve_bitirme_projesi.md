@@ -7,6 +7,12 @@
 
 Bu modül, **Güzel Sanatlar Araştırma** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Güzel sanatlar araştırması (sanatsal araştırma / practice-based research), eser üretimiyle kuramsal bilgi üretimini birbirinden ayırmayan refleksif bir metodoloji sunar. Atölye sürecindeki malzeme denemeleri, kavramsal eskizler ve izleyici geri bildirimleri birincil araştırma verisi olarak sistemli biçimde arşivlenir.
+
+Bitirme projesinde "sanatçı niyeti" iddiaları tek başına yeterli değildir; görsel dil, mekânsal kurulum, sergileme bağlamı ve eleştirel literatür bağlantısı tutarlı bir araştırma sorusu etrafında örülmelidir.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,38 @@ Bu modül, **Güzel Sanatlar Araştırma** alanında lisans bitirme projesi veya
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Sergi Mekânı Aydınlatma ve Eser Koruma Lüks-Saat Bütçesi
+
+**Senaryo:** Işığa duyarlı kâğıt üzerine suluboya çalışmalardan oluşan bir bitirme sergisi 30 gün boyunca günde 8 saat açık kalacaktır. Müze koruma standardı bu tür eserlerde maksimum aydınlatma şiddetini $E_{\max} = 50\ \text{lüks}$ ve yıllık ışık dozunu $150\,000\ \text{lüks}\cdot\text{saat}$ ile sınırlandırmaktadır.
+
+**Adım 1 — Sergi Süresince Toplam Doz:**
+$$\text{Toplam saat} = 30 \times 8 = 240\ \text{saat}$$
+$$D = 50\ \text{lüks} \times 240\ \text{saat} = 12\,000\ \text{lüks}\cdot\text{saat}$$
+
+**Adım 2 — Koruma Yorumu:** Planlanan sergi yıllık doz bütçesinin yalnızca $\%8$'ini tüketir. Buna karşılık aynı eserler $300\ \text{lüks}$ spot ışığı altında sergilenseydi 30 günde $72\,000\ \text{lüks}\cdot\text{saat}$ doza (yıllık sınırın $\%48$'ine) ulaşarak kalıcı pigment solması riskini hızla artırırdı.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Süreci Sonuçtan Ayırma:** Pratik temelli araştırmada başarısız denemeler ve elenen taslaklar da yöntem kanıtıdır.
+2. **Kuramı Süs Olarak Ekleme:** Eserin üretim mantığıyla ilişkisi kurulmamış filozof alıntıları tezi güçlendirmek yerine kopuklaştırır.
+3. **Sergileme Fiziğini İhmal Etme:** Işık, UV oranı, nem ve izleyici akışı eserin okunabilirliğini ve ömrünü doğrudan etkiler.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Bir sergi salonunda UV filtresi kullanılması lüks değerini aynı tutarken hangi hasar riskini azaltır?
+   *İpucu: Kısa dalga boylu foton enerjisi ile fotokimyasal bozulmayı ilişkilendiriniz.*
+2. Sanatsal araştırma tezinde reflektif çalışma günlüğü neden yöntem bölümünün parçası sayılır?
+   *İpucu: Karar gerekçelerinin geriye dönük izlenebilirliğini düşününüz.*
+3. Yukarıdaki eser grubu için günde 10 saat açık 60 günlük bir sergide $50\ \text{lüks}$ altında yıllık bütçenin yüzde kaçı kullanılır?
+   *İpucu: $600 \times 50 / 150\,000$ oranını hesaplayınız.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **D. Norman** — *The Design of Everyday Things*: İnsan merkezli tasarım ve ergonomi.
 - **J. Albers** — *Interaction of Color*: Renk algısı ve etkileşimi klasiği.

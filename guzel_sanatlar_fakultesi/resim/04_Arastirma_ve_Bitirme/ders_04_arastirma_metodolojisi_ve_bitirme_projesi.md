@@ -7,6 +7,12 @@
 
 Bu modül, **Resim** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Resim alanında araştırma metodolojisi ve bitirme projesi, görsel üretimi ikonografik okuma, pigment-bağlayıcı kimyası ve müze konservasyon ölçütleriyle birlikte ele alan çift yönlü bir disiplin inşa eder. Bir serinin kavramsal bütünlüğü, kompozisyon kararlarının gerekçelendirilmesi ve seçilen yüzey-boya tekniğinin zamana karşı dayanıklılığı akademik savunmada somut kanıtlarla desteklenmelidir.
+
+Bu çerçevede öğrenci, atölye deneylerini (zemin hazırlığı, vernik kalınlığı, ışık geçirgenliği) görsel kültür literatürü ve arşiv verileriyle ilişkilendirir. Özellikle hassas organik pigmentlerin sergileme koşulları altında nasıl bozulduğunu hesaplayabilmek, hem çağdaş sanatçının uzun ömürlü eser üretmesini hem de küratöryel sergi tasarımında bilimsel sorumluluk almasını sağlar.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,42 @@ Bu modül, **Resim** alanında lisans bitirme projesi veya uygulamalı araştır
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Sergi Aydınlatmasında Kümülatif Işık Dozu (Lüks-Saat) ve Konservasyon
+
+Bir bitirme sergisi tasarımında hassas doğal pigmentli suluboya ve kağıt işler için müze konservasyon standardı maksimum aydınlık düzeyini $E = 50\ \mathrm{lüks}$ ve yıllık toplam ışık dozunu $H_{\max} = 100{,}000\ \mathrm{lüks\cdot sa}$ olarak sınırlandırıyor. Galeri günde $8$ saat açıktır.
+
+1. Günlük ışık dozu:
+
+$$H_{\text{gün}} = E \cdot t = 50 \times 8 = 400\ \mathrm{lüks\cdot sa/gün}$$
+
+2. Yıllık güvenli sergileme gün sayısı:
+
+$$N_{\max} = \frac{H_{\max}}{H_{\text{gün}}} = \frac{100{,}000}{400} = 250\ \mathrm{gün/yıl}$$
+
+3. Aydınlatma tasarımcısı görsel etki için $E$ değerini $125\ \mathrm{lükse}$ çıkarırsa günlük doz $1000\ \mathrm{lüks\cdot sa}$ olur ve izin verilen yıllık sergileme süresi $100{,}000 / 1000 = 100$ güne düşer. Karşılıklılık yasası ($H = E \times t$), yoğun ışıkta kısa sergileme ile düşük ışıkta uzun sergilemenin benzer kümülatif fotokimyasal solma riski doğurduğunu gösterir; bu nedenle bitirme sergisinde UV filtresi ve hareket sensörlü aydınlatma önerisi bilimsel gerekçeyle sunulur.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **LED Işık Hiç Soldurmaz Sanısı:** LED kaynaklar UV yaymasa da yüksek enerjili görünür mavi ışık fotokimyasal pigment bozulmasını ve kağıt sararmasını sürdürür.
+2. **Eskiz Süreci Gizlenmelidir:** Bitirme araştırmasında yalnız final tuvalin sunulması, biçimsel ve kavramsal kararların gelişim izini görünmez kılar.
+3. **Yüksek Kontrastlı Fotoğraf = Doğru Belge:** Renk kalibrasyon kartı olmadan çekilen eser fotoğrafları, müze arşivi ve katalog üretiminde ciddi ton sapması üretir.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Yılda $300$ gün boyunca açık kalan bir sergide aynı $100{,}000\ \mathrm{lüks\cdot sa}$ sınırını korumak için $8$ saatlik günde maksimum aydınlık kaç lüks olmalıdır?
+   *İpucu: $E = 100{,}000 / (300 \times 8) \approx 41{,}7\ \mathrm{lüks}$ olmalıdır.*
+2. Yağlıboya eserler neden suluboya ve tekstil işlere göre daha yüksek ($150\text{–}200\ \mathrm{lüks}$) sınıra sahiptir?
+   *İpucu: İnorganik mineral pigmentlerin yağ filmi içinde gömülü olması ışık hassasiyetini azaltır.*
+3. Sanatsal bitirme tezinde literatür taraması ile görsel kaynak taraması nasıl birbirini tamamlar?
+   *İpucu: Literatür kuramsal bağlamı kurarken, tarihsel ve çağdaş eser incelemeleri biçim-teknik karşılaştırma kanıtı sağlar.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **D. Norman** — *The Design of Everyday Things*: İnsan merkezli tasarım ve ergonomi.
 - **J. Albers** — *Interaction of Color*: Renk algısı ve etkileşimi klasiği.

@@ -7,6 +7,12 @@
 
 Bu modül, **Atık Yönetimi** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Atık yönetimi ön lisans bitirme projelerinde araştırma metodolojisi, belediye ve sanayi tesislerinden alınan atık karakterizasyon verilerini depolama kapasitesi, geri kazanım oranı ve sızıntı suyu/sera gazı yüküyle ilişkilendirmeyi amaçlar. "Sıfır Atık" yaklaşımının somut mühendislik karşılığı, düzenli depolama sahalarına giden kütle ve hacmi azaltarak hem arazi ömrünü uzatmak hem de organik atıktan doğan metan ($\text{CH}_4$) emisyonunu önlemektir.
+
+Saha çalışması ve bitirme raporlarında atık miktarı yalnızca ton/gün olarak değil, sıkıştırılmış arazi yoğunluğu ($t/m^3$) üzerinden yıllık dolgu hacmine ($m^3/yıl$) dönüştürülmelidir. Mevcut durum ile iyileştirilmiş kaynakta ayrıştırma senaryosunun depo kalan ömrü açısından kıyaslanması, yerel yönetimlerin yatırım ve konteyner dağıtım kararlarını doğrudan destekler.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,42 @@ Bu modül, **Atık Yönetimi** alanında lisans bitirme projesi veya uygulamalı
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Belediye Düzenli Depolama Sahası Ömrüne Geri Kazanım Oranının Etkisi
+
+Bir ilçenin düzenli depolama sahasında kalan net boş hacim $V_{\text{kap}} = 1\,200\,000\text{ m}^3$ olarak ölçülmüştür. İlçede günlük toplanan kentsel katı atık miktarı $400\text{ ton/gün}$ (yıllık $146\,000\text{ ton/yıl}$) olup sahadaki ortalama sıkıştırılmış atık yoğunluğu $\rho = 0.85\text{ ton/m}^3$'tür (günlük örtü toprağı payı bu yoğunluk içinde basitleştirilmiş varsayılmıştır).
+
+1. **Mevcut durum ($\%0$ ek ayrıştırma):**
+$$V_0 = \frac{400 \times 365}{0.85} = \frac{146\,000}{0.85} \approx 171\,765\text{ m}^3/\text{yıl}$$
+$$T_0 = \frac{1\,200\,000}{171\,765} \approx 6.99\text{ yıl}$$
+
+2. **Kaynakta ayrıştırma projesi ($\%20$ geri kazanım/kompost yönlendirme):**
+Sahaya giden atık $320\text{ ton/gün}$ ($116\,800\text{ ton/yıl}$) düzeyine iner:
+$$V_1 = \frac{116\,800}{0.85} \approx 137\,412\text{ m}^3/\text{yıl} \implies T_1 = \frac{1\,200\,000}{137\,412} \approx 8.73\text{ yıl}$$
+
+**Eleştirel Yorum:** Sadece $\%20$'lik ayrıştırma başarısı yeni bir depolama sahası yatırımını yaklaşık $1.74\text{ yıl}$ ($21\text{ ay}$) öteleyerek milyonlarca liralık kamulaştırma ve taban yalıtım maliyetinden tasarruf sağlar. Gerçek projelerde bu hesaba günlük örtü toprağı ($\approx \%10$–$15$) ve yıllık nüfus artış oranı da mutlaka eklenmelidir.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Atık Miktarını Ton Cinsinden Hesaplayıp Depo Hacmine (m³) Dönüştürürken Sıkıştırmayı İhmal Etmek:** Çöp kamyonundaki gevşek atık ile silindirle sıkıştırılmış düzenli depolama yoğunluğu tamamen farklıdır; yanlış yoğunluk depo ömrünü yıllarca saptırır.
+2. **Geri Dönüştürülebilir Atıkları Karışık Topladıktan Sonra Tesiste Tamamını Kurtaracağını Sanmak:** Gıda ve sıvıyla kirlenen kâğıt ve plastiklerin büyük bölümü geri dönüştürülemez; gerçek verim ancak kaynakta ayrı biriktirmeyle elde edilir.
+3. **Düzenli Depolama Sahasından Çıkan Metan Gazını Zararsız Hava Olarak Görmek:** Metan gazının 100 yıllık küresel ısınma potansiyeli $\text{CO}_2$'den yaklaşık 28 kat fazladır; yakma veya biyogaz enerji üretimi zorunludur.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. İlçede geri kazanım oranı %20 yerine %40'a çıkarılırsa aynı 1.2 M m³ depo sahası kaç yıl daha kullanılır?
+   *İpucu: Günlük $240$ ton için yıllık hacmi hesaplayıp $1\,200\,000$'e bölün ve mevcut 6.99 yılla kıyaslayın.*
+2. Hesaba yıllık %15 ek günlük örtü toprağı hacmi katılsaydı mevcut depo ömrü 6.99 yıldan kaça inerdi?
+   *İpucu: $171\,765 \times 1.15$ yıllık toplam hacmi bularak kalan ömrü yeniden hesaplayın.*
+3. Bitirme projenizde atık karakterizasyonu için konileme-dörtleme (quartering) örnekleme yöntemi neden uygulanır?
+   *İpucu: Yüzlerce tonluk heterojen atık yığınından temsili ve yanlılıktan uzak laboratuvar numunesi elde etme gereğini açıklayın.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **R. L. Boylestad** — *Introductory Circuit Analysis*: Temel elektrik ve devre uygulamaları.
 - **TSE / MEB Modülleri** — *Teknik Resim ve Ölçme Bilgisi*: Standart çizim ve atölye pratikleri.

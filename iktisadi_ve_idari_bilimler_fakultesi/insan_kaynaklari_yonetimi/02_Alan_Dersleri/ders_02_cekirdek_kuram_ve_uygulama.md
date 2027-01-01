@@ -7,6 +7,12 @@
 
 Stratejik yönetim, pazarlama, finansal okuryazarlık, insan kaynakları, ticaret ve operasyon disiplinlerini vaka temelli sentezler. Bu modül, **İnsan Kaynakları Yönetimi** bölümünün zorunlu alan omurgasını 14 haftalık yapılandırılmış ders ve teslimat planıyla sunar.
 
+### Tarihsel ve Kavramsal Çerçeve
+
+İnsan kaynakları yönetiminin çekirdek kuram ve uygulama katmanı, işe alım, performans, ücretlendirme ve eğitim süreçlerini yalnız davranışsal yaklaşımlarla değil örgütsel ekonomi ve kaynak tahsisi perspektifiyle bütünleştirir. İnsan sermayesi yatırımları sınırlı kurumsal bütçeler üzerinde rekabet eder; bu nedenle her İK programının katkı payı, başabaş noktası ve marjinal verimlilik etkisi şeffaf bir iş vakası içinde modellenmelidir.
+
+Bu düzeyde öğrenci, sabit ve değişken eğitim/yetenek geliştirme giderlerini ayrıştırmayı, çalışan başına net verimlilik kazanımını tanımlamayı ve stratejik ölçek kararlarını sayısal olarak gerekçelendirmeyi öğrenir. Kuram ile finansal mantığın birleşimi, İK uzmanını destek birimi olmaktan çıkarıp stratejik karar ortağı konumuna yükseltir.
+
 ---
 
 ## 1. 14 Haftalık Çekirdek Müfredat Planı
@@ -70,7 +76,42 @@ if __name__ == "__main__":
 
 ---
 
-## 5. Kanonik Ders Kitapları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Kurumsal Yetenek Geliştirme Programında Başabaş ve Birim Ekonomi
+
+Bir perakende zincirinin İK direktörlüğü, yeni satış danışmanları için dijital eğitim platformu kuruyor. Platform lisanslama ve içerik geliştirme sabit maliyeti $FC = 180{,}000\ \mathrm{TL}$, katılımcı başına değişken gider (eğitmen geri bildirimi, materyal, sınav) $VC = 3{,}000\ \mathrm{TL}$ ve program sonrası çalışan başına yıllık beklenen net verimlilik/hata azaltma faydası $B = 9{,}000\ \mathrm{TL}$ olarak tahmin ediliyor.
+
+1. Çalışan başına katkı payı (birim net fayda):
+
+$$CM = B - VC = 9{,}000 - 3{,}000 = 6{,}000\ \mathrm{TL/çalışan}$$
+
+2. Başabaş katılımcı sayısı:
+
+$$Q^* = \frac{FC}{CM} = \frac{180{,}000}{6{,}000} = 30\ \text{çalışan}$$
+
+3. Program $Q = 50$ çalışana uygulandığında toplam net fayda $(50 \times 6{,}000) - 180{,}000 = 120{,}000\ \mathrm{TL}$ ve toplam yatırım üzerinden $\mathrm{ROI} = 120{,}000 / 330{,}000 \approx \%36{,}4$ olur. Buna karşın eğitilen çalışanların yarısı $6$ ay içinde işten ayrılırsa gerçekleşen net fayda hızla başabaş eşiğinin altına inebilir.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Eğitim Her Zaman Maliyetsiz Yatırımdır:** Doğrudan fatura giderine ek olarak çalışanın işten uzak kaldığı fırsat maliyeti (saatlik üretim kaybı) da değişken gidere eklenmelidir.
+2. **Başabaş Noktasında Proje Başarılıdır:** Başabaş yalnız sıfır kaybı gösterir; sermaye maliyeti ve eğitim sonrası devir riski için güvenli marj bırakılmalıdır.
+3. **Sabit ve Değişken Gider Sabit Kalır:** Katılımcı sayısı arttıkça ek eğitmen ve sunucu ihtiyacı sabit giderde basamaklı sıçrama (step-fixed cost) yaratır.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Eğer çalışan başına beklenen fayda $B = 9{,}000$ yerine $7{,}500\ \mathrm{TL}$ gerçekleşirse yeni başabaş sayısı ($Q^*$) kaç olur?
+   *İpucu: Katkı payı $4{,}500\ \mathrm{TL}$'ye düşer ve $Q^* = 180{,}000 / 4{,}500 = 40$ çalışan gerekir.*
+2. Programın toplam $Q = 25$ çalışana verildiği küçük bir birimde hangi stratejik karar daha rasyoneldir?
+   *İpucu: Yüksek sabit maliyetli özel platform yerine dışarıdan kişi başı kiralanan (SaaS/modüler) eğitim seçeneği tercih edilmelidir.*
+3. İK iş vakasında verimlilik artışını doğrulamak için hangi ölçüm modeli (Kirkpatrick vb.) kullanılır?
+   *İpucu: Katılımcı memnuniyetiyle yetinmeyip öğrenme (Düzey 2), davranış transferi (Düzey 3) ve iş sonucu (Düzey 4) ölçülür.*
+
+---
+
+## 8. Kanonik Ders Kitapları
 
 - **P. Drucker** — *The Effective Executive*: Yönetsel etkinlik ve öncelik yönetimi klasiği.
 - **M. E. Porter** — *Competitive Strategy*: Rekabet avantajı ve sektör analizi.

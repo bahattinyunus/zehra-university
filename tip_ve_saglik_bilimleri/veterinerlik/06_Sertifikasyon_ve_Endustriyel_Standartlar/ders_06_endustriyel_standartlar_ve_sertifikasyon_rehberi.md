@@ -7,6 +7,12 @@
 
 Bu modül, **Veterinerlik** akademik birikimini küresel ölçekte geçerli standartlara, akreditasyonlara, mesleki sertifikasyonlara ve doğrulanabilir bir kariyer portfolyosuna dönüştürmek için hazırlanmıştır.
 
+### Tarihsel ve Kurumsal Çerçeve
+
+Veteriner hekimlik, tarih boyunca hayvan sağlığı ve tarımsal verimlilikle ilgilenen bir alandan günümüzde "Tek Sağlık" (One Health) yaklaşımının merkezindeki gıda güvenliği, zoonoz kontrolü ve hayvan refahı disiplinine evrilmiştir. Dünya Hayvan Sağlığı Örgütü (WOAH/OIE) standartları, Avrupa Veteriner Eğitim Kurumları Birliği (EAEVE) akreditasyonu ve maksimum kalıntı limitleri (MRL) mevzuatı, veteriner hekimin hem klinik uygulamada hem de halk sağlığında hesap verebilir olmasını sağlar.
+
+Özellikle gıda değeri taşıyan çiftlik hayvanlarında ilaç dozu hesaplaması ve kalıntı arınma süresi (withdrawal time) yönetimi, yalnızca tedavi başarısını değil doğrudan insan gıda zincirinin güvenliğini belirler. Hatalı yüksek doz doku hasarı ve antibiyotik direnci yaratırken, arınma süresi tamamlanmadan kesim veya süt teslimi yasal ihlal ve halk sağlığı riski oluşturur.
+
 ---
 
 ## 1. Küresel Standartlar ve Sertifikasyon Matrisi
@@ -40,7 +46,42 @@ Bu modül, **Veterinerlik** akademik birikimini küresel ölçekte geçerli stan
 
 ---
 
-## 4. Veterinerlik Kariyer Merdiveni
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Sığırlarda Antibiyotik Doz Hesabı, Enjeksiyon Bölgesi Paylaşımı ve Kalıntı Arınma Takibi
+
+Bir süt sığırcılığı işletmesinde bakteriyel solunum yolu enfeksiyonu tanısı konulan $W = 450\text{ kg}$ canlı ağırlığındaki bir sığır için $D = 10\text{ mg/kg}$ dozunda uzun etkili bir antibiyotik reçete edilmiştir. Preparatın şişe üzerindeki konsantrasyonu $C = 200\text{ mg/mL}$, üretici prospektüsündeki tek enjeksiyon noktası üst sınırı $V_{\max} = 15\text{ mL}$ ve yasal kalıntı arınma süresi et için $28\text{ gün}$, süt için $5\text{ gün}$ olarak belirtilmiştir.
+
+1. **Toplam etken madde dozu:**
+$$M = W \times D = 450\text{ kg} \times 10\text{ mg/kg} = 4500\text{ mg}$$
+
+2. **Toplam enjeksiyon hacmi:**
+$$V = \frac{M}{C} = \frac{4500\text{ mg}}{200\text{ mg/mL}} = 22.5\text{ mL}$$
+
+3. **Güvenli uygulama planı:** $22.5\text{ mL} > 15\text{ mL}$ olduğundan doz tek noktaya yapılamaz; boyun bölgesinde iki ayrı kas içi (IM) noktaya $11.25\text{ mL}$'şer bölünerek uygulanır.
+
+**Eleştirel Yorum:** Hayvan kulak küpesi ve tedavi tarihi kayıt defterine işlenmeli, süt tankına karışım $5\text{ gün}$ boyunca engellenmelidir. Ayrıca antibiyotik duyarlılığına ve "yedek sınıf" kısıtlamalarına uymak, WOAH'ın antimikrobiyal dirençle mücadele stratejisinin temel gereğidir.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Canlı Ağırlığı Gözle Tahmin Etmenin Doz Hassasiyeti İçin Yeterli Olduğunu Sanmak:** Saha çalışmalarında görsel ağırlık tahminlerinde %15–25 sapma yaygındır; göğüs çevresi şeridi veya kantar kullanmamak direnç geliştiren düşük doz riskine yol açar.
+2. **Büyük Hacimli Enjeksiyonu Tek Bölgeye Yapmanın Sadece Hafif Ağrı Yarattığını Düşünmek:** Üst sınırı aşan IM hacim doku nekrozuna, apse oluşumuna, et kalitesi kaybına ve ilacın öngörülen hızdan farklı emilmesine neden olur.
+3. **Kalıntı Arınma Süresinin İlk Doz Tarihinden İtibaren Sayılacağını Sanmak:** Yasal arınma süresi daima SON uygulamadan itibaren hesaplanır; seri tedavi uzatıldığında süre baştan sıfırlanır.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Aynı antibiyotik 300 mg/mL konsantrasyonunda bulunsaydı 450 kg sığır için toplam hacim kaç mL olurdu ve bölünmesi gerekir miydi?
+   *İpucu: 4500 mg / 300 mg/mL işlemini yaparak 15 mL sınırıyla doğrudan karşılaştırın.*
+2. Tek bir ineğin arınma süresi dolmadan sütünün 2000 litrelik soğutma tankına karışması neden ciddi bir kalite krizine yol açar?
+   *İpucu: Tanktaki tüm sütün antibiyotik kalıntı testinde pozitif çıkıp imha edilmesi ve işleme tesisi cezaları üzerinden yanıtlayın.*
+3. Tek Sağlık (One Health) yaklaşımı insan, hayvan ve çevre sağlığı arasındaki bağı hangi somut örnekle açıklar?
+   *İpucu: Zoonotik hastalıklar (ör. bruselloz, kuduz) veya tarımsal antimikrobiyal kullanımının direnç aktarımına etkisini örnekleyin.*
+
+---
+
+## 7. Veterinerlik Kariyer Merdiveni
 
 | Seviye | Unvan Örnekleri | Temel Sorumluluk ve Etki Alanı |
 | :--- | :--- | :--- |

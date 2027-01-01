@@ -7,6 +7,12 @@
 
 Bu modül, **Optik Mühendisliği** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Optik mühendisliği; geometrik kırılma yasaları, Fourier optiği, interferometri ve fotonik aygıt tasarımını hassas ölçüm ve görüntüleme sistemlerine dönüştürür. Teleskoplardan fiber iletişim omurgalarına ve yarı iletken litografisine kadar her sistem, kırınım sınırı, aberasyonlar ve mekanik-termal hizalama toleranslarıyla yönetilir.
+
+Bitirme projesinde yalnızca ideal ince mercek çizimiyle yetinilmemeli; sayısal açıklık (NA), modülasyon aktarım fonksiyonu (MTF), kaplama yansıma kaybı ve ışık kaynağı spektral genişliği ölçülebilir performans bütçesine dahil edilmelidir. Deneysel doğrulamada ortam titreşimi ve karanlık akım gürültüsü açıkça raporlanmalıdır.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,41 @@ Bu modül, **Optik Mühendisliği** alanında lisans bitirme projesi veya uygula
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: İnce Mercek Odaklama ve Kırınım Sınırı (Rayleigh) Hesabı
+
+**Problem:** Yeşil lazerle ($\lambda = 532\ \text{nm}$) çalışan bir laboratuvar görüntüleme düzeneğinde açıklık çapı $D = 25\ \text{mm}$ ve odak uzaklığı $f = 100\ \text{mm}$ olan bir objektif mercek kullanılmaktadır. Cisim mercekten $d_o = 150\ \text{mm}$ uzakta konumlandırılmıştır.
+
+**Adım 1 — Görüntü Konumu ve Büyütme:**
+$$\frac{1}{d_i} = \frac{1}{f} - \frac{1}{d_o} = \frac{1}{100} - \frac{1}{150} = \frac{1}{300} \implies d_i = 300\ \text{mm}$$
+Yanal büyütme $M = -d_i / d_o = -2.0$ (ters ve 2 kat büyük görüntü).
+
+**Adım 2 — Açısal Çözünürlük Sınırı:**
+$$\theta_{\min} \approx 1.22\frac{\lambda}{D} = 1.22 \times \frac{532 \times 10^{-9}}{25 \times 10^{-3}} \approx 2.60 \times 10^{-5}\ \text{rad}$$
+
+**Yorum:** Odak düzleminde Airy diski yarıçapı $r \approx f\theta_{\min} \approx 2.60\ \mu\text{m}$ olur; piksel boyutu bu değerin çok üstündeyse sistem sensör-sınırlı çalışır.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Büyütme Artarsa Çözünürlük Artar Sanısı:** Boş büyütme Airy diskini de büyüttüğü için açıklık ($D$) artmadan yeni detay ortaya çıkmaz.
+2. **İnce Mercek Varsayımının Sınırı:** Kalın ve yüksek NA'lı objektiflerde küresel ve kromatik aberasyonlar basit $1/f$ denklemini bozar.
+3. **Hizalama Toleransını Göz Ardı Etme:** Mikrometre altı odak derinliğine sahip sistemlerde küçük sıcaklık değişimleri görüntüyü netlik dışına çıkarır.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Aynı mercekte mavi ışık ($\lambda = 450\ \text{nm}$) kullanıldığında minimum ayrıştırılabilir açı $\theta_{\min}$ nasıl değişir?
+   *İpucu: Dalga boyunun Rayleigh bağıntısındaki doğrusal etkisine bakınız.*
+2. Bir kameranın piksel boyutu Airy diski çapından çok büyükse görüntü kalitesini hangi terim sınırlar?
+   *İpucu: Kırınım-sınırlı ve sensör-sınırlı çalışma ayrımını yapınız.*
+3. Kromatik aberasyonu azaltmak için kullanılan akromatik ikili merceğin temel ilkesi nedir?
+   *İpucu: Farklı Abbe sayılarına sahip cam çiftlerini düşününüz.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **I. Goodfellow, Y. Bengio, A. Courville** — *Deep Learning*: Modern derin öğrenme temelleri.
 - **D. MacKay** — *Information Theory, Inference, and Learning Algorithms*: Bilgi kuramı ve olasılık.

@@ -7,6 +7,12 @@
 
 Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencinin **PMP Proje Yönetimi** alanında belirli bir uzmanlaşma hattına odaklanarak gerçek dünya kısıtları altında uçtan uca proje tasarlamasını sağlar.
 
+### Tarihsel ve Kavramsal Çerçeve
+
+PMP (Project Management Professional) sertifikasyonu düzeyinde ileri proje tasarımı, yalnızca Gantt şeması çizip görev takip etmenin çok ötesinde; kapsam, zaman, maliyet, kalite ve risk kısıtlarını tek bir performans tabanında (performance measurement baseline) bütünleştirir. PMBOK çerçevesinde Kazanılmış Değer Yönetimi (Earned Value Management - EVM), bir projenin "ne kadar para harcadığını" değil, "harcanan parayla gerçekten ne kadar iş ürettiğini" objektif olarak gösteren en güçlü erken uyarı aracıdır.
+
+Üst yönetime raporlama yaparken yalnızca gerçekleşen harcama ile planlanan bütçeyi kıyaslamak yanıltıcıdır; çünkü bütçe altında görünen bir proje gerçekte takvimin çok gerisinde olabilir. EVM indeksleri ($CPI$, $SPI$), tamamlanma tahminini ($EAC$) ve bütçe içinde bitirebilmek için kalan işlerde ulaşılması gereken verimlilik katsayısını ($TCPI$) ortaya koyarak karar alıcıları düzeltici aksiyona zamanında yönlendirir.
+
 ---
 
 ## 1. İleri Uzmanlaşma Hatları (Specialization Tracks)
@@ -50,7 +56,43 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 
 ---
 
-## 4. Önerilen İleri Araç Yığını
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Kurumsal Yazılım Projesinde Kazanılmış Değer Yönetimi (EVM) ve EAC Tahmini
+
+Toplam onaylı bütçesi $\text{BAC} = 1\,200\,000\text{ TL}$ olan 12 aylık bir ERP geçiş projesinin 6. ay sonundaki durum verileri şöyledir: planlanan değer $\text{PV} = 600\,000\text{ TL}$, tamamlanan işlerin bütçelenmiş karşılığı (kazanılmış değer) $\text{EV} = 540\,000\text{ TL}$ ve gerçekleşen harcama $\text{AC} = 620\,000\text{ TL}$.
+
+1. **Sapmalar ve performans indeksleri:**
+$$\text{CV} = \text{EV} - \text{AC} = 540\,000 - 620\,000 = -80\,000\text{ TL}\quad (\text{bütçe aşımı})$$
+$$\text{SV} = \text{EV} - \text{PV} = 540\,000 - 600\,000 = -60\,000\text{ TL}\quad (\text{gecikme})$$
+$$\text{CPI} = \frac{540\,000}{620\,000} \approx 0.871, \qquad \text{SPI} = \frac{540\,000}{600\,000} = 0.900$$
+
+2. **Mevcut verimlilik sürerse tamamlanma tahmini (EAC, VAC ve TCPI):**
+$$\text{EAC} = \frac{\text{BAC}}{\text{CPI}} = \frac{1\,200\,000}{0.87097} \approx 1\,377\,778\text{ TL} \implies \text{VAC} = -177\,778\text{ TL}$$
+$$\text{TCPI} = \frac{\text{BAC} - \text{EV}}{\text{BAC} - \text{AC}} = \frac{660\,000}{580\,000} \approx 1.138$$
+
+**Eleştirel Yorum:** Proje her $1\text{ TL}$ harcamaya karşılık yalnızca $0.87\text{ TL}$ değer üretmektedir. Onaylı bütçe ($1.2\text{ M TL}$) içinde kalabilmek için ekibin kalan sürede maliyet verimliliğini $0.87$'den $1.14$'e sıçratması gerekir; bu gerçekçi değilse kapsam önceliklendirmesi veya yönetim rezervi talebi gündeme alınmalıdır.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Planlanandan Az Para Harcanmasını (AC < PV) Bütçe Tasarrufu Sanmak:** Eğer işler yavaş ilerlediği için fatura kesilmediyse (EV çok düşükse) proje tasarruf etmiyor, takvim ve maliyet krizine giriyor demektir.
+2. **EAC Hesabını Her Zaman 'AC + (BAC - EV)' Formülüyle İyimser Yapmak:** Bu formül geçmiş sapmanın tek seferlik olduğunu varsayar; sistematik verimlilik sorunu varsa $BAC / CPI$ daha gerçekçi bir erken uyarı verir.
+3. **SPI = 1.0 Olduğunda Kritik Yolun Zamanında Olduğunu Varsaymak:** SPI parasal ortalamayı gösterir; kritik olmayan görevlerdeki erken ilerleme, kritik yoldaki ciddi gecikmeyi maskeleyebilir.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Maliyet sapmasının tamamen tek seferlik bir donanım arızasından kaynaklandığı biliniyorsa yeni EAC kaç TL tahmin edilir?
+   *İpucu: Kalan bütçeli işin planlanan maliyetle biteceğini varsayarak $EAC = AC + (BAC - EV)$ formülünü kullanın.*
+2. CPI < 0.90 ve SPI < 0.90 olan bu projede sponsor onaylı hangi iki düzeltici aksiyon değerlendirilebilir?
+   *İpucu: Kapsam sadeleştirme (de-scoping), paralel yürütme (fast-tracking) veya kritik yol kaynak kaydırma (crashing) seçeneklerini tartışın.*
+3. TCPI > 1.10 çıktığında PMP yaklaşımına göre proje yöneticisi ekip üzerinde nasıl bir riskle karşı karşıyadır?
+   *İpucu: Aşırı verimlilik baskısının kalite kaybı, teknik borç ve ekip tükenmişliği doğurma riskini açıklayın.*
+
+---
+
+## 7. Önerilen İleri Araç Yığını
 
 - **Pratik & Lab:** `Docker`, `Terraform`, `Packet Tracer/GNS3`, `VirtualBox/WSL`
 - **Hafıza & Not:** `Anki`, `Obsidian`, `Markdown`

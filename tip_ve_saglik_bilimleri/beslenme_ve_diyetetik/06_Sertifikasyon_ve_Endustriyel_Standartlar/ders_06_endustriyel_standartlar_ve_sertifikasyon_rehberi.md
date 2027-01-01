@@ -7,6 +7,12 @@
 
 Bu modül, **Beslenme ve Diyetetik** akademik birikimini küresel ölçekte geçerli standartlara, akreditasyonlara, mesleki sertifikasyonlara ve doğrulanabilir bir kariyer portfolyosuna dönüştürmek için hazırlanmıştır.
 
+### Tarihsel ve Kurumsal Çerçeve
+
+Beslenme ve diyetetikte mesleki standartlar iki ana kurumsal eksende birleşir: klinik beslenme protokolleri (ESPEN, ASPEN kılavuzları ve Beslenme Bakım Süreci — NCP) ile toplu beslenme/gıda güvenliği yönetim sistemleri (HACCP, ISO 22000 ve Türk Gıda Kodeksi). Diyetisyenin klinik veya kurumsal mutfak kararları, bireysel beslenme taraması (NRS-2002/MUST), laboratuvar bulguları ve mikrobiyolojik kritik kontrol noktalarının izlenmesiyle denetlenebilir biçime kavuşur.
+
+Sertifikasyon ve akreditasyon denetimlerinde enerji-makro besin hesaplarının şeffaf formüllerle belgelenmesi, alerjen çapraz bulaşma önlemleri ve soğuk zincir sıcaklık kayıtları temel zorunluluktur. Kanıta dayalı standartlara uyum, hem hastane içi malnütrisyonu önler hem de kurumsal gıda hizmeti kaynaklı halk sağlığı risklerini sistematik olarak azaltır.
+
 ---
 
 ## 1. Küresel Standartlar ve Sertifikasyon Matrisi
@@ -40,7 +46,40 @@ Bu modül, **Beslenme ve Diyetetik** akademik birikimini küresel ölçekte geç
 
 ---
 
-## 4. Beslenme ve Diyetetik Kariyer Merdiveni
+## 4. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Klinik Hastada Mifflin-St Jeor Enerji ve ESPEN Protein Hedefi Hesabı
+
+Hastanede yatan $50$ yaşında, $165\text{ cm}$ boyunda ve $70\text{ kg}$ ağırlığındaki bir kadın hasta için Mifflin-St Jeor denklemiyle bazal metabolizma hızı (BMH):
+
+$$\text{BMH} = 10(70) + 6{,}25(165) - 5(50) - 161 = 700 + 1031{,}25 - 250 - 161 = 1320{,}25\text{ kcal/gün}$$
+
+Hafif klinik stres ve yatak içi mobilizasyon için toplam faktör $1{,}25$ seçildiğinde günlük toplam enerji gereksinimi (TEG):
+
+$$\text{TEG} = 1320{,}25 \times 1{,}25 \approx 1650\text{ kcal/gün}$$
+
+ESPEN akut/kronik hastalık protein önerisi ($1{,}2\text{ g/kg/gün}$) uyarınca günlük protein hedefi $70 \times 1{,}2 = 84\text{ g}$'dır. Bu miktarın enerji karşılığı $84 \times 4 = 336\text{ kcal}$ olup toplam enerjinin $\%20{,}4$'ünü oluşturur. Bununla birlikte böbrek fonksiyonu (eGFR) ve refeeding riski (fosfor, potasyum, magnezyum) kontrol edilmeden yüksek enerji yüklemesi yapılmamalıdır.
+
+---
+
+## 5. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Obez veya ödemli hastada gerçek vücut ağırlığını doğrudan enerji/protein hesabına koymak:** Ödem kuru kütleyi maskeler, ileri obezitede ise düzeltilmiş veya ideal vücut ağırlığı kullanılmazsa enerji gereksinimi aşırı tahmin edilir.
+2. **HACCP'de yalnızca son ürün tadımını veya görsel kontrolü kritik kontrol noktası saymak:** Pişirme iç sıcaklığı, hızlı soğutma süresi ve soğuk muhafaza sıcaklığı gibi ölçülebilir fiziksel limitler izlenmeden mikrobiyal güvenlik sağlanamaz.
+3. **Serum albüminini tek başına güncel malnütrisyon göstergesi kabul etmek:** Albümin negatif akut faz reaktanıdır; inflamasyon ve hidrasyon durumundan hızla etkilendiği için ağırlık kaybı ve besin alımı öyküsüyle birlikte yorumlanmalıdır.
+
+---
+
+## 6. Öz Değerlendirme Soruları
+
+1. Toplu beslenme mutfağında pişmiş etin servis öncesi kritik sıcaklığı ve soğuk zincir üst sınırı genel HACCP pratiğinde kaçtır?
+   *İpucu: Sıcak bekletme tipik olarak $\ge 60\text{--}65\,^\circ\text{C}$, soğuk zincir ise $\le 4\text{--}5\,^\circ\text{C}$ aralığında tutularak tehlikeli sıcaklık bölgesi ($5$–$60\,^\circ\text{C}$) aşılır.*
+2. Yukarıdaki hastada akut böbrek hasarı gelişirse (diyalizsiz) protein hedefini nasıl yeniden değerlendirirsiniz?
+   *İpucu: Klinik kılavuzlara göre katabolik durum ve renal kayıp dengelenerek protein düzeyi hekimle koordineli biçimde yaklaşık $0{,}8$–$1{,}0\text{ g/kg}$ bandına uyarlanabilir.*
+3. Beslenme Bakım Süreci (NCP) döngüsündeki dört temel standart adım nelerdir?
+   *İpucu: Beslenme değerlendirmesi, beslenme tanısı (PES formatı), beslenme müdahalesi ve izlem/değerlendirme adımlarıdır.*
+
+---
+
+## 7. Beslenme ve Diyetetik Kariyer Merdiveni
 
 | Seviye | Unvan Örnekleri | Temel Sorumluluk ve Etki Alanı |
 | :--- | :--- | :--- |

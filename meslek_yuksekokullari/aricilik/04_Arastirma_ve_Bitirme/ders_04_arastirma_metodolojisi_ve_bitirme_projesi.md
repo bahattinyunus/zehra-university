@@ -7,6 +7,12 @@
 
 Bu modül, **Arıcılık** alanında lisans bitirme projesi veya uygulamalı araştırma çalışması yürütecek öğrenciye soru formülasyonu, metodoloji seçimi, doğrulama, etik uyum ve tez savunması için uçtan uca bir yol haritası sunar.
 
+### Yöntemsel ve Bilimsel Çerçeve
+
+Arıcılık alanında uygulamalı bitirme araştırmaları; koloni verimliliğini (bal, polen, propolis), kraliçe arı performansını, kışlama kaybını ve özellikle *Varroa destructor* gibi parazitlerin yönetimini sahada ölçülebilir deneme düzenekleriyle incelemeyi gerektirir. Arıcılıkta iklim, flora akımı ve kovan konumu sonuçları çok hızlı değiştirdiğinden, deneme ve kontrol gruplarının aynı arılıkta, benzer güçte (çerçeve arı ve yavru alanı eşitlenmiş) kolonilerden oluşturulması yöntemsel ön koşuldur.
+
+İyi bir araştırma raporu, yalnızca "bal verimi arttı" gibi genel gözlemleri değil; bulaşma yüzdelerini, kovan ağırlık değişimlerini, tedavi etkinliğini (Henderson-Tilton veya Abbott formülleri) ve kalıntı/gıda güvenliği analizlerini düzenli tarih kayıtlarıyla sunar. Böylece elde edilen sonuçlar yerel üreticinin güvenle uygulayabileceği teknik protokole dönüşür.
+
 ---
 
 ## 1. Bitirme Araştırma Tasarımı ve Yöntemler
@@ -49,7 +55,38 @@ Bu modül, **Arıcılık** alanında lisans bitirme projesi veya uygulamalı ara
 
 ---
 
-## 5. Temel Referanslar ve Yazım Araçları
+## 5. Adım Adım Çözümlü Örnek ve Uygulamalı Vaka: Varroa Mücadelesinde Alkol Yıkama Testi ve Henderson-Tilton Etkinlik Analizi
+
+Aynı arılıktaki $20$ kovan benzer koloni gücüne göre kontrol ($n = 10$) ve organik asit uygulama ($n = 10$) gruplarına ayrılmıştır. Uygulama öncesi her kovandan alınan $300$ ergin işçi arıda yapılan alkol yıkama testinde iki grubun da ortalama bulaşma oranı $12$ akar/$300$ arı ($\%4{,}0$) olarak belirlenmiştir.
+
+Uygulama sonrası kontrol grubunda ortalama bulaşma $15$ akar/$300$ arıya ($C_2 = 5{,}0\%$) yükselmiş, organik asit grubunda ise $3$ akar/$300$ arıya ($T_2 = 1{,}0\%$) gerilemiştir. Doğal mevsimsel artışı hesaba katan Henderson-Tilton etkinlik formülü:
+
+$$\text{Etkinlik (\%)} = \left(1 - \frac{C_1 \cdot T_2}{C_2 \cdot T_1}\right) \times 100 = \left(1 - \frac{4{,}0 \times 1{,}0}{5{,}0 \times 4{,}0}\right) \times 100 = (1 - 0{,}20) \times 100 = 80{,}0\%$$
+
+Mevcut $\%1{,}0$ düzey sonbahar kritik eşiğinin ($\le \%2\text{--}3$) altında olsa da kapalı yavru içindeki akarlar organik asit buharından kısmen korunduğundan $3$ hafta sonra doğrulama ölçümü tekrarlanmalıdır.
+
+---
+
+## 6. Sık Yapılan Kavram Yanılgıları ve Eleştirel Analiz
+
+1. **Gözle kovan muayenesinde arı üzerinde akar görmemeyi koloninin temiz olduğuna kanıt saymak:** Varroa akarlarının çoğu ergin arıların karın halkaları altında ve kapalı yavru gözlerinde gizlenir; nicel alkol yıkama veya pudra şekeri testi zorunludur.
+2. **Bal akımı döneminde ruhsatsız kimyasal akarisit kullanarak yüksek bal verimi hedeflemek:** Yağda çözünen kalıntılar balmumunda birikerek gıda güvenliği ihlaline ve arı direnci gelişimine yol açar; entegre zararlı yönetimi (IPM) uygulanmalıdır.
+3. **Kovanlar arası bal verimi karşılaştırmasında yalnızca toplam kilograma bakmak:** Başlangıç çerçeve arı sayısı, ana arı yaşı ve yavru alanı dengelenmezse gözlenen fark yönetim yönteminden değil koloni gücünden kaynaklanır.
+
+---
+
+## 7. Öz Değerlendirme Soruları
+
+1. Kontrol grubu olmadan yalnızca tedavi öncesi ($\%4{,}0$) ve sonrası ($\%1{,}0$) oranları kıyaslamak neden yetersizdir?
+   *İpucu: Doğal akar üremesi veya yağmacılık kaynaklı yeniden bulaşma dışlanamadığından gerçek etkinlik ($\%80$) yerine kaba azalım ($\%75$) hesaplanır ve yanlılık oluşur.*
+2. Alkol yıkama testinde neden yaklaşık $300$ ergin arı ($\approx 1/2$ su bardağı) standart örneklem seçilir?
+   *İpucu: Düşük bulaşma düzeylerinde (%1–2) sıfır yakalama hatasını azaltmak ve yüzde hesabını kararlı kılmak için istatistiksel asgari örneklem büyüklüğü sağlar.*
+3. Kışlatma öncesi koloni ağırlığı ve bal stoku yanında neden polen/protein desteği de araştırma kayıtlarına girilmelidir?
+   *İpucu: Sonbaharda yetiştirilen 'kış arılarının' yağ cismi rezervi doğrudan polen beslenmesine bağlıdır ve bahar çıkış gücünü belirler.*
+
+---
+
+## 8. Temel Referanslar ve Yazım Araçları
 
 - **R. R. Weil & N. C. Brady** — *The Nature and Properties of Soils*: Toprak bilimi başyapıtı.
 - **L. Taiz & E. Zeiger** — *Plant Physiology and Development*: Bitki fizyolojisi kanonu.
